@@ -67,7 +67,7 @@ const COMMON = new Set(('about after again against alone always angel angels ano
   'true truth under water wedding white wild winter woman women world young').split(' '));
 function words(t) { return (t || '').normalize('NFKD').replace(/[̀-ͯ]/g, '').toLowerCase().match(/[a-z0-9]+/g) || []; }
 function seriesName(t) {
-  t = (t || '').replace(SERIES_PREFIX, '').replace(SUFFIX, '').split(/\s*[:–]\s|\s-\s/)[0];
+  t = (t || '').replace(SERIES_PREFIX, '').replace(SUFFIX, '').replace(STUDIO, '').split(/\s*[:–]\s|\s-\s/)[0];
   let w = words(t);
   while (w.length && ['the', 'a', 'an'].includes(w[0])) w = w.slice(1);
   while (w.length && (/^(\d+|[ivx]+)$/.test(w[w.length - 1]) || ['part', 'chapter', 'two', 'three', 'four', 'exclusieve'].includes(w[w.length - 1]))) w = w.slice(0, -1);
@@ -124,7 +124,9 @@ function norm(s) {
   return s.replace(/^(the|a|an|le|la|les|de|het) /, '');
 }
 const SUFFIX = /\s*[-–:]?\s*(exclusieve\s+)?(avant[ -]premi[eè]re|preview)\s*$/i;
-function stripPrefix(t) { return (t || '').replace(PREFIX, '').replace(SUFFIX, '').trim(); }
+// studio possessives Pathé puts before some titles ("Disney's Hexed", "DreamWorks' Shrek 5")
+const STUDIO = /^\s*(disney[- ]pixar|disney|pixar|dreamworks|illumination|marvel studios|sony pictures|warner bros\.?|universal)(['’]s|['’])\s+(?=\S)/i;
+function stripPrefix(t) { return (t || '').replace(PREFIX, '').replace(SUFFIX, '').replace(STUDIO, '').trim(); }
 function lbSplit(name) {
   const m = (name || '').match(/^(.*) \((\d{4})\)$/);
   return m ? [m[1], +m[2]] : [name, null];
