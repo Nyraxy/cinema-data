@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-11-29T09:55:05.333Z",
+ "generatedAt": "2026-11-29T12:59:50.724Z",
  "status": {
   "cinemas": {
-   "pathe-sint-niklaas": "fresh: 50 films",
+   "pathe-sint-niklaas": "fresh: 48 films",
    "sphinx-gent": "fresh: 19 films",
    "studio-skoop-gent": "fresh: 16 films"
   },
@@ -1929,54 +1929,6 @@
      "posterThumb": "data/posters/dbf910fe0907cfdd.jpg"
     },
     {
-     "title": "Asterix - Het Koninkrijk Nubië",
-     "originalTitle": "Astérix – Le Royaume de Nubie",
-     "year": 2026,
-     "duration": 86,
-     "directors": [],
-     "genres": [
-      "Animation",
-      "Famille"
-     ],
-     "releaseAt": "2026-12-02",
-     "url": "https://www.pathe.be/nl/films/asterix-het-koninkrijk-nubie-56997",
-     "poster": "https://media.pathe.be/movie/alex/HO00003831/poster/md/2/movie&uuid=9F22ADDE-13C0-46AF-BDEA-6B2DDD3C64E6",
-     "slug": "asterix-het-koninkrijk-nubie-56997",
-     "isNew": false,
-     "isComingSoon": true,
-     "specialEvent": false,
-     "allDays": [
-      "2026-11-29"
-     ],
-     "showtimes": [
-      {
-       "time": "2026-11-29 11:00",
-       "version": "nlbe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats",
-        "AVP"
-       ],
-       "status": "available",
-       "special": "Voorpremière"
-      },
-      {
-       "time": "2026-11-29 13:30",
-       "version": "nlbe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats",
-        "AVP"
-       ],
-       "status": "available",
-       "special": "Voorpremière"
-      }
-     ],
-     "posterThumb": "data/posters/689796e09772ff22.jpg"
-    },
-    {
      "title": "Behemoth!",
      "originalTitle": "Behemoth!",
      "year": 2026,
@@ -2206,158 +2158,6 @@
      "posterThumb": "data/posters/0fe003b389771216.jpg"
     },
     {
-     "title": "Disney's Hexed",
-     "originalTitle": "Billie, à la croisée des mondes",
-     "year": 2026,
-     "duration": 109,
-     "directors": [],
-     "genres": [
-      "Animation",
-      "Aventure",
-      "Comédie"
-     ],
-     "releaseAt": "2026-11-25",
-     "url": "https://www.pathe.be/nl/films/disney-s-hexed-56720",
-     "poster": "https://media.pathe.be/movie/alex/HO00003792/poster/md/2/movie&uuid=5C91EBE7-EB79-4085-9DD5-27C56A3FE7D0",
-     "slug": "disney-s-hexed-56720",
-     "isNew": true,
-     "isComingSoon": false,
-     "specialEvent": false,
-     "allDays": [
-      "2026-11-29",
-      "2026-11-30",
-      "2026-12-01"
-     ],
-     "showtimes": [
-      {
-       "time": "2026-11-29 11:00",
-       "version": "nlbe",
-       "tags": [
-        "ATMOS",
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
-      {
-       "time": "2026-11-29 13:30",
-       "version": "nlbe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
-      {
-       "time": "2026-11-29 14:30",
-       "version": "nlbe",
-       "tags": [
-        "3d",
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
-      {
-       "time": "2026-11-29 16:15",
-       "version": "nlbe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
-      {
-       "time": "2026-11-29 19:30",
-       "version": "vobe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
-      {
-       "time": "2026-11-30 13:30",
-       "version": "nlbe",
-       "tags": [
-        "ATMOS",
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
-      {
-       "time": "2026-11-30 16:00",
-       "version": "nlbe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
-      {
-       "time": "2026-11-30 19:15",
-       "version": "vobe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
-      {
-       "time": "2026-12-01 13:30",
-       "version": "nlbe",
-       "tags": [
-        "ATMOS",
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
-      {
-       "time": "2026-12-01 16:00",
-       "version": "nlbe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
-      {
-       "time": "2026-12-01 20:00",
-       "version": "vobe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      }
-     ],
-     "posterThumb": "data/posters/3b4288ee2b00c9d5.jpg"
-    },
-    {
      "title": "Focker-in-Law",
      "originalTitle": "Mon beau-père, ma belle-fille et moi",
      "year": 2026,
@@ -2504,6 +2304,135 @@
       }
      ],
      "posterThumb": "data/posters/7ceb10eceee1e7ba.jpg"
+    },
+    {
+     "title": "Disney's Hexed",
+     "originalTitle": "Billie, à la croisée des mondes",
+     "year": 2026,
+     "duration": 109,
+     "directors": [],
+     "genres": [
+      "Animation",
+      "Aventure",
+      "Comédie"
+     ],
+     "releaseAt": "2026-11-25",
+     "url": "https://www.pathe.be/nl/films/disney-s-hexed-56720",
+     "poster": "https://media.pathe.be/movie/alex/HO00003792/poster/md/2/movie&uuid=5C91EBE7-EB79-4085-9DD5-27C56A3FE7D0",
+     "slug": "disney-s-hexed-56720",
+     "isNew": true,
+     "isComingSoon": false,
+     "specialEvent": false,
+     "allDays": [
+      "2026-11-29",
+      "2026-11-30",
+      "2026-12-01"
+     ],
+     "showtimes": [
+      {
+       "time": "2026-11-29 14:30",
+       "version": "nlbe",
+       "tags": [
+        "3d",
+        "DEFAULT",
+        "pmr",
+        "relaxseats"
+       ],
+       "status": "available",
+       "special": null
+      },
+      {
+       "time": "2026-11-29 16:15",
+       "version": "nlbe",
+       "tags": [
+        "DEFAULT",
+        "pmr",
+        "relaxseats"
+       ],
+       "status": "available",
+       "special": null
+      },
+      {
+       "time": "2026-11-29 19:30",
+       "version": "vobe",
+       "tags": [
+        "DEFAULT",
+        "pmr",
+        "relaxseats"
+       ],
+       "status": "available",
+       "special": null
+      },
+      {
+       "time": "2026-11-30 13:30",
+       "version": "nlbe",
+       "tags": [
+        "ATMOS",
+        "DEFAULT",
+        "pmr",
+        "relaxseats"
+       ],
+       "status": "available",
+       "special": null
+      },
+      {
+       "time": "2026-11-30 16:00",
+       "version": "nlbe",
+       "tags": [
+        "DEFAULT",
+        "pmr",
+        "relaxseats"
+       ],
+       "status": "available",
+       "special": null
+      },
+      {
+       "time": "2026-11-30 19:15",
+       "version": "vobe",
+       "tags": [
+        "DEFAULT",
+        "pmr",
+        "relaxseats"
+       ],
+       "status": "available",
+       "special": null
+      },
+      {
+       "time": "2026-12-01 13:30",
+       "version": "nlbe",
+       "tags": [
+        "ATMOS",
+        "DEFAULT",
+        "pmr",
+        "relaxseats"
+       ],
+       "status": "available",
+       "special": null
+      },
+      {
+       "time": "2026-12-01 16:00",
+       "version": "nlbe",
+       "tags": [
+        "DEFAULT",
+        "pmr",
+        "relaxseats"
+       ],
+       "status": "available",
+       "special": null
+      },
+      {
+       "time": "2026-12-01 20:00",
+       "version": "vobe",
+       "tags": [
+        "DEFAULT",
+        "pmr",
+        "relaxseats"
+       ],
+       "status": "available",
+       "special": null
+      }
+     ],
+     "posterThumb": "data/posters/3b4288ee2b00c9d5.jpg"
     },
     {
      "title": "Paper Tiger",
@@ -2667,18 +2596,6 @@
       "2026-12-01"
      ],
      "showtimes": [
-      {
-       "time": "2026-11-29 13:30",
-       "version": "vobe",
-       "tags": [
-        "ATMOS",
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
       {
        "time": "2026-11-29 16:45",
        "version": "vobe",
@@ -2949,40 +2866,6 @@
      ],
      "showtimes": [],
      "posterThumb": "data/posters/373af6d4d3595227.jpg"
-    },
-    {
-     "title": "Mini Movie Club: Peppa's Kerst",
-     "originalTitle": "Mini Movie Club: Peppa's Kerst",
-     "year": 2026,
-     "duration": 60,
-     "directors": [],
-     "genres": [
-      "Famille"
-     ],
-     "releaseAt": "2026-11-14",
-     "url": "https://www.pathe.be/nl/films/mini-movie-club-peppa-s-kerst-56171",
-     "poster": "https://media.pathe.be/movie/alex/HO00003746/poster/md/2/movie&uuid=7E3C1BE7-4365-45D9-BD08-80EAD87FD04E",
-     "slug": "mini-movie-club-peppa-s-kerst-56171",
-     "isNew": false,
-     "isComingSoon": false,
-     "specialEvent": false,
-     "allDays": [
-      "2026-11-29"
-     ],
-     "showtimes": [
-      {
-       "time": "2026-11-29 11:00",
-       "version": "nlbe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      }
-     ],
-     "posterThumb": "data/posters/4e5c528e7d59ebbf.jpg"
     },
     {
      "title": "Ebenezer",
@@ -3301,28 +3184,6 @@
      ],
      "showtimes": [
       {
-       "time": "2026-11-29 11:00",
-       "version": "nlbe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
-      {
-       "time": "2026-11-29 13:15",
-       "version": "nlbe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
-      {
        "time": "2026-11-29 15:15",
        "version": "nlbe",
        "tags": [
@@ -3403,28 +3264,6 @@
      ],
      "showtimes": [
       {
-       "time": "2026-11-29 11:00",
-       "version": "nlbe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
-      {
-       "time": "2026-11-29 13:15",
-       "version": "nlbe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
-      {
        "time": "2026-11-29 15:15",
        "version": "nlbe",
        "tags": [
@@ -3473,17 +3312,6 @@
      ],
      "showtimes": [
       {
-       "time": "2026-11-29 13:30",
-       "version": "nlbe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
-      {
        "time": "2026-11-29 15:40",
        "version": "nlbe",
        "tags": [
@@ -3514,21 +3342,9 @@
      "isComingSoon": false,
      "specialEvent": false,
      "allDays": [
-      "2026-11-29",
       "2026-12-01"
      ],
      "showtimes": [
-      {
-       "time": "2026-11-29 11:00",
-       "version": "vobe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
       {
        "time": "2026-12-01 20:00",
        "version": "vobe",
