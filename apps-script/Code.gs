@@ -28,6 +28,7 @@ const GENT = ['sphinx-gent', 'studio-skoop-gent', 'kinepolis-gent'];
 const SHORT = { 'pathe-sint-niklaas': 'Pathé', 'sphinx-gent': 'Sphinx Gent', 'studio-skoop-gent': 'Skoop Gent' };
 const OFFICE_DAYS = [1, 2, 4]; // Mon, Tue, Thu (JS getUTCDay)
 const MAX_POSTERS = 15;
+const MAX_ALSO = 8; // other fitting showtimes listed per film
 const PREFIX = /^\s*(fan event|ladies night|family day|mini movie club|cine ?seniors|cin[eé] ?seniors|siniclub|cin[eé][ -]?club|film ?marathon|avant[ -]premi[eè]re|preview|sneak preview|re-?release|classics?|cult)\s*[:\-–]\s*/i;
 const MIN = 60 * 1000;
 const CINEMA_ADDR = { 'pathe-sint-niklaas': 'Pathé Sint-Niklaas, 9100 Sint-Niklaas, Belgium',
@@ -343,7 +344,7 @@ function plan(scs, busy) {
   const also = {};
   fit.slice().sort((a, b) => (a.gent - b.gent) || (a.t - b.t)).forEach(s => {
     const n = s.w.norm;
-    if (covered.has(n) && !chosen.has(s.key) && (also[n] || []).length < 3) (also[n] = also[n] || []).push(s);
+    if (covered.has(n) && !chosen.has(s.key) && (also[n] || []).length < MAX_ALSO) (also[n] = also[n] || []).push(s);
   });
   return { days, also, covered };
 }
@@ -394,8 +395,11 @@ function render(now, days, also, others, sentKeys, test, posterCid, warnings, ho
         : badge(w.rating ? `Re-release · you rated ★${w.rating}` : 'Re-release · ♥ liked', '#8e4ec6');
       const isNew = !test && !sentKeys.has(s.key);
       const al = also[w.norm] || [];
-      const alsoTxt = al.length ? `<div style="font-size:12px;color:#6b7280;margin-top:5px">Also: ${esc(al.map(a =>
-        fmt(a.t, 'EEE d HH:mm') + (a.w.cinema === w.cinema ? '' : ` (${SHORT[a.w.cinema] || ''})`) + (!test && !sentKeys.has(a.key) ? ' new' : '') + (holdOf(a) ? ' (placeholder)' : '')).join(' · '))}</div>` : '';
+      const alsoTxt = al.length ? `<div style="font-size:11px;color:#6b7280;margin-top:6px">Other times that fit:</div><div style="margin-top:2px">` + al.map(a => {
+        const gentA = GENT.includes(a.w.cinema);
+        const label = fmt(a.t, 'EEE d MMM HH:mm') + (a.w.cinema === w.cinema ? '' : ` · ${SHORT[a.w.cinema] || ''}`) + (holdOf(a) ? ' · placeholder' : '');
+        return `<span style="display:inline-block;background-color:${gentA ? '#e6f7f4' : '#eef2ff'};color:${gentA ? '#0b6b5e' : '#3730a3'};border-radius:999px;padding:2px 8px;font-size:12px;margin:0 4px 4px 0">${esc(label)}${!test && !sentKeys.has(a.key) ? ' <b>new</b>' : ''}</span>`;
+      }).join('') + '</div>' : '';
       const hold = holdOf(s);
       const holdTxt = hold ? `<div style="font-size:12px;color:#9a3412;background-color:#fff7ed;border-radius:4px;padding:3px 6px;margin-top:5px;display:inline-block">&#9888;&#65039; Overlaps placeholder “?${esc(hold)}”</div>` : '';
       o.push(`<tr><td width="58" style="padding:9px 0 9px 12px;vertical-align:top;text-align:center"><div style="font-size:16px;font-weight:bold">${fmt(s.t, 'HH:mm')}</div>` +
@@ -466,8 +470,6 @@ function main(test) {
   const wf = wantedFilms(data, readExcludes(), now);
   let { scs, dubbed } = allScreenings(wf, now);
 
-  const unsent = scs.filter(s => s.ok && !sent.keys.has(s.key));
-  if (!unsent.length && !test) return noNews(now, data, wf, scs, sent, warnings, 'No new screenings of your films since the last email.');
 
   const last = scs.reduce((m, s) => Math.max(m, s.t), now) + 24 * 3600000;
   const fixedCal = readCalendar(now, last);
@@ -491,7 +493,8 @@ function main(test) {
 
   const shown = days.flatMap(x => x.chain).concat(Object.values(also).flat());
   const fresh = shown.filter(s => !sent.keys.has(s.key));
-  if (!fresh.length && !test) return noNews(now, data, wf, scs, sent, warnings, 'No new screenings that fit your calendar since the last email.');
+  // always send the full current plan (repeats included); 'NEW' only marks what wasn't in earlier emails
+  if (!days.length && !test) return noNews(now, data, wf, scs, sent, warnings, 'None of your films fit your calendar right now.');
 
   // posters
   const inlineImages = {}, posterCid = {};
