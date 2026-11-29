@@ -287,12 +287,15 @@ function hasTicket(w, sage) {
     (new RegExp('\\b' + n.replace(/[.*+?^${}()|[\]\\]/g, '\\$&') + '\\b').test(ev) || (ev.length >= 3 && n.includes(ev)))));
 }
 
-function bestChain(scs) {
+// rarity: films with few fitting showtimes go first, so a film that fits only once isn't pushed out
+// by one that could also be seen on another day
+function bestChain(scs, rarity) {
+  const rare = ch => Math.round(ch.reduce((x, s) => x + (rarity ? rarity(s) : 0), 0) * 1000);
   scs = scs.slice().sort((a, b) => a.t - b.t);
   let best = null, bestScore = null;
-  function better(sc) { if (!bestScore) return true; for (let i = 0; i < 3; i++) { if (sc[i] !== bestScore[i]) return sc[i] > bestScore[i]; } return false; }
+  function better(sc) { if (!bestScore) return true; for (let i = 0; i < sc.length; i++) { if (sc[i] !== bestScore[i]) return sc[i] > bestScore[i]; } return false; }
   function dfs(chain, used, wait) {
-    if (chain.length) { const sc = [chain.length, -wait, -chain[0].t]; if (better(sc)) { bestScore = sc; best = chain.slice(); } }
+    if (chain.length) { const sc = [chain.length, rare(chain), -wait, -chain[0].t]; if (better(sc)) { bestScore = sc; best = chain.slice(); } }
     const last = chain[chain.length - 1];
     for (const s of scs) {
       if (used.has(s.w.norm)) continue;
@@ -319,18 +322,19 @@ function plan(scs, busy) {
   const isGent = k => GENT.includes(k.split('|')[1]);
   const tiers = [k => !isGent(k) && isWeekday(k), k => !isGent(k) && !isWeekday(k), k => isGent(k) && isWeekday(k), k => isGent(k) && !isWeekday(k)];
   const covered = new Set(), days = [], usedGroups = new Set();
+  const rarity = s => 1 / fit.filter(x => x.w.norm === s.w.norm && !covered.has(x.w.norm)).length;
   tiers.forEach(tier => {
     for (;;) {
       let pick = null, pickScore = null;
       Object.keys(groups).forEach(k => {
         if (!tier(k) || usedGroups.has(k)) return;
         let pool = groups[k].filter(s => !covered.has(s.w.norm));
-        let ch = bestChain(pool);
-        while (ch.length && !chainOk(ch)) { const lastS = ch[ch.length - 1]; pool = pool.filter(s => s !== lastS); ch = bestChain(pool); }
+        let ch = bestChain(pool, rarity);
+        while (ch.length && !chainOk(ch)) { const lastS = ch[ch.length - 1]; pool = pool.filter(s => s !== lastS); ch = bestChain(pool, rarity); }
         if (!ch.length) return;
         let wait = 0; for (let i = 1; i < ch.length; i++) wait += Math.max(0, (ch[i].t - ch[i - 1].t) / MIN - ch[i - 1].dur);
         const d = dow(ch[0].t);
-        const score = [ch.length, -wait, d === 1 ? 1 : 0, -ch[0].t];
+        const score = [ch.length, Math.round(ch.reduce((x, s) => x + rarity(s), 0) * 1000), -wait, d === 1 ? 1 : 0, -ch[0].t];
         let isBetter = !pickScore;
         if (pickScore) for (let i = 0; i < score.length; i++) { if (score[i] !== pickScore[i]) { isBetter = score[i] > pickScore[i]; break; } }
         if (isBetter) { pick = { k, ch }; pickScore = score; }
@@ -487,7 +491,7 @@ function main(test) {
     seen.add(n);
     const mine = scs.filter(x => x.w.norm === n), okT = mine.filter(x => x.ok);
     let why;
-    if (okT.length) { const [a, b] = windowOf(okT[0]); why = `${fmt(okT[0].t, 'EEE d HH:mm')} (${SHORT[okT[0].w.cinema] || ''}) clashes with “${clash(a, b, fixedCal.busy, okT[0].w.cinema)}”`; }
+    if (okT.length) { const [a, b] = windowOf(okT[0]); const what = clash(a, b, fixedCal.busy, okT[0].w.cinema); why = `${fmt(okT[0].t, 'EEE d HH:mm')} (${SHORT[okT[0].w.cinema] || ''}) ` + (what ? `clashes with “${what}”` : 'overlaps another suggestion'); }
     else why = 'only during work hours: ' + mine.slice(0, 2).map(x => fmt(x.t, 'EEE d HH:mm')).join(', ');
     others.push([s.w.display, why]);
   });
