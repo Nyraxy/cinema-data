@@ -28,7 +28,9 @@ const GENT = ['sphinx-gent', 'studio-skoop-gent', 'kinepolis-gent'];
 const SHORT = { 'pathe-sint-niklaas': 'Pathé', 'sphinx-gent': 'Sphinx Gent', 'studio-skoop-gent': 'Skoop Gent' };
 const OFFICE_DAYS = [1, 2, 4]; // Mon, Tue, Thu (JS getUTCDay)
 const MAX_POSTERS = 15;
-const MAX_ALSO = 8; // other fitting showtimes listed per film
+const MAX_ALSO = 8;
+const NEAR_DRIVE = 20; // Wed/Fri: an event within this many minutes' drive of the cinema...
+const NEAR_GAP = 90;   // ...starting/ending within this many minutes of the film makes the screening worth suggesting // other fitting showtimes listed per film
 const PREFIX = /^\s*(fan event|ladies night|family day|mini movie club|cine ?seniors|cin[eé] ?seniors|siniclub|cin[eé][ -]?club|film ?marathon|avant[ -]premi[eè]re|preview|sneak preview|re-?release|classics?|cult)\s*[:\-–]\s*/i;
 const MIN = 60 * 1000;
 const CINEMA_ADDR = { 'pathe-sint-niklaas': 'Pathé Sint-Niklaas, 9100 Sint-Niklaas, Belgium',
@@ -266,7 +268,8 @@ function allScreenings(wf, now) {
       let ok = false;
       if (OFFICE_DAYS.includes(d)) ok = mins >= (gent ? 17 * 60 : 16 * 60);
       else if (d === 0 || d === 6) ok = true;
-      out.push({ w, t, time: s.time, dur, gent, ok, key: keyOf(w.display, w.cinema, s.time) });
+      const nearOnly = !ok && (d === 3 || d === 5) && mins >= 16 * 60; // Wed/Fri: only when you're nearby anyway (see main)
+      out.push({ w, t, time: s.time, dur, gent, ok, nearOnly, key: keyOf(w.display, w.cinema, s.time) });
     });
   });
   return { scs: out, dubbed };
@@ -403,15 +406,16 @@ function render(now, days, also, others, sentKeys, test, posterCid, warnings, ho
       const al = also[w.norm] || [];
       const alsoTxt = al.length ? `<div style="font-size:11px;color:#6b7280;margin-top:6px">Other times that fit:</div><div style="margin-top:2px">` + al.map(a => {
         const gentA = GENT.includes(a.w.cinema);
-        const label = fmt(a.t, 'EEE d MMM HH:mm') + (a.w.cinema === w.cinema ? '' : ` · ${SHORT[a.w.cinema] || ''}`) + (holdOf(a) ? ' · placeholder' : '');
+        const label = fmt(a.t, 'EEE d MMM HH:mm') + (a.w.cinema === w.cinema ? '' : ` · ${SHORT[a.w.cinema] || ''}`) + (holdOf(a) ? ' · placeholder' : '') + (a.near ? ' · \uD83D\uDCCD ' + a.near : '');
         return `<span style="display:inline-block;background-color:${gentA ? '#e6f7f4' : '#eef2ff'};color:${gentA ? '#0b6b5e' : '#3730a3'};border-radius:999px;padding:2px 8px;font-size:12px;margin:0 4px 4px 0">${esc(label)}${!test && !sentKeys.has(a.key) ? ' <b>new</b>' : ''}</span>`;
       }).join('') + '</div>' : '';
       const hold = holdOf(s);
+      const nearTxt = s.near ? `<div style="font-size:12px;color:#065f46;background-color:#ecfdf5;border-radius:4px;padding:3px 6px;margin-top:5px;display:inline-block">&#128205; ${esc(s.near)}</div>` : '';
       const holdTxt = hold ? `<div style="font-size:12px;color:#9a3412;background-color:#fff7ed;border-radius:4px;padding:3px 6px;margin-top:5px;display:inline-block">&#9888;&#65039; Overlaps placeholder “?${esc(hold)}”</div>` : '';
       o.push(`<tr><td width="58" style="padding:9px 0 9px 12px;vertical-align:top;text-align:center"><div style="font-size:16px;font-weight:bold">${fmt(s.t, 'HH:mm')}</div>` +
         `<div style="font-size:11px;color:#6b7280">until ~${fmt(end, 'HH:mm')}</div></td><td width="62" style="padding:9px 8px;vertical-align:top">${img}</td>` +
         `<td style="padding:9px 12px 9px 0;vertical-align:top"><a href="${esc(f.url || f.cinebelUrl || '#')}" style="font-size:15px;font-weight:bold;color:#111827;text-decoration:none">${esc(w.display)}</a>` +
-        `${isNew ? badge('NEW', '#e5484d', ';margin-left:4px') : ''}<div style="font-size:12px;color:#6b7280;margin-top:3px">${esc(meta)}</div><div style="margin-top:5px">${kb}</div>${holdTxt}${alsoTxt}</td></tr>`);
+        `${isNew ? badge('NEW', '#e5484d', ';margin-left:4px') : ''}<div style="font-size:12px;color:#6b7280;margin-top:3px">${esc(meta)}</div><div style="margin-top:5px">${kb}</div>${nearTxt}${holdTxt}${alsoTxt}</td></tr>`);
     });
     o.push('</table></td></tr>');
   });
@@ -481,6 +485,14 @@ function main(test) {
   const fixedCal = readCalendar(now, last);
   const ticket = new Set(wf.filter(w => hasTicket(w, fixedCal.sage)).map(w => w.norm));
   scs = scs.filter(s => !ticket.has(s.w.norm));
+  // Wed/Fri evenings: suggest only when the cinema is on the way to (or from) another plan
+  scs.forEach(s => {
+    if (!s.nearOnly) return;
+    const end = s.t + (15 + s.dur) * MIN;
+    const ev = fixedCal.busy.find(e => e.loc && ((e.s >= end && e.s - end <= NEAR_GAP * MIN) || (e.e <= s.t && s.t - e.e <= NEAR_GAP * MIN))
+      && driveMin(s.w.cinema, e.loc) <= NEAR_DRIVE);
+    if (ev) { s.ok = true; s.near = (ev.s >= end ? 'right before ' : 'right after ') + ev.title; }
+  });
   const { days, also, covered } = plan(scs, fixedCal.busy);
 
   // other options
