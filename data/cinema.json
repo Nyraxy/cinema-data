@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-11-30T07:33:46.292Z",
+ "generatedAt": "2026-11-30T10:22:43.093Z",
  "status": {
   "cinemas": {
    "pathe-sint-niklaas": "fresh: 44 films",
@@ -7,7 +7,7 @@
    "studio-skoop-gent": "fresh: 12 films"
   },
   "watchlist": "letterboxd: 1348",
-  "watched": "1987 films (1839 rated, 1179 liked); history from export + new watches added automatically",
+  "watched": "2036 films (1841 rated, 1181 liked); history from export + new watches added automatically",
   "errors": []
  },
  "cinemas": [
@@ -16030,7 +16030,7 @@
    {
     "name": "Eurovision Song Contest: The Story of Fire Saga (2020)",
     "slug": "eurovision-song-contest-the-story-of-fire-saga",
-    "rating": 4,
+    "rating": 3.5,
     "liked": true
    },
    {
@@ -21490,6 +21490,300 @@
    {
     "name": "Friends: The Reunion (2021)",
     "slug": "friends-the-reunion",
+    "rating": null,
+    "liked": false
+   },
+   {
+    "name": "James Acaster: Cold Lasagne Hate Myself 1999 (2020)",
+    "slug": "james-acaster-cold-lasagne-hate-myself-1999",
+    "rating": 3.5,
+    "liked": true
+   },
+   {
+    "name": "Ellen DeGeneres: Relatable (2018)",
+    "slug": "ellen-degeneres-relatable",
+    "rating": null,
+    "liked": false
+   },
+   {
+    "name": "Patton Oswalt: I Love Everything (2020)",
+    "slug": "patton-oswalt-i-love-everything",
+    "rating": null,
+    "liked": false
+   },
+   {
+    "name": "Dave Chappelle: Equanimity (2017)",
+    "slug": "dave-chappelle-equanimity",
+    "rating": null,
+    "liked": false
+   },
+   {
+    "name": "Daniel Sloss: Live Shows (2018)",
+    "slug": "daniel-sloss-live-shows",
+    "rating": null,
+    "liked": false
+   },
+   {
+    "name": "James Acaster: Repertoire (2018)",
+    "slug": "james-acaster-repertoire",
+    "rating": 4.5,
+    "liked": true
+   },
+   {
+    "name": "Jim Gaffigan: Quality Time (2019)",
+    "slug": "jim-gaffigan-quality-time",
+    "rating": null,
+    "liked": false
+   },
+   {
+    "name": "Jimmy O. Yang: Good Deal (2020)",
+    "slug": "jimmy-o-yang-good-deal",
+    "rating": null,
+    "liked": false
+   },
+   {
+    "name": "Ed Gamble: Blood Sugar (2019)",
+    "slug": "ed-gamble-blood-sugar",
+    "rating": null,
+    "liked": false
+   },
+   {
+    "name": "Anne Edmonds: What's Wrong With You (2020)",
+    "slug": "anne-edmonds-whats-wrong-with-you",
+    "rating": null,
+    "liked": false
+   },
+   {
+    "name": "Invincible: Atom Eve (2023)",
+    "slug": "invincible-atom-eve",
+    "rating": null,
+    "liked": false
+   },
+   {
+    "name": "Nate Bargatze: Hello World (2023)",
+    "slug": "nate-bargatze-hello-world",
+    "rating": null,
+    "liked": false
+   },
+   {
+    "name": "Iliza Shlesinger: A Different Animal (2025)",
+    "slug": "iliza-shlesinger-a-different-animal",
+    "rating": null,
+    "liked": false
+   },
+   {
+    "name": "Ryan Hamilton: Happy Face (2017)",
+    "slug": "ryan-hamilton-happy-face",
+    "rating": null,
+    "liked": false
+   },
+   {
+    "name": "Jerry Before Seinfeld (2017)",
+    "slug": "jerry-before-seinfeld",
+    "rating": null,
+    "liked": false
+   },
+   {
+    "name": "Jimmy Carr: Funny Business (2016)",
+    "slug": "jimmy-carr-funny-business",
+    "rating": null,
+    "liked": false
+   },
+   {
+    "name": "Jack Whitehall: At Large (2017)",
+    "slug": "jack-whitehall-at-large",
+    "rating": null,
+    "liked": false
+   },
+   {
+    "name": "Patton Oswalt: Annihilation (2017)",
+    "slug": "patton-oswalt-annihilation",
+    "rating": null,
+    "liked": false
+   },
+   {
+    "name": "Chris Rock: Tamborine (2018)",
+    "slug": "chris-rock-tamborine",
+    "rating": null,
+    "liked": false
+   },
+   {
+    "name": "Neal Brennan: 3 Mics (2017)",
+    "slug": "neal-brennan-3-mics",
+    "rating": null,
+    "liked": false
+   },
+   {
+    "name": "Russell Howard: Recalibrate (2017)",
+    "slug": "russell-howard-recalibrate",
+    "rating": null,
+    "liked": false
+   },
+   {
+    "name": "Sarah Silverman: A Speck of Dust (2017)",
+    "slug": "sarah-silverman-a-speck-of-dust",
+    "rating": null,
+    "liked": false
+   },
+   {
+    "name": "I'm Brent Morin (2015)",
+    "slug": "im-brent-morin",
+    "rating": null,
+    "liked": false
+   },
+   {
+    "name": "Gad Elmaleh: American Dream (2018)",
+    "slug": "gad-elmaleh-american-dream",
+    "rating": null,
+    "liked": false
+   },
+   {
+    "name": "Garfunkel and Oates: Trying to be Special (2016)",
+    "slug": "garfunkel-and-oates-trying-to-be-special",
+    "rating": null,
+    "liked": false
+   },
+   {
+    "name": "Greg Davies: You Magnificent Beast (2018)",
+    "slug": "greg-davies-you-magnificent-beast",
+    "rating": null,
+    "liked": false
+   },
+   {
+    "name": "Iliza Shlesinger: Confirmed Kills (2016)",
+    "slug": "iliza-shlesinger-confirmed-kills",
+    "rating": null,
+    "liked": false
+   },
+   {
+    "name": "Iliza Shlesinger: Elder Millennial (2018)",
+    "slug": "iliza-shlesinger-elder-millennial",
+    "rating": null,
+    "liked": false
+   },
+   {
+    "name": "Demetri Martin: The Overthinker (2018)",
+    "slug": "demetri-martin-the-overthinker",
+    "rating": null,
+    "liked": false
+   },
+   {
+    "name": "Jen Kirkman: Just Keep Livin'? (2017)",
+    "slug": "jen-kirkman-just-keep-livin",
+    "rating": null,
+    "liked": false
+   },
+   {
+    "name": "Gabriel Iglesias: I'm Sorry for What I Said When I Was Hungry (2016)",
+    "slug": "gabriel-iglesias-im-sorry-for-what-i-said-when-i-was-hungry",
+    "rating": null,
+    "liked": false
+   },
+   {
+    "name": "Vir Das: Losing It (2018)",
+    "slug": "vir-das-losing-it",
+    "rating": null,
+    "liked": false
+   },
+   {
+    "name": "RUSSELL BRAND: RE:BIRTH (2018)",
+    "slug": "russell-brand-re-birth",
+    "rating": null,
+    "liked": false
+   },
+   {
+    "name": "Trevor Noah: Son of Patricia (2018)",
+    "slug": "trevor-noah-son-of-patricia",
+    "rating": null,
+    "liked": false
+   },
+   {
+    "name": "John Mulaney: Kid Gorgeous at Radio City (2018)",
+    "slug": "john-mulaney-kid-gorgeous-at-radio-city",
+    "rating": null,
+    "liked": false
+   },
+   {
+    "name": "Fyre (2018)",
+    "slug": "fyre-2018",
+    "rating": null,
+    "liked": false
+   },
+   {
+    "name": "Gabriel \"Fluffy\" Iglesias: One Show Fits All (2019)",
+    "slug": "gabriel-fluffy-iglesias-one-show-fits-all",
+    "rating": null,
+    "liked": false
+   },
+   {
+    "name": "Jim Gaffigan: Cinco (2017)",
+    "slug": "jim-gaffigan-cinco",
+    "rating": null,
+    "liked": false
+   },
+   {
+    "name": "Mo Amer: The Vagabond (2018)",
+    "slug": "mo-amer-the-vagabond",
+    "rating": null,
+    "liked": false
+   },
+   {
+    "name": "The Lonely Island Presents: The Unauthorized Bash Brothers Experience (2019)",
+    "slug": "the-lonely-island-presents-the-unauthorized-bash-brothers-experience",
+    "rating": null,
+    "liked": false
+   },
+   {
+    "name": "Jim Jefferies: Bare (2014)",
+    "slug": "jim-jefferies-bare",
+    "rating": null,
+    "liked": false
+   },
+   {
+    "name": "Jim Jefferies: Freedumb (2016)",
+    "slug": "jim-jefferies-freedumb",
+    "rating": null,
+    "liked": false
+   },
+   {
+    "name": "Jim Jefferies: This Is Me Now (2018)",
+    "slug": "jim-jefferies-this-is-me-now",
+    "rating": null,
+    "liked": false
+   },
+   {
+    "name": "Iliza Shlesinger: War Paint (2013)",
+    "slug": "iliza-shlesinger-war-paint",
+    "rating": null,
+    "liked": false
+   },
+   {
+    "name": "Dave Chappelle: Sticks & Stones (2019)",
+    "slug": "dave-chappelle-sticks-stones",
+    "rating": null,
+    "liked": false
+   },
+   {
+    "name": "Aziz Ansari: Right Now (2019)",
+    "slug": "aziz-ansari-right-now",
+    "rating": null,
+    "liked": false
+   },
+   {
+    "name": "Seth Meyers: Lobby Baby (2019)",
+    "slug": "seth-meyers-lobby-baby",
+    "rating": null,
+    "liked": false
+   },
+   {
+    "name": "Jimmy Carr: The Best of Ultimate Gold Greatest Hits (2019)",
+    "slug": "jimmy-carr-the-best-of-ultimate-gold-greatest-hits",
+    "rating": null,
+    "liked": false
+   },
+   {
+    "name": "Jeff Garlin: Our Man in Chicago (2019)",
+    "slug": "jeff-garlin-our-man-in-chicago",
     "rating": null,
     "liked": false
    }
