@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-11-30T19:39:38.768Z",
+ "generatedAt": "2026-11-30T20:33:07.670Z",
  "status": {
   "cinemas": {
    "pathe-sint-niklaas": "fresh: 51 films",
@@ -4819,21 +4819,9 @@
      "isComingSoon": false,
      "specialEvent": false,
      "allDays": [
-      "2026-11-30",
       "2026-12-01"
      ],
      "showtimes": [
-      {
-       "time": "2026-11-30 20:30",
-       "version": "vobe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
       {
        "time": "2026-12-01 14:30",
        "version": "vobe",
