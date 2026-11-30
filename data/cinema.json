@@ -1,12 +1,12 @@
 {
- "generatedAt": "2026-11-30T19:06:34.035Z",
+ "generatedAt": "2026-11-30T19:39:38.768Z",
  "status": {
   "cinemas": {
    "pathe-sint-niklaas": "fresh: 51 films",
    "sphinx-gent": "fresh: 24 films",
    "studio-skoop-gent": "fresh: 22 films"
   },
-  "watchlist": "letterboxd: 1348",
+  "watchlist": "letterboxd: 1349",
   "watched": "2036 films (1841 rated, 1181 liked); history from export + new watches added automatically",
   "errors": []
  },
@@ -3120,7 +3120,6 @@
      "isComingSoon": false,
      "specialEvent": false,
      "allDays": [
-      "2026-11-30",
       "2026-12-01",
       "2026-12-02",
       "2026-12-03",
@@ -3131,17 +3130,6 @@
       "2026-12-08"
      ],
      "showtimes": [
-      {
-       "time": "2026-11-30 20:15",
-       "version": "vobe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
       {
        "time": "2026-12-01 13:30",
        "version": "vobe",
@@ -3858,7 +3846,6 @@
      "isComingSoon": false,
      "specialEvent": false,
      "allDays": [
-      "2026-11-30",
       "2026-12-01",
       "2026-12-02",
       "2026-12-03",
@@ -3869,17 +3856,6 @@
       "2026-12-08"
      ],
      "showtimes": [
-      {
-       "time": "2026-11-30 20:15",
-       "version": "nlbe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
       {
        "time": "2026-12-01 14:30",
        "version": "nlbe",
@@ -4124,7 +4100,6 @@
      "isComingSoon": false,
      "specialEvent": false,
      "allDays": [
-      "2026-11-30",
       "2026-12-01",
       "2026-12-02",
       "2026-12-03",
@@ -4135,18 +4110,6 @@
       "2026-12-08"
      ],
      "showtimes": [
-      {
-       "time": "2026-11-30 20:15",
-       "version": "vobe",
-       "tags": [
-        "ATMOS",
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
       {
        "time": "2026-12-01 14:30",
        "version": "vobe",
@@ -4592,7 +4555,6 @@
      "isComingSoon": false,
      "specialEvent": false,
      "allDays": [
-      "2026-11-30",
       "2026-12-01",
       "2026-12-02",
       "2026-12-03",
@@ -4603,17 +4565,6 @@
       "2026-12-08"
      ],
      "showtimes": [
-      {
-       "time": "2026-11-30 20:15",
-       "version": "vobe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
       {
        "time": "2026-12-01 14:30",
        "version": "vobe",
@@ -8179,6 +8130,10 @@
  "letterboxd": {
   "user": "Nyrax",
   "watchlist": [
+   {
+    "slug": "voltron",
+    "name": "Voltron"
+   },
    {
     "slug": "a-beautiful-mind",
     "name": "A Beautiful Mind (2001)"
