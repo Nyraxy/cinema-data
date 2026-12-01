@@ -1,16 +1,14 @@
 {
- "generatedAt": "2026-12-01T14:05:30.244Z",
+ "generatedAt": "2026-12-01T16:58:31.119Z",
  "status": {
   "cinemas": {
-   "pathe-sint-niklaas": "stale: 51 films",
+   "pathe-sint-niklaas": "fresh: 50 films",
    "sphinx-gent": "fresh: 24 films",
    "studio-skoop-gent": "fresh: 22 films"
   },
   "watchlist": "letterboxd: 1349",
   "watched": "2036 films (1841 rated, 1181 liked); history from export + new watches added automatically",
-  "errors": [
-   "cinema Pathé Sint-Niklaas: pathe /api/cinema/cinema-pathe-sint-niklaas/shows?language=nl: gave up"
-  ]
+  "errors": []
  },
  "cinemas": [
   {
@@ -81,7 +79,7 @@
      ],
      "releaseAt": "2027-02-03",
      "url": "https://www.pathe.be/nl/films/siniclub-violette-57162",
-     "poster": null,
+     "poster": "https://media.pathe.be/movie/alex/HO00003866/poster/md/1/movie&uuid=83AE0B6D-5809-4E6F-979C-7499709DE7E0",
      "slug": "siniclub-violette-57162",
      "isNew": false,
      "isComingSoon": true,
@@ -91,7 +89,8 @@
       "2027-02-14",
       "2027-02-16"
      ],
-     "showtimes": []
+     "showtimes": [],
+     "posterThumb": "data/posters/b42b339b009e514e.jpg"
     },
     {
      "title": "La Bayadère (Opéra National de Paris)",
@@ -1657,7 +1656,7 @@
      ],
      "releaseAt": "2026-12-16",
      "url": "https://www.pathe.be/nl/films/home-alone-50280",
-     "poster": "https://media.pathe.be/movie/alex/HO00003099/poster/md/3/movie&uuid=46D06DDA-A449-4050-8240-9408802E42DF",
+     "poster": "https://media.pathe.be/movie/alex/HO00003099/poster/md/4/movie&uuid=12805E09-6D13-41AE-B1CD-C339481AF525",
      "slug": "home-alone-50280",
      "isNew": false,
      "isComingSoon": true,
@@ -1678,7 +1677,7 @@
        "special": null
       }
      ],
-     "posterThumb": "data/posters/cea502b9ac2fd4f0.jpg"
+     "posterThumb": "data/posters/219a458ad16f417e.jpg"
     },
     {
      "title": "Mini Movie Club: Dikkie Dik krijgt bezoek",
@@ -1692,7 +1691,7 @@
      ],
      "releaseAt": "2026-12-16",
      "url": "https://www.pathe.be/nl/films/mini-movie-club-dikkie-dik-krijgt-bezoek-57003",
-     "poster": null,
+     "poster": "https://media.pathe.be/movie/alex/HO00003837/poster/md/1/movie&uuid=29E69CD9-461E-4032-AC93-B336FA915207",
      "slug": "mini-movie-club-dikkie-dik-krijgt-bezoek-57003",
      "isNew": false,
      "isComingSoon": true,
@@ -1724,7 +1723,8 @@
        "status": "available",
        "special": null
       }
-     ]
+     ],
+     "posterThumb": "data/posters/ce4ee7392d5670db.jpg"
     },
     {
      "title": "Dune : Part Three Exclusieve Avant-première",
@@ -3133,17 +3133,6 @@
      ],
      "showtimes": [
       {
-       "time": "2026-12-01 13:30",
-       "version": "vobe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
-      {
        "time": "2026-12-01 17:45",
        "version": "vobe",
        "tags": [
@@ -3358,6 +3347,159 @@
      "posterThumb": "data/posters/7ceb10eceee1e7ba.jpg"
     },
     {
+     "title": "Buddy",
+     "originalTitle": "Buddy",
+     "year": 2026,
+     "duration": 96,
+     "directors": [
+      "Casper Kelly"
+     ],
+     "genres": [
+      "Epouvante-Horreur"
+     ],
+     "releaseAt": "2026-11-25",
+     "url": "https://www.pathe.be/nl/films/buddy-57082",
+     "poster": "https://media.pathe.be/movie/alex/HO00003857/poster/md/2/movie&uuid=0D9425C7-1F64-4941-AA46-F35034110DA8",
+     "slug": "buddy-57082",
+     "isNew": true,
+     "isComingSoon": false,
+     "specialEvent": false,
+     "allDays": [
+      "2026-12-01",
+      "2026-12-02",
+      "2026-12-03",
+      "2026-12-04",
+      "2026-12-05",
+      "2026-12-06",
+      "2026-12-07",
+      "2026-12-08"
+     ],
+     "showtimes": [
+      {
+       "time": "2026-12-01 21:45",
+       "version": "vobe",
+       "tags": [
+        "DEFAULT",
+        "pmr",
+        "relaxseats"
+       ],
+       "status": "available",
+       "special": null
+      },
+      {
+       "time": "2026-12-02 19:45",
+       "version": "vobe",
+       "tags": [
+        "DEFAULT",
+        "pmr",
+        "relaxseats"
+       ],
+       "status": "available",
+       "special": null
+      },
+      {
+       "time": "2026-12-02 22:00",
+       "version": "vobe",
+       "tags": [
+        "DEFAULT",
+        "pmr",
+        "relaxseats"
+       ],
+       "status": "available",
+       "special": null
+      },
+      {
+       "time": "2026-12-03 22:00",
+       "version": "vobe",
+       "tags": [
+        "DEFAULT",
+        "pmr",
+        "relaxseats"
+       ],
+       "status": "available",
+       "special": null
+      },
+      {
+       "time": "2026-12-04 22:30",
+       "version": "vobe",
+       "tags": [
+        "DEFAULT",
+        "pmr",
+        "relaxseats"
+       ],
+       "status": "available",
+       "special": null
+      },
+      {
+       "time": "2026-12-05 20:15",
+       "version": "vobe",
+       "tags": [
+        "DEFAULT",
+        "pmr",
+        "relaxseats"
+       ],
+       "status": "available",
+       "special": null
+      },
+      {
+       "time": "2026-12-05 22:30",
+       "version": "vobe",
+       "tags": [
+        "DEFAULT",
+        "pmr",
+        "relaxseats"
+       ],
+       "status": "available",
+       "special": null
+      },
+      {
+       "time": "2026-12-06 19:50",
+       "version": "vobe",
+       "tags": [
+        "DEFAULT",
+        "pmr",
+        "relaxseats"
+       ],
+       "status": "available",
+       "special": null
+      },
+      {
+       "time": "2026-12-06 22:00",
+       "version": "vobe",
+       "tags": [
+        "DEFAULT",
+        "pmr",
+        "relaxseats"
+       ],
+       "status": "available",
+       "special": null
+      },
+      {
+       "time": "2026-12-07 22:00",
+       "version": "vobe",
+       "tags": [
+        "DEFAULT",
+        "pmr",
+        "relaxseats"
+       ],
+       "status": "available",
+       "special": null
+      },
+      {
+       "time": "2026-12-08 22:00",
+       "version": "vobe",
+       "tags": [
+        "DEFAULT",
+        "pmr",
+        "relaxseats"
+       ],
+       "status": "available",
+       "special": null
+      }
+     ],
+     "posterThumb": "data/posters/43e7f535c2a80c61.jpg"
+    },
+    {
      "title": "Disney's Hexed",
      "originalTitle": "Billie, à la croisée des mondes",
      "year": 2026,
@@ -3386,29 +3528,6 @@
       "2026-12-08"
      ],
      "showtimes": [
-      {
-       "time": "2026-12-01 13:30",
-       "version": "nlbe",
-       "tags": [
-        "ATMOS",
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
-      {
-       "time": "2026-12-01 16:00",
-       "version": "nlbe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
       {
        "time": "2026-12-01 20:00",
        "version": "vobe",
@@ -3648,18 +3767,6 @@
      ],
      "showtimes": [
       {
-       "time": "2026-12-01 14:00",
-       "version": "vobe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats",
-        "selected"
-       ],
-       "status": "available",
-       "special": null
-      },
-      {
        "time": "2026-12-01 19:15",
        "version": "vobe",
        "tags": [
@@ -3673,159 +3780,6 @@
       }
      ],
      "posterThumb": "data/posters/929a920289c26aea.jpg"
-    },
-    {
-     "title": "Buddy",
-     "originalTitle": "Buddy",
-     "year": 2026,
-     "duration": 96,
-     "directors": [
-      "Casper Kelly"
-     ],
-     "genres": [
-      "Epouvante-Horreur"
-     ],
-     "releaseAt": "2026-11-25",
-     "url": "https://www.pathe.be/nl/films/buddy-57082",
-     "poster": "https://media.pathe.be/movie/alex/HO00003857/poster/md/2/movie&uuid=0D9425C7-1F64-4941-AA46-F35034110DA8",
-     "slug": "buddy-57082",
-     "isNew": true,
-     "isComingSoon": false,
-     "specialEvent": false,
-     "allDays": [
-      "2026-12-01",
-      "2026-12-02",
-      "2026-12-03",
-      "2026-12-04",
-      "2026-12-05",
-      "2026-12-06",
-      "2026-12-07",
-      "2026-12-08"
-     ],
-     "showtimes": [
-      {
-       "time": "2026-12-01 21:45",
-       "version": "vobe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
-      {
-       "time": "2026-12-02 19:45",
-       "version": "vobe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
-      {
-       "time": "2026-12-02 22:00",
-       "version": "vobe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
-      {
-       "time": "2026-12-03 22:00",
-       "version": "vobe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
-      {
-       "time": "2026-12-04 22:30",
-       "version": "vobe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
-      {
-       "time": "2026-12-05 20:15",
-       "version": "vobe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
-      {
-       "time": "2026-12-05 22:30",
-       "version": "vobe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
-      {
-       "time": "2026-12-06 19:50",
-       "version": "vobe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
-      {
-       "time": "2026-12-06 22:00",
-       "version": "vobe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
-      {
-       "time": "2026-12-07 22:00",
-       "version": "vobe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
-      {
-       "time": "2026-12-08 22:00",
-       "version": "vobe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      }
-     ],
-     "posterThumb": "data/posters/43e7f535c2a80c61.jpg"
     },
     {
      "title": "Heysel 85",
@@ -3858,28 +3812,6 @@
       "2026-12-08"
      ],
      "showtimes": [
-      {
-       "time": "2026-12-01 14:30",
-       "version": "nlbe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
-      {
-       "time": "2026-12-01 17:15",
-       "version": "nlbe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
       {
        "time": "2026-12-01 19:30",
        "version": "nlbe",
@@ -4112,29 +4044,6 @@
       "2026-12-08"
      ],
      "showtimes": [
-      {
-       "time": "2026-12-01 14:30",
-       "version": "vobe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
-      {
-       "time": "2026-12-01 16:45",
-       "version": "vobe",
-       "tags": [
-        "ATMOS",
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
       {
        "time": "2026-12-01 20:15",
        "version": "vobe",
@@ -4568,28 +4477,6 @@
      ],
      "showtimes": [
       {
-       "time": "2026-12-01 14:30",
-       "version": "vobe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
-      {
-       "time": "2026-12-01 17:30",
-       "version": "vobe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
-      {
        "time": "2026-12-01 20:15",
        "version": "vobe",
        "tags": [
@@ -4802,54 +4689,6 @@
      "posterThumb": "data/posters/279d5ecfe5c1f86c.jpg"
     },
     {
-     "title": "How to Rob a Bank",
-     "originalTitle": "Comment braquer une banque",
-     "year": 2026,
-     "duration": 122,
-     "directors": [
-      "David Leitch"
-     ],
-     "genres": [
-      "Action",
-      "Thriller"
-     ],
-     "releaseAt": "2026-11-11",
-     "url": "https://www.pathe.be/nl/films/how-to-rob-a-bank-56420",
-     "poster": "https://media.pathe.be/movie/alex/HO00003777/poster/md/2/movie&uuid=264AB579-CBFB-4F7A-870C-338EF8A0E40E",
-     "slug": "how-to-rob-a-bank-56420",
-     "isNew": false,
-     "isComingSoon": false,
-     "specialEvent": false,
-     "allDays": [
-      "2026-12-01"
-     ],
-     "showtimes": [
-      {
-       "time": "2026-12-01 14:30",
-       "version": "vobe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
-      {
-       "time": "2026-12-01 16:40",
-       "version": "vobe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      }
-     ],
-     "posterThumb": "data/posters/2624fef1e879eb01.jpg"
-    },
-    {
      "title": "Carnaval",
      "originalTitle": "Carnaval",
      "year": 2026,
@@ -4978,7 +4817,6 @@
      "isComingSoon": false,
      "specialEvent": false,
      "allDays": [
-      "2026-12-01",
       "2026-12-02",
       "2026-12-03",
       "2026-12-04",
@@ -4987,17 +4825,6 @@
       "2026-12-08"
      ],
      "showtimes": [
-      {
-       "time": "2026-12-01 17:00",
-       "version": "vobe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
       {
        "time": "2026-12-02 16:30",
        "version": "vobe",
@@ -5474,7 +5301,6 @@
      "isComingSoon": false,
      "specialEvent": false,
      "allDays": [
-      "2026-12-01",
       "2026-12-02",
       "2026-12-03",
       "2026-12-04",
@@ -5484,28 +5310,6 @@
       "2026-12-08"
      ],
      "showtimes": [
-      {
-       "time": "2026-12-01 14:30",
-       "version": "vobe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
-      {
-       "time": "2026-12-01 17:30",
-       "version": "vobe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
       {
        "time": "2026-12-02 19:30",
        "version": "vobe",
@@ -5620,7 +5424,7 @@
      "posterThumb": "data/posters/020fb9097c9b3d3d.jpg"
     }
    ],
-   "state": "stale"
+   "state": "fresh"
   },
   {
    "id": 994,
