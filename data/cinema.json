@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-01T05:04:05.396Z",
+ "generatedAt": "2026-12-01T08:29:06.427Z",
  "status": {
   "cinemas": {
    "pathe-sint-niklaas": "fresh: 51 films",
@@ -864,7 +864,7 @@
      ],
      "releaseAt": "2026-12-16",
      "url": "https://www.pathe.be/nl/films/avengers-doomsday-55265",
-     "poster": "https://media.pathe.be/movie/alex/HO00003651/poster/md/2/movie&uuid=A48F28F4-1CC9-4CA9-B2F9-5E7670B4C690",
+     "poster": "https://media.pathe.be/movie/alex/HO00003651/poster/md/3/movie&uuid=6CC62707-2940-4530-A44D-59769C8F85D6",
      "slug": "avengers-doomsday-55265",
      "isNew": false,
      "isComingSoon": true,
@@ -1375,7 +1375,7 @@
        "special": null
       }
      ],
-     "posterThumb": "data/posters/62ad93a92945b67a.jpg"
+     "posterThumb": "data/posters/002f33937d683c98.jpg"
     },
     {
      "title": "Dune Part Three",
@@ -1392,7 +1392,7 @@
      ],
      "releaseAt": "2026-12-16",
      "url": "https://www.pathe.be/nl/films/dune-part-three-55295",
-     "poster": "https://media.pathe.be/movie/alex/HO00003653/poster/md/2/movie&uuid=3BDAF126-872C-4B5D-844A-1812918D5738",
+     "poster": "https://media.pathe.be/movie/alex/HO00003653/poster/md/3/movie&uuid=15F0B928-D723-41BA-94E3-B7F950364984",
      "slug": "dune-part-three-55295",
      "isNew": false,
      "isComingSoon": true,
@@ -1639,7 +1639,7 @@
        "special": null
       }
      ],
-     "posterThumb": "data/posters/76d910bd155df6f9.jpg"
+     "posterThumb": "data/posters/f68d5fb3a6d7d72e.jpg"
     },
     {
      "title": "Home Alone",
@@ -1778,7 +1778,7 @@
      ],
      "releaseAt": "2026-12-15",
      "url": "https://www.pathe.be/nl/films/fan-event-avengers-doomsday-56069",
-     "poster": "https://media.pathe.be/movie/alex/HO00003738/poster/md/3/movie&uuid=433BFB5A-2356-4372-A8B3-4FF38056AAFE",
+     "poster": "https://media.pathe.be/movie/alex/HO00003738/poster/md/4/movie&uuid=AD46DC96-E00A-4362-8478-4CB71FD5FFFF",
      "slug": "fan-event-avengers-doomsday-56069",
      "isNew": false,
      "isComingSoon": true,
@@ -1813,7 +1813,7 @@
        "special": null
       }
      ],
-     "posterThumb": "data/posters/edfaa37a3f85ccb1.jpg"
+     "posterThumb": "data/posters/6ea76779573b638a.jpg"
     },
     {
      "title": "Le Lac des Cygnes (Opéra National de Paris)",
@@ -7945,6 +7945,10 @@
   "user": "Nyrax",
   "watchlist": [
    {
+    "slug": "the-gallerist-2026",
+    "name": "The Gallerist (2026)"
+   },
+   {
     "slug": "voltron",
     "name": "Voltron"
    },
@@ -12799,10 +12803,6 @@
    {
     "slug": "m3gan-20",
     "name": "M3GAN 2.0 (2025)"
-   },
-   {
-    "slug": "the-romantic-1",
-    "name": "The Romantic"
    },
    {
     "slug": "along-came-polly",
