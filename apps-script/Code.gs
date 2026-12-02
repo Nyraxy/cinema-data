@@ -278,8 +278,14 @@ function allScreenings(wf, now) {
 function windowOf(s) { const travel = s.gent ? 45 : 30; return [s.t - travel * MIN, s.t + (15 + s.dur + 15) * MIN]; }
 // a..b = the screening's window (travel from home, film, 15 min to leave); events with a location
 // also need the drive between the cinema and that place before/after them
+// is this calendar location the cinema itself? (e.g. a ticket you already booked there)
+const CINEMA_WORDS = { 'pathe-sint-niklaas': /path[eé]/i, 'sphinx-gent': /sphinx/i, 'studio-skoop-gent': /skoop/i };
+function atCinema(cinema, loc) { return !!(cinema && loc && CINEMA_WORDS[cinema] && CINEMA_WORDS[cinema].test(loc)); }
 function clash(a, b, busy, cinema) {
+  const travel = (GENT.includes(cinema) ? 45 : 30) * MIN;
   for (const ev of busy) {
+    // already at the cinema: no travel or leave buffer, and you may walk in during the ~15 min of ads
+    if (atCinema(cinema, ev.loc)) { if (ev.s < b - 15 * MIN && ev.e > a + travel + 10 * MIN) return ev.title || 'busy'; continue; }
     const d = cinema && ev.loc ? driveMin(cinema, ev.loc) * MIN : 0;
     if (ev.s - d < b && ev.e + d > a) return (ev.title || 'busy') + (d >= 30 * MIN ? ` (${durTxt(d / MIN)} drive)` : '');
   }
