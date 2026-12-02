@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-02T08:23:17.580Z",
+ "generatedAt": "2026-12-02T11:18:26.926Z",
  "status": {
   "cinemas": {
    "pathe-sint-niklaas": "fresh: 47 films",
@@ -7,7 +7,7 @@
    "studio-skoop-gent": "fresh: 21 films"
   },
   "watchlist": "letterboxd: 1349",
-  "watched": "2036 films (1841 rated, 1181 liked); history from export + new watches added automatically",
+  "watched": "2037 films (1842 rated, 1182 liked); history from export + new watches added automatically",
   "errors": []
  },
  "cinemas": [
@@ -22,7 +22,9 @@
      "originalTitle": "Notre-Dame de Paris (Opéra National de Paris)",
      "year": 2027,
      "duration": 90,
-     "directors": [],
+     "directors": [
+      "Myriam Hoyer"
+     ],
      "genres": [
       "Ballet"
      ],
@@ -430,7 +432,9 @@
      "originalTitle": "I Play Rocky",
      "year": 2026,
      "duration": 128,
-     "directors": [],
+     "directors": [
+      "Peter Farrelly"
+     ],
      "genres": [
       "Biopic",
       "Drame"
@@ -1669,7 +1673,10 @@
      "originalTitle": "Mini Movie Club: Dikkie Dik krijgt bezoek",
      "year": 2026,
      "duration": 60,
-     "directors": [],
+     "directors": [
+      "Joost van den Bosch",
+      "Erik Verkerk"
+     ],
      "genres": [
       "Animation",
       "Famille"
@@ -1807,7 +1814,9 @@
      "originalTitle": "Le Lac des Cygnes (Opéra National de Paris)",
      "year": 2026,
      "duration": 140,
-     "directors": [],
+     "directors": [
+      "Isabelle Julien"
+     ],
      "genres": [
       "Ballet"
      ],
@@ -1937,7 +1946,9 @@
      "originalTitle": "Fjord",
      "year": 2026,
      "duration": 146,
-     "directors": [],
+     "directors": [
+      "Cristian Mungiu"
+     ],
      "genres": [
       "Drame"
      ],
@@ -2019,7 +2030,9 @@
      "originalTitle": "Siniclub: Fjord",
      "year": 2026,
      "duration": 146,
-     "directors": [],
+     "directors": [
+      "Cristian Mungiu"
+     ],
      "genres": [
       "Drame"
      ],
@@ -2077,7 +2090,9 @@
      "originalTitle": "Wildwood : La Prophétie de la forêt",
      "year": 2026,
      "duration": 132,
-     "directors": [],
+     "directors": [
+      "Travis Knight"
+     ],
      "genres": [
       "Animation",
       "Aventure",
@@ -3093,7 +3108,10 @@
      "originalTitle": "Billie, à la croisée des mondes",
      "year": 2026,
      "duration": 109,
-     "directors": [],
+     "directors": [
+      "Jason Hand",
+      "Josie Trinidad"
+     ],
      "genres": [
       "Animation",
       "Aventure",
@@ -24949,6 +24967,12 @@
     "slug": "jeff-garlin-our-man-in-chicago",
     "rating": null,
     "liked": false
+   },
+   {
+    "name": "Craig Simons Is James Acaster (2026)",
+    "slug": "craig-simons-is-james-acaster",
+    "rating": 4,
+    "liked": true
    }
   ]
  }
