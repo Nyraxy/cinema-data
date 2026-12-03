@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-03T17:10:21.149Z",
+ "generatedAt": "2026-12-03T19:56:33.218Z",
  "status": {
   "cinemas": {
    "pathe-sint-niklaas": "fresh: 47 films",
@@ -2339,17 +2339,6 @@
      ],
      "showtimes": [
       {
-       "time": "2026-12-03 20:15",
-       "version": "vobe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
-      {
        "time": "2026-12-03 21:45",
        "version": "vobe",
        "tags": [
@@ -2582,7 +2571,6 @@
      "isComingSoon": false,
      "specialEvent": false,
      "allDays": [
-      "2026-12-03",
       "2026-12-04",
       "2026-12-05",
       "2026-12-06",
@@ -2590,17 +2578,6 @@
       "2026-12-08"
      ],
      "showtimes": [
-      {
-       "time": "2026-12-03 20:00",
-       "version": "vobe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
       {
        "time": "2026-12-04 14:00",
        "version": "vobe",
@@ -2734,24 +2711,12 @@
      "isComingSoon": false,
      "specialEvent": false,
      "allDays": [
-      "2026-12-03",
       "2026-12-04",
       "2026-12-06",
       "2026-12-07",
       "2026-12-08"
      ],
      "showtimes": [
-      {
-       "time": "2026-12-03 19:15",
-       "version": "vobe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
       {
        "time": "2026-12-04 14:30",
        "version": "vobe",
@@ -3171,7 +3136,6 @@
      "isComingSoon": false,
      "specialEvent": false,
      "allDays": [
-      "2026-12-03",
       "2026-12-04",
       "2026-12-05",
       "2026-12-06",
@@ -3179,17 +3143,6 @@
       "2026-12-08"
      ],
      "showtimes": [
-      {
-       "time": "2026-12-03 20:30",
-       "version": "vobe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
       {
        "time": "2026-12-04 17:15",
        "version": "vobe",
@@ -3474,18 +3427,6 @@
       "2026-12-08"
      ],
      "showtimes": [
-      {
-       "time": "2026-12-03 20:15",
-       "version": "vobe",
-       "tags": [
-        "ATMOS",
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
       {
        "time": "2026-12-03 21:00",
        "version": "vobe",
@@ -3778,7 +3719,6 @@
      "isComingSoon": false,
      "specialEvent": false,
      "allDays": [
-      "2026-12-03",
       "2026-12-04",
       "2026-12-05",
       "2026-12-06",
@@ -3786,17 +3726,6 @@
       "2026-12-08"
      ],
      "showtimes": [
-      {
-       "time": "2026-12-03 19:00",
-       "version": "nlbe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
       {
        "time": "2026-12-04 14:30",
        "version": "nlbe",
@@ -3999,7 +3928,6 @@
      "isComingSoon": false,
      "specialEvent": false,
      "allDays": [
-      "2026-12-03",
       "2026-12-04",
       "2026-12-05",
       "2026-12-06",
@@ -4007,17 +3935,6 @@
       "2026-12-08"
      ],
      "showtimes": [
-      {
-       "time": "2026-12-03 19:30",
-       "version": "vobe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
       {
        "time": "2026-12-04 14:00",
        "version": "vobe",
@@ -4631,7 +4548,6 @@
      "isComingSoon": false,
      "specialEvent": false,
      "allDays": [
-      "2026-12-03",
       "2026-12-04",
       "2026-12-05",
       "2026-12-06",
@@ -4639,17 +4555,6 @@
       "2026-12-08"
      ],
      "showtimes": [
-      {
-       "time": "2026-12-03 19:30",
-       "version": "vobe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
       {
        "time": "2026-12-04 14:15",
        "version": "vobe",
