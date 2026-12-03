@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-03T19:56:33.218Z",
+ "generatedAt": "2026-12-03T22:44:49.919Z",
  "status": {
   "cinemas": {
    "pathe-sint-niklaas": "fresh: 47 films",
@@ -7,7 +7,7 @@
    "studio-skoop-gent": "fresh: 20 films"
   },
   "watchlist": "letterboxd: 1349",
-  "watched": "2037 films (1842 rated, 1182 liked); history from export + new watches added automatically",
+  "watched": "2038 films (1843 rated, 1183 liked); history from export + new watches added automatically",
   "errors": []
  },
  "cinemas": [
@@ -2330,7 +2330,6 @@
      "isComingSoon": false,
      "specialEvent": false,
      "allDays": [
-      "2026-12-03",
       "2026-12-04",
       "2026-12-05",
       "2026-12-06",
@@ -2338,17 +2337,6 @@
       "2026-12-08"
      ],
      "showtimes": [
-      {
-       "time": "2026-12-03 21:45",
-       "version": "vobe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
       {
        "time": "2026-12-04 14:15",
        "version": "vobe",
@@ -3299,7 +3287,6 @@
      "isComingSoon": false,
      "specialEvent": false,
      "allDays": [
-      "2026-12-03",
       "2026-12-04",
       "2026-12-05",
       "2026-12-06",
@@ -3307,17 +3294,6 @@
       "2026-12-08"
      ],
      "showtimes": [
-      {
-       "time": "2026-12-03 22:00",
-       "version": "vobe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
       {
        "time": "2026-12-04 22:30",
        "version": "vobe",
@@ -3419,7 +3395,6 @@
      "isComingSoon": false,
      "specialEvent": false,
      "allDays": [
-      "2026-12-03",
       "2026-12-04",
       "2026-12-05",
       "2026-12-06",
@@ -3427,17 +3402,6 @@
       "2026-12-08"
      ],
      "showtimes": [
-      {
-       "time": "2026-12-03 21:00",
-       "version": "vobe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
       {
        "time": "2026-12-04 13:45",
        "version": "vobe",
@@ -4100,7 +4064,6 @@
      "isComingSoon": false,
      "specialEvent": false,
      "allDays": [
-      "2026-12-03",
       "2026-12-04",
       "2026-12-05",
       "2026-12-06",
@@ -4108,17 +4071,6 @@
       "2026-12-08"
      ],
      "showtimes": [
-      {
-       "time": "2026-12-03 22:00",
-       "version": "nlbe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
       {
        "time": "2026-12-04 22:30",
        "version": "nlbe",
@@ -24106,6 +24058,12 @@
     "name": "Craig Simons Is James Acaster (2026)",
     "slug": "craig-simons-is-james-acaster",
     "rating": 4,
+    "liked": true
+   },
+   {
+    "name": "Kapitein West-Vlaanderen (2026)",
+    "slug": "kapitein-west-vlaanderen",
+    "rating": 3.5,
     "liked": true
    }
   ]
