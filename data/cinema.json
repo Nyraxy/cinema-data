@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-03T14:08:13.591Z",
+ "generatedAt": "2026-12-03T17:10:21.149Z",
  "status": {
   "cinemas": {
    "pathe-sint-niklaas": "fresh: 47 films",
@@ -816,7 +816,7 @@
      ],
      "releaseAt": "2026-12-17",
      "url": "https://www.pathe.be/nl/films/cine-seniors-heysel-85-56975",
-     "poster": "https://media.pathe.be/movie/alex/HO00003826/poster/md/1/movie&uuid=BD56C88C-ED4E-43FD-9EED-7ED4D71FE9AE",
+     "poster": "https://media.pathe.be/movie/alex/HO00003826/poster/md/2/movie&uuid=A4E9AA03-BB90-406F-A6CB-6DB07EE57BBA",
      "slug": "cine-seniors-heysel-85-56975",
      "isNew": false,
      "isComingSoon": true,
@@ -837,7 +837,7 @@
        "special": null
       }
      ],
-     "posterThumb": "data/posters/86a62a3062b5798d.jpg"
+     "posterThumb": "data/posters/8d2ea4e518e1efd9.jpg"
     },
     {
      "title": "Avengers : Doomsday",
@@ -2339,17 +2339,6 @@
      ],
      "showtimes": [
       {
-       "time": "2026-12-03 17:30",
-       "version": "vobe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
-      {
        "time": "2026-12-03 20:15",
        "version": "vobe",
        "tags": [
@@ -2601,17 +2590,6 @@
       "2026-12-08"
      ],
      "showtimes": [
-      {
-       "time": "2026-12-03 17:30",
-       "version": "vobe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
       {
        "time": "2026-12-03 20:00",
        "version": "vobe",
@@ -3019,7 +2997,6 @@
      "isComingSoon": false,
      "specialEvent": false,
      "allDays": [
-      "2026-12-03",
       "2026-12-04",
       "2026-12-05",
       "2026-12-06",
@@ -3027,17 +3004,6 @@
       "2026-12-08"
      ],
      "showtimes": [
-      {
-       "time": "2026-12-03 17:30",
-       "version": "vobe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
       {
        "time": "2026-12-04 17:15",
        "version": "vobe",
@@ -3213,17 +3179,6 @@
       "2026-12-08"
      ],
      "showtimes": [
-      {
-       "time": "2026-12-03 16:45",
-       "version": "vobe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
       {
        "time": "2026-12-03 20:30",
        "version": "vobe",
@@ -3519,18 +3474,6 @@
       "2026-12-08"
      ],
      "showtimes": [
-      {
-       "time": "2026-12-03 17:00",
-       "version": "vobe",
-       "tags": [
-        "ATMOS",
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
       {
        "time": "2026-12-03 20:15",
        "version": "vobe",
@@ -3844,17 +3787,6 @@
      ],
      "showtimes": [
       {
-       "time": "2026-12-03 16:45",
-       "version": "nlbe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
-      {
        "time": "2026-12-03 19:00",
        "version": "nlbe",
        "tags": [
@@ -4075,17 +4007,6 @@
       "2026-12-08"
      ],
      "showtimes": [
-      {
-       "time": "2026-12-03 17:00",
-       "version": "vobe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
       {
        "time": "2026-12-03 19:30",
        "version": "vobe",
@@ -4360,24 +4281,12 @@
      "isComingSoon": false,
      "specialEvent": false,
      "allDays": [
-      "2026-12-03",
       "2026-12-04",
       "2026-12-05",
       "2026-12-07",
       "2026-12-08"
      ],
      "showtimes": [
-      {
-       "time": "2026-12-03 16:30",
-       "version": "vobe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
       {
        "time": "2026-12-04 16:45",
        "version": "vobe",
