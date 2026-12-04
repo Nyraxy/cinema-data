@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-04T13:20:49.554Z",
+ "generatedAt": "2026-12-04T16:04:09.255Z",
  "status": {
   "cinemas": {
    "pathe-sint-niklaas": "fresh: 47 films",
@@ -1393,7 +1393,7 @@
      ],
      "releaseAt": "2026-12-16",
      "url": "https://www.pathe.be/nl/films/dune-part-three-55295",
-     "poster": "https://media.pathe.be/movie/alex/HO00003653/poster/md/3/movie&uuid=15F0B928-D723-41BA-94E3-B7F950364984",
+     "poster": "https://media.pathe.be/movie/alex/HO00003653/poster/md/4/movie&uuid=1DFE08A8-525E-4455-962B-B6C59D0A63CD",
      "slug": "dune-part-three-55295",
      "isNew": false,
      "isComingSoon": true,
@@ -1640,7 +1640,7 @@
        "special": null
       }
      ],
-     "posterThumb": "data/posters/f68d5fb3a6d7d72e.jpg"
+     "posterThumb": "data/posters/e44a476c762b0300.jpg"
     },
     {
      "title": "Home Alone",
@@ -2349,17 +2349,6 @@
      ],
      "showtimes": [
       {
-       "time": "2026-12-04 14:15",
-       "version": "vobe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
-      {
        "time": "2026-12-04 17:30",
        "version": "vobe",
        "tags": [
@@ -2578,17 +2567,6 @@
      ],
      "showtimes": [
       {
-       "time": "2026-12-04 14:00",
-       "version": "vobe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
-      {
        "time": "2026-12-04 17:15",
        "version": "vobe",
        "tags": [
@@ -2691,112 +2669,6 @@
      "posterThumb": "data/posters/1a55d75e3f5e6d67.jpg"
     },
     {
-     "title": "Behemoth!",
-     "originalTitle": "Behemoth!",
-     "year": 2026,
-     "duration": 124,
-     "directors": [
-      "Tony Gilroy"
-     ],
-     "genres": [
-      "Drame",
-      "Musical"
-     ],
-     "releaseAt": "2026-12-02",
-     "url": "https://www.pathe.be/nl/films/behemoth-57149",
-     "poster": "https://media.pathe.be/movie/alex/HO00003860/poster/md/2/movie&uuid=8DC99CBA-CB5E-4F4D-8DBF-6BA07CCA6E74",
-     "slug": "behemoth-57149",
-     "isNew": true,
-     "isComingSoon": false,
-     "specialEvent": false,
-     "allDays": [
-      "2026-12-04",
-      "2026-12-06",
-      "2026-12-07",
-      "2026-12-08"
-     ],
-     "showtimes": [
-      {
-       "time": "2026-12-04 14:30",
-       "version": "vobe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
-      {
-       "time": "2026-12-04 19:45",
-       "version": "vobe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
-      {
-       "time": "2026-12-06 17:15",
-       "version": "vobe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
-      {
-       "time": "2026-12-07 14:30",
-       "version": "vobe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
-      {
-       "time": "2026-12-07 19:15",
-       "version": "vobe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
-      {
-       "time": "2026-12-08 14:30",
-       "version": "vobe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
-      {
-       "time": "2026-12-08 19:15",
-       "version": "vobe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      }
-     ],
-     "posterThumb": "data/posters/61a3eb9346a3f010.jpg"
-    },
-    {
      "title": "Asterix - Het Koninkrijk Nubië",
      "originalTitle": "Astérix – Le Royaume de Nubie",
      "year": 2026,
@@ -2888,6 +2760,101 @@
       }
      ],
      "posterThumb": "data/posters/689796e09772ff22.jpg"
+    },
+    {
+     "title": "Behemoth!",
+     "originalTitle": "Behemoth!",
+     "year": 2026,
+     "duration": 124,
+     "directors": [
+      "Tony Gilroy"
+     ],
+     "genres": [
+      "Drame",
+      "Musical"
+     ],
+     "releaseAt": "2026-12-02",
+     "url": "https://www.pathe.be/nl/films/behemoth-57149",
+     "poster": "https://media.pathe.be/movie/alex/HO00003860/poster/md/2/movie&uuid=8DC99CBA-CB5E-4F4D-8DBF-6BA07CCA6E74",
+     "slug": "behemoth-57149",
+     "isNew": true,
+     "isComingSoon": false,
+     "specialEvent": false,
+     "allDays": [
+      "2026-12-04",
+      "2026-12-06",
+      "2026-12-07",
+      "2026-12-08"
+     ],
+     "showtimes": [
+      {
+       "time": "2026-12-04 19:45",
+       "version": "vobe",
+       "tags": [
+        "DEFAULT",
+        "pmr",
+        "relaxseats"
+       ],
+       "status": "available",
+       "special": null
+      },
+      {
+       "time": "2026-12-06 17:15",
+       "version": "vobe",
+       "tags": [
+        "DEFAULT",
+        "pmr",
+        "relaxseats"
+       ],
+       "status": "available",
+       "special": null
+      },
+      {
+       "time": "2026-12-07 14:30",
+       "version": "vobe",
+       "tags": [
+        "DEFAULT",
+        "pmr",
+        "relaxseats"
+       ],
+       "status": "available",
+       "special": null
+      },
+      {
+       "time": "2026-12-07 19:15",
+       "version": "vobe",
+       "tags": [
+        "DEFAULT",
+        "pmr",
+        "relaxseats"
+       ],
+       "status": "available",
+       "special": null
+      },
+      {
+       "time": "2026-12-08 14:30",
+       "version": "vobe",
+       "tags": [
+        "DEFAULT",
+        "pmr",
+        "relaxseats"
+       ],
+       "status": "available",
+       "special": null
+      },
+      {
+       "time": "2026-12-08 19:15",
+       "version": "vobe",
+       "tags": [
+        "DEFAULT",
+        "pmr",
+        "relaxseats"
+       ],
+       "status": "available",
+       "special": null
+      }
+     ],
+     "posterThumb": "data/posters/61a3eb9346a3f010.jpg"
     },
     {
      "title": "Siniclub: Le Faux Soir",
@@ -3690,17 +3657,6 @@
      ],
      "showtimes": [
       {
-       "time": "2026-12-04 14:30",
-       "version": "nlbe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
-      {
        "time": "2026-12-04 17:15",
        "version": "nlbe",
        "tags": [
@@ -3898,17 +3854,6 @@
       "2026-12-08"
      ],
      "showtimes": [
-      {
-       "time": "2026-12-04 14:00",
-       "version": "vobe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
       {
        "time": "2026-12-04 17:15",
        "version": "vobe",
@@ -4499,24 +4444,12 @@
      "isComingSoon": false,
      "specialEvent": false,
      "allDays": [
-      "2026-12-04",
       "2026-12-05",
       "2026-12-06",
       "2026-12-07",
       "2026-12-08"
      ],
      "showtimes": [
-      {
-       "time": "2026-12-04 14:15",
-       "version": "vobe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
       {
        "time": "2026-12-05 20:00",
        "version": "vobe",
