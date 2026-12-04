@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-04T16:04:09.255Z",
+ "generatedAt": "2026-12-04T19:04:48.626Z",
  "status": {
   "cinemas": {
    "pathe-sint-niklaas": "fresh: 47 films",
@@ -7,7 +7,7 @@
    "studio-skoop-gent": "fresh: 20 films"
   },
   "watchlist": "letterboxd: 1349",
-  "watched": "2038 films (1843 rated, 1183 liked); history from export + new watches added automatically",
+  "watched": "2039 films (1844 rated, 1183 liked); history from export + new watches added automatically",
   "errors": []
  },
  "cinemas": [
@@ -2349,17 +2349,6 @@
      ],
      "showtimes": [
       {
-       "time": "2026-12-04 17:30",
-       "version": "vobe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
-      {
        "time": "2026-12-04 20:30",
        "version": "vobe",
        "tags": [
@@ -2566,17 +2555,6 @@
       "2026-12-08"
      ],
      "showtimes": [
-      {
-       "time": "2026-12-04 17:15",
-       "version": "vobe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
       {
        "time": "2026-12-04 20:00",
        "version": "vobe",
@@ -2928,24 +2906,12 @@
      "isComingSoon": false,
      "specialEvent": false,
      "allDays": [
-      "2026-12-04",
       "2026-12-05",
       "2026-12-06",
       "2026-12-07",
       "2026-12-08"
      ],
      "showtimes": [
-      {
-       "time": "2026-12-04 17:15",
-       "version": "vobe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
       {
        "time": "2026-12-05 11:00",
        "version": "nlbe",
@@ -3109,17 +3075,6 @@
       "2026-12-08"
      ],
      "showtimes": [
-      {
-       "time": "2026-12-04 17:15",
-       "version": "vobe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
       {
        "time": "2026-12-04 19:45",
        "version": "vobe",
@@ -3381,18 +3336,6 @@
      ],
      "showtimes": [
       {
-       "time": "2026-12-04 17:00",
-       "version": "vobe",
-       "tags": [
-        "ATMOS",
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
-      {
        "time": "2026-12-04 20:15",
        "version": "vobe",
        "tags": [
@@ -3649,35 +3592,12 @@
      "isComingSoon": false,
      "specialEvent": false,
      "allDays": [
-      "2026-12-04",
       "2026-12-05",
       "2026-12-06",
       "2026-12-07",
       "2026-12-08"
      ],
      "showtimes": [
-      {
-       "time": "2026-12-04 17:15",
-       "version": "nlbe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
-      {
-       "time": "2026-12-04 19:20",
-       "version": "nlbe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
       {
        "time": "2026-12-05 15:45",
        "version": "nlbe",
@@ -3854,17 +3774,6 @@
       "2026-12-08"
      ],
      "showtimes": [
-      {
-       "time": "2026-12-04 17:15",
-       "version": "vobe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
       {
        "time": "2026-12-04 20:00",
        "version": "vobe",
@@ -4094,23 +4003,11 @@
      "isComingSoon": false,
      "specialEvent": false,
      "allDays": [
-      "2026-12-04",
       "2026-12-05",
       "2026-12-07",
       "2026-12-08"
      ],
      "showtimes": [
-      {
-       "time": "2026-12-04 16:45",
-       "version": "vobe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
       {
        "time": "2026-12-05 17:00",
        "version": "vobe",
@@ -6181,6 +6078,10 @@
   "user": "Nyrax",
   "watchlist": [
    {
+    "slug": "panic-carefully",
+    "name": "Panic Carefully (2027)"
+   },
+   {
     "slug": "the-gallerist-2026",
     "name": "The Gallerist (2026)"
    },
@@ -6207,10 +6108,6 @@
    {
     "slug": "twin-dragons",
     "name": "Twin Dragons (1992)"
-   },
-   {
-    "slug": "hexed-2026",
-    "name": "Hexed (2026)"
    },
    {
     "slug": "le-faux-soir",
@@ -23805,6 +23702,12 @@
     "slug": "kapitein-west-vlaanderen",
     "rating": 3.5,
     "liked": true
+   },
+   {
+    "name": "Hexed (2026)",
+    "slug": "hexed-2026",
+    "rating": 3,
+    "liked": false
    }
   ]
  }
