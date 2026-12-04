@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-04T10:10:34.830Z",
+ "generatedAt": "2026-12-04T13:20:49.554Z",
  "status": {
   "cinemas": {
    "pathe-sint-niklaas": "fresh: 47 films",
@@ -3413,18 +3413,6 @@
       "2026-12-08"
      ],
      "showtimes": [
-      {
-       "time": "2026-12-04 13:45",
-       "version": "vobe",
-       "tags": [
-        "ATMOS",
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
       {
        "time": "2026-12-04 17:00",
        "version": "vobe",
