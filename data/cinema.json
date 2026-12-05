@@ -1,13 +1,13 @@
 {
- "generatedAt": "2026-12-05T18:52:04.640Z",
+ "generatedAt": "2026-12-05T21:49:30.894Z",
  "status": {
   "cinemas": {
    "pathe-sint-niklaas": "fresh: 46 films",
    "sphinx-gent": "fresh: 19 films",
    "studio-skoop-gent": "fresh: 20 films"
   },
-  "watchlist": "letterboxd: 1347",
-  "watched": "2041 films (1846 rated, 1184 liked); history from export + new watches added automatically",
+  "watchlist": "letterboxd: 1346",
+  "watched": "2042 films (1847 rated, 1185 liked); history from export + new watches added automatically",
   "errors": []
  },
  "cinemas": [
@@ -2291,34 +2291,11 @@
      "isComingSoon": false,
      "specialEvent": false,
      "allDays": [
-      "2026-12-05",
       "2026-12-06",
       "2026-12-07",
       "2026-12-08"
      ],
      "showtimes": [
-      {
-       "time": "2026-12-05 20:30",
-       "version": "vobe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
-      {
-       "time": "2026-12-05 22:15",
-       "version": "vobe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
       {
        "time": "2026-12-06 20:00",
        "version": "vobe",
@@ -2453,23 +2430,11 @@
      "isComingSoon": false,
      "specialEvent": false,
      "allDays": [
-      "2026-12-05",
       "2026-12-06",
       "2026-12-07",
       "2026-12-08"
      ],
      "showtimes": [
-      {
-       "time": "2026-12-05 20:00",
-       "version": "vobe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
       {
        "time": "2026-12-06 20:00",
        "version": "vobe",
@@ -2750,23 +2715,11 @@
      "isComingSoon": false,
      "specialEvent": false,
      "allDays": [
-      "2026-12-05",
       "2026-12-06",
       "2026-12-07",
       "2026-12-08"
      ],
      "showtimes": [
-      {
-       "time": "2026-12-05 20:30",
-       "version": "vobe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
       {
        "time": "2026-12-06 11:00",
        "version": "vobe",
@@ -2987,46 +2940,12 @@
      "specialEvent": false,
      "allDays": [
       "2026-12-05",
-      "2026-12-06",
       "2026-12-07",
       "2026-12-08"
      ],
      "showtimes": [
       {
-       "time": "2026-12-05 20:15",
-       "version": "vobe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
-      {
        "time": "2026-12-05 22:30",
-       "version": "vobe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
-      {
-       "time": "2026-12-06 19:50",
-       "version": "vobe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
-      {
-       "time": "2026-12-06 22:00",
        "version": "vobe",
        "tags": [
         "DEFAULT",
@@ -3082,35 +3001,11 @@
      "isComingSoon": false,
      "specialEvent": false,
      "allDays": [
-      "2026-12-05",
       "2026-12-06",
       "2026-12-07",
       "2026-12-08"
      ],
      "showtimes": [
-      {
-       "time": "2026-12-05 20:15",
-       "version": "vobe",
-       "tags": [
-        "ATMOS",
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
-      {
-       "time": "2026-12-05 21:30",
-       "version": "vobe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
       {
        "time": "2026-12-06 11:00",
        "version": "vobe",
@@ -3439,23 +3334,11 @@
      "isComingSoon": false,
      "specialEvent": false,
      "allDays": [
-      "2026-12-05",
       "2026-12-06",
       "2026-12-07",
       "2026-12-08"
      ],
      "showtimes": [
-      {
-       "time": "2026-12-05 20:00",
-       "version": "vobe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
       {
        "time": "2026-12-06 18:00",
        "version": "vobe",
@@ -3723,17 +3606,6 @@
        ],
        "status": "available",
        "special": null
-      },
-      {
-       "time": "2026-12-06 18:00",
-       "version": "nlbe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
       }
      ]
     },
@@ -3864,23 +3736,11 @@
      "isComingSoon": false,
      "specialEvent": false,
      "allDays": [
-      "2026-12-05",
       "2026-12-06",
       "2026-12-07",
       "2026-12-08"
      ],
      "showtimes": [
-      {
-       "time": "2026-12-05 20:00",
-       "version": "vobe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
       {
        "time": "2026-12-06 19:30",
        "version": "vobe",
@@ -9649,10 +9509,6 @@
    {
     "slug": "malcolm-x-1992",
     "name": "Malcolm X (1992)"
-   },
-   {
-    "slug": "crimson-tide",
-    "name": "Crimson Tide (1995)"
    },
    {
     "slug": "my-best-friends-wedding",
@@ -23020,6 +22876,12 @@
     "name": "You Can See Everything (2026)",
     "slug": "you-can-see-everything",
     "rating": 4.5,
+    "liked": true
+   },
+   {
+    "name": "Crimson Tide (1995)",
+    "slug": "crimson-tide",
+    "rating": 4,
     "liked": true
    }
   ]
