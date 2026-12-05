@@ -1,13 +1,13 @@
 {
- "generatedAt": "2026-12-05T09:56:19.619Z",
+ "generatedAt": "2026-12-05T13:01:07.523Z",
  "status": {
   "cinemas": {
    "pathe-sint-niklaas": "fresh: 46 films",
    "sphinx-gent": "fresh: 19 films",
    "studio-skoop-gent": "fresh: 20 films"
   },
-  "watchlist": "letterboxd: 1349",
-  "watched": "2039 films (1844 rated, 1183 liked); history from export + new watches added automatically",
+  "watchlist": "letterboxd: 1348",
+  "watched": "2040 films (1845 rated, 1183 liked); history from export + new watches added automatically",
   "errors": []
  },
  "cinemas": [
@@ -2311,17 +2311,6 @@
      ],
      "showtimes": [
       {
-       "time": "2026-12-05 11:00",
-       "version": "vobe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
-      {
        "time": "2026-12-05 17:00",
        "version": "vobe",
        "tags": [
@@ -2599,28 +2588,6 @@
      ],
      "showtimes": [
       {
-       "time": "2026-12-05 11:00",
-       "version": "nlbe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
-      {
-       "time": "2026-12-05 13:30",
-       "version": "nlbe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
-      {
        "time": "2026-12-05 15:45",
        "version": "nlbe",
        "tags": [
@@ -2829,17 +2796,6 @@
      ],
      "showtimes": [
       {
-       "time": "2026-12-05 11:00",
-       "version": "nlbe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
-      {
        "time": "2026-12-05 13:45",
        "version": "nlbe",
        "tags": [
@@ -2990,18 +2946,6 @@
       "2026-12-08"
      ],
      "showtimes": [
-      {
-       "time": "2026-12-05 11:00",
-       "version": "vobe",
-       "tags": [
-        "ATMOS",
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
       {
        "time": "2026-12-05 20:30",
        "version": "vobe",
@@ -3226,17 +3170,6 @@
       "2026-12-08"
      ],
      "showtimes": [
-      {
-       "time": "2026-12-05 11:00",
-       "version": "vobe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
       {
        "time": "2026-12-05 13:45",
        "version": "vobe",
@@ -3912,17 +3845,6 @@
      ],
      "showtimes": [
       {
-       "time": "2026-12-05 11:00",
-       "version": "nlbe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
-      {
        "time": "2026-12-05 14:00",
        "version": "nlbe",
        "tags": [
@@ -4025,17 +3947,6 @@
      ],
      "showtimes": [
       {
-       "time": "2026-12-05 11:00",
-       "version": "nlbe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
-      {
        "time": "2026-12-05 13:45",
        "version": "nlbe",
        "tags": [
@@ -4117,17 +4028,6 @@
       "2026-12-06"
      ],
      "showtimes": [
-      {
-       "time": "2026-12-05 11:00",
-       "version": "nlbe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
       {
        "time": "2026-12-05 14:30",
        "version": "nlbe",
@@ -6834,10 +6734,6 @@
    {
     "slug": "thoroughbreds-2017",
     "name": "Thoroughbreds (2017)"
-   },
-   {
-    "slug": "fjord-2026",
-    "name": "Fjord (2026)"
    },
    {
     "slug": "the-incomer",
@@ -23337,6 +23233,12 @@
     "name": "Hexed (2026)",
     "slug": "hexed-2026",
     "rating": 3,
+    "liked": false
+   },
+   {
+    "name": "Fjord (2026)",
+    "slug": "fjord-2026",
+    "rating": 3.5,
     "liked": false
    }
   ]
