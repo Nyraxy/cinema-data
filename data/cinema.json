@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-06T15:48:10.219Z",
+ "generatedAt": "2026-12-06T18:50:51.226Z",
  "status": {
   "cinemas": {
-   "pathe-sint-niklaas": "fresh: 42 films",
+   "pathe-sint-niklaas": "fresh: 41 films",
    "sphinx-gent": "fresh: 17 films",
    "studio-skoop-gent": "fresh: 18 films"
   },
@@ -2177,21 +2177,9 @@
      "isComingSoon": false,
      "specialEvent": false,
      "allDays": [
-      "2026-12-06",
       "2026-12-08"
      ],
      "showtimes": [
-      {
-       "time": "2026-12-06 17:00",
-       "version": "vobe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
       {
        "time": "2026-12-08 19:15",
        "version": "vobe",
@@ -2496,22 +2484,10 @@
      "isComingSoon": false,
      "specialEvent": false,
      "allDays": [
-      "2026-12-06",
       "2026-12-07",
       "2026-12-08"
      ],
      "showtimes": [
-      {
-       "time": "2026-12-06 17:15",
-       "version": "vobe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
       {
        "time": "2026-12-07 14:30",
        "version": "vobe",
@@ -2702,69 +2678,6 @@
      "posterThumb": "data/posters/7ceb10eceee1e7ba.jpg"
     },
     {
-     "title": "Disney's Hexed",
-     "originalTitle": "Billie, à la croisée des mondes",
-     "year": 2026,
-     "duration": 109,
-     "directors": [
-      "Jason Hand",
-      "Josie Trinidad"
-     ],
-     "genres": [
-      "Animation",
-      "Aventure",
-      "Comédie"
-     ],
-     "releaseAt": "2026-11-25",
-     "url": "https://www.pathe.be/nl/films/disney-s-hexed-56720",
-     "poster": "https://media.pathe.be/movie/alex/HO00003792/poster/md/2/movie&uuid=5C91EBE7-EB79-4085-9DD5-27C56A3FE7D0",
-     "slug": "disney-s-hexed-56720",
-     "isNew": false,
-     "isComingSoon": false,
-     "specialEvent": false,
-     "allDays": [
-      "2026-12-06",
-      "2026-12-07",
-      "2026-12-08"
-     ],
-     "showtimes": [
-      {
-       "time": "2026-12-06 17:00",
-       "version": "vobe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
-      {
-       "time": "2026-12-07 17:30",
-       "version": "vobe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
-      {
-       "time": "2026-12-08 17:30",
-       "version": "vobe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      }
-     ],
-     "posterThumb": "data/posters/3b4288ee2b00c9d5.jpg"
-    },
-    {
      "title": "Buddy",
      "originalTitle": "Buddy",
      "year": 2026,
@@ -2813,6 +2726,57 @@
      "posterThumb": "data/posters/43e7f535c2a80c61.jpg"
     },
     {
+     "title": "Disney's Hexed",
+     "originalTitle": "Billie, à la croisée des mondes",
+     "year": 2026,
+     "duration": 109,
+     "directors": [
+      "Jason Hand",
+      "Josie Trinidad"
+     ],
+     "genres": [
+      "Animation",
+      "Aventure",
+      "Comédie"
+     ],
+     "releaseAt": "2026-11-25",
+     "url": "https://www.pathe.be/nl/films/disney-s-hexed-56720",
+     "poster": "https://media.pathe.be/movie/alex/HO00003792/poster/md/2/movie&uuid=5C91EBE7-EB79-4085-9DD5-27C56A3FE7D0",
+     "slug": "disney-s-hexed-56720",
+     "isNew": false,
+     "isComingSoon": false,
+     "specialEvent": false,
+     "allDays": [
+      "2026-12-07",
+      "2026-12-08"
+     ],
+     "showtimes": [
+      {
+       "time": "2026-12-07 17:30",
+       "version": "vobe",
+       "tags": [
+        "DEFAULT",
+        "pmr",
+        "relaxseats"
+       ],
+       "status": "available",
+       "special": null
+      },
+      {
+       "time": "2026-12-08 17:30",
+       "version": "vobe",
+       "tags": [
+        "DEFAULT",
+        "pmr",
+        "relaxseats"
+       ],
+       "status": "available",
+       "special": null
+      }
+     ],
+     "posterThumb": "data/posters/3b4288ee2b00c9d5.jpg"
+    },
+    {
      "title": "The Hunger Games : Sunrise on the Reaping",
      "originalTitle": "Hunger Games : Lever de soleil sur la moisson",
      "year": 2026,
@@ -2838,18 +2802,6 @@
       "2026-12-08"
      ],
      "showtimes": [
-      {
-       "time": "2026-12-06 17:00",
-       "version": "vobe",
-       "tags": [
-        "ATMOS",
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
       {
        "time": "2026-12-06 20:15",
        "version": "vobe",
@@ -2991,22 +2943,10 @@
      "isComingSoon": false,
      "specialEvent": false,
      "allDays": [
-      "2026-12-06",
       "2026-12-07",
       "2026-12-08"
      ],
      "showtimes": [
-      {
-       "time": "2026-12-06 19:00",
-       "version": "nlbe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
       {
        "time": "2026-12-07 14:30",
        "version": "nlbe",
@@ -3137,17 +3077,6 @@
       "2026-12-08"
      ],
      "showtimes": [
-      {
-       "time": "2026-12-06 18:00",
-       "version": "vobe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
       {
        "time": "2026-12-06 20:30",
        "version": "vobe",
@@ -3337,42 +3266,6 @@
       }
      ],
      "posterThumb": "data/posters/c7ad57cfd8da3ff1.jpg"
-    },
-    {
-     "title": "De Club Van Sinterklaas : Paniek in het Pietendorp",
-     "originalTitle": "De Club Van Sinterklaas : Paniek in het Pietendorp",
-     "year": 2026,
-     "duration": 81,
-     "directors": [
-      "Martijn Koevoets"
-     ],
-     "genres": [
-      "Famille"
-     ],
-     "releaseAt": "2026-10-14",
-     "url": "https://www.pathe.be/nl/films/de-club-van-sinterklaas-paniek-in-het-pietendorp-56036",
-     "poster": "https://media.pathe.be/movie/alex/HO00003729/poster/md/1/movie&uuid=7E2D1671-C69A-475B-AF5B-C82622BB6298",
-     "slug": "de-club-van-sinterklaas-paniek-in-het-pietendorp-56036",
-     "isNew": false,
-     "isComingSoon": false,
-     "specialEvent": false,
-     "allDays": [
-      "2026-12-06"
-     ],
-     "showtimes": [
-      {
-       "time": "2026-12-06 18:00",
-       "version": "nlbe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      }
-     ],
-     "posterThumb": "data/posters/c74193e7ea020753.jpg"
     },
     {
      "title": "Heart of the Beast",
