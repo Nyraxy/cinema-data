@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-06T12:58:30.375Z",
+ "generatedAt": "2026-12-06T15:48:10.219Z",
  "status": {
   "cinemas": {
-   "pathe-sint-niklaas": "fresh: 46 films",
+   "pathe-sint-niklaas": "fresh: 42 films",
    "sphinx-gent": "fresh: 17 films",
    "studio-skoop-gent": "fresh: 18 films"
   },
@@ -1915,46 +1915,6 @@
      "posterThumb": "data/posters/f1cdaa30705abb8d.jpg"
     },
     {
-     "title": "De Kat met de Hoed",
-     "originalTitle": "Le Chat chapeauté",
-     "year": 2026,
-     "duration": 113,
-     "directors": [
-      "Alessandro Carloni",
-      "Erica Rivinoja"
-     ],
-     "genres": [
-      "Animation",
-      "Aventure",
-      "Comédie"
-     ],
-     "releaseAt": "2026-12-09",
-     "url": "https://www.pathe.be/nl/films/de-kat-met-de-hoed-56378",
-     "poster": "https://media.pathe.be/movie/alex/HO00003773/poster/md/2/movie&uuid=8794B0D0-2922-4CBB-8D84-AA8CB0A92C57",
-     "slug": "de-kat-met-de-hoed-56378",
-     "isNew": false,
-     "isComingSoon": true,
-     "specialEvent": false,
-     "allDays": [
-      "2026-12-06"
-     ],
-     "showtimes": [
-      {
-       "time": "2026-12-06 14:30",
-       "version": "nlbe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats",
-        "AVP"
-       ],
-       "status": "available",
-       "special": "Voorpremière"
-      }
-     ],
-     "posterThumb": "data/posters/30eae661bef2da62.jpg"
-    },
-    {
      "title": "Fjord",
      "originalTitle": "Fjord",
      "year": 2026,
@@ -2600,54 +2560,6 @@
      "posterThumb": "data/posters/61a3eb9346a3f010.jpg"
     },
     {
-     "title": "Asterix - Het Koninkrijk Nubië",
-     "originalTitle": "Astérix – Le Royaume de Nubie",
-     "year": 2026,
-     "duration": 86,
-     "directors": [
-      "Alexandre Heboyan"
-     ],
-     "genres": [
-      "Animation",
-      "Famille"
-     ],
-     "releaseAt": "2026-12-02",
-     "url": "https://www.pathe.be/nl/films/asterix-het-koninkrijk-nubie-56997",
-     "poster": "https://media.pathe.be/movie/alex/HO00003831/poster/md/2/movie&uuid=9F22ADDE-13C0-46AF-BDEA-6B2DDD3C64E6",
-     "slug": "asterix-het-koninkrijk-nubie-56997",
-     "isNew": true,
-     "isComingSoon": false,
-     "specialEvent": false,
-     "allDays": [
-      "2026-12-06"
-     ],
-     "showtimes": [
-      {
-       "time": "2026-12-06 14:15",
-       "version": "nlbe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
-      {
-       "time": "2026-12-06 16:00",
-       "version": "nlbe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      }
-     ],
-     "posterThumb": "data/posters/689796e09772ff22.jpg"
-    },
-    {
      "title": "Siniclub: Le Faux Soir",
      "originalTitle": "Siniclub: Le Faux Soir",
      "year": 2026,
@@ -2817,40 +2729,6 @@
      ],
      "showtimes": [
       {
-       "time": "2026-12-06 13:45",
-       "version": "nlbe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
-      {
-       "time": "2026-12-06 14:30",
-       "version": "nlbe",
-       "tags": [
-        "3d",
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
-      {
-       "time": "2026-12-06 16:15",
-       "version": "nlbe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
-      {
        "time": "2026-12-06 17:00",
        "version": "vobe",
        "tags": [
@@ -2960,18 +2838,6 @@
       "2026-12-08"
      ],
      "showtimes": [
-      {
-       "time": "2026-12-06 13:45",
-       "version": "vobe",
-       "tags": [
-        "ATMOS",
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
       {
        "time": "2026-12-06 17:00",
        "version": "vobe",
@@ -3130,17 +2996,6 @@
       "2026-12-08"
      ],
      "showtimes": [
-      {
-       "time": "2026-12-06 16:00",
-       "version": "nlbe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
       {
        "time": "2026-12-06 19:00",
        "version": "nlbe",
@@ -3484,52 +3339,6 @@
      "posterThumb": "data/posters/c7ad57cfd8da3ff1.jpg"
     },
     {
-     "title": "De Grote Sinterklaasfilm en de  Vliegende Pieten",
-     "originalTitle": "De Grote Sinterklaasfilm en de  Vliegende Pieten",
-     "year": 2026,
-     "duration": 79,
-     "directors": [
-      "Lucio Messercola"
-     ],
-     "genres": [
-      "Famille"
-     ],
-     "releaseAt": "2026-10-28",
-     "url": "https://www.pathe.be/nl/films/de-grote-sinterklaasfilm-en-de-vliegende-pieten-56375",
-     "poster": null,
-     "slug": "de-grote-sinterklaasfilm-en-de-vliegende-pieten-56375",
-     "isNew": false,
-     "isComingSoon": false,
-     "specialEvent": false,
-     "allDays": [
-      "2026-12-06"
-     ],
-     "showtimes": [
-      {
-       "time": "2026-12-06 14:00",
-       "version": "nlbe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
-      {
-       "time": "2026-12-06 16:00",
-       "version": "nlbe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      }
-     ]
-    },
-    {
      "title": "De Club Van Sinterklaas : Paniek in het Pietendorp",
      "originalTitle": "De Club Van Sinterklaas : Paniek in het Pietendorp",
      "year": 2026,
@@ -3552,17 +3361,6 @@
      ],
      "showtimes": [
       {
-       "time": "2026-12-06 14:00",
-       "version": "nlbe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
-      {
        "time": "2026-12-06 18:00",
        "version": "nlbe",
        "tags": [
@@ -3575,43 +3373,6 @@
       }
      ],
      "posterThumb": "data/posters/c74193e7ea020753.jpg"
-    },
-    {
-     "title": "Yugly",
-     "originalTitle": "Mochy",
-     "year": 2026,
-     "duration": 85,
-     "directors": [
-      "Jérémie Degruson",
-      "Yanis Belaïd"
-     ],
-     "genres": [
-      "Animation"
-     ],
-     "releaseAt": "2026-10-14",
-     "url": "https://www.pathe.be/nl/films/yugly-56033",
-     "poster": "https://media.pathe.be/movie/alex/HO00003726/poster/md/2/movie&uuid=6C67312C-36F6-42C9-B53E-2FF727705796",
-     "slug": "yugly-56033",
-     "isNew": false,
-     "isComingSoon": false,
-     "specialEvent": false,
-     "allDays": [
-      "2026-12-06"
-     ],
-     "showtimes": [
-      {
-       "time": "2026-12-06 13:45",
-       "version": "nlbe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      }
-     ],
-     "posterThumb": "data/posters/bb7e1c804714c3f7.jpg"
     },
     {
      "title": "Heart of the Beast",
