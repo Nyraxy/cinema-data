@@ -1,10 +1,10 @@
 {
- "generatedAt": "2026-12-07T18:12:57.695Z",
+ "generatedAt": "2026-12-07T19:09:01.927Z",
  "status": {
   "cinemas": {
    "pathe-sint-niklaas": "fresh: 47 films",
    "sphinx-gent": "fresh: 29 films",
-   "studio-skoop-gent": "fresh: 20 films"
+   "studio-skoop-gent": "fresh: 21 films"
   },
   "watchlist": "letterboxd: 1347",
   "watched": "2043 films (1848 rated, 1186 liked); history from export + new watches added automatically",
@@ -3339,21 +3339,9 @@
      "isComingSoon": false,
      "specialEvent": false,
      "allDays": [
-      "2026-12-07",
       "2026-12-08"
      ],
      "showtimes": [
-      {
-       "time": "2026-12-07 19:15",
-       "version": "vobe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
       {
        "time": "2026-12-08 14:30",
        "version": "vobe",
@@ -4608,7 +4596,6 @@
      "isComingSoon": false,
      "specialEvent": false,
      "allDays": [
-      "2026-12-07",
       "2026-12-08",
       "2026-12-09",
       "2026-12-10",
@@ -4619,17 +4606,6 @@
       "2026-12-15"
      ],
      "showtimes": [
-      {
-       "time": "2026-12-07 19:00",
-       "version": "nlbe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
       {
        "time": "2026-12-08 14:00",
        "version": "nlbe",
@@ -4932,17 +4908,6 @@
       "2026-12-15"
      ],
      "showtimes": [
-      {
-       "time": "2026-12-07 19:30",
-       "version": "vobe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
       {
        "time": "2026-12-08 17:00",
        "version": "vobe",
@@ -6766,6 +6731,90 @@
        "version": "VO",
        "subtitles": "S.t. nl",
        "special": null
+      },
+      {
+       "time": "2026-12-09 14:30",
+       "version": "VO",
+       "subtitles": "S.t. nl",
+       "special": null
+      },
+      {
+       "time": "2026-12-09 17:00",
+       "version": "VO",
+       "subtitles": "S.t. nl",
+       "special": null
+      },
+      {
+       "time": "2026-12-09 20:00",
+       "version": "VO",
+       "subtitles": "S.t. nl",
+       "special": null
+      },
+      {
+       "time": "2026-12-10 17:20",
+       "version": "VO",
+       "subtitles": "S.t. nl",
+       "special": null
+      },
+      {
+       "time": "2026-12-10 22:30",
+       "version": "VO",
+       "subtitles": "S.t. nl",
+       "special": null
+      },
+      {
+       "time": "2026-12-11 14:30",
+       "version": "VO",
+       "subtitles": "S.t. nl",
+       "special": null
+      },
+      {
+       "time": "2026-12-11 20:15",
+       "version": "VO",
+       "subtitles": "S.t. nl",
+       "special": null
+      },
+      {
+       "time": "2026-12-12 14:15",
+       "version": "VO",
+       "subtitles": "S.t. nl",
+       "special": null
+      },
+      {
+       "time": "2026-12-12 20:15",
+       "version": "VO",
+       "subtitles": "S.t. nl",
+       "special": null
+      },
+      {
+       "time": "2026-12-13 14:30",
+       "version": "VO",
+       "subtitles": "S.t. nl",
+       "special": null
+      },
+      {
+       "time": "2026-12-13 19:45",
+       "version": "VO",
+       "subtitles": "S.t. nl",
+       "special": null
+      },
+      {
+       "time": "2026-12-14 14:30",
+       "version": "VO",
+       "subtitles": "S.t. nl",
+       "special": null
+      },
+      {
+       "time": "2026-12-14 20:00",
+       "version": "VO",
+       "subtitles": "S.t. nl",
+       "special": null
+      },
+      {
+       "time": "2026-12-15 17:15",
+       "version": "VO",
+       "subtitles": "S.t. nl",
+       "special": null
       }
      ],
      "posterThumb": "data/posters/02728bda7d3329e1.jpg"
@@ -6956,9 +7005,61 @@
        "version": "VO",
        "subtitles": "S.t. fr/nl",
        "special": null
+      },
+      {
+       "time": "2026-12-09 17:15",
+       "version": "VO",
+       "subtitles": "S.t. fr/nl",
+       "special": null
+      },
+      {
+       "time": "2026-12-11 14:30",
+       "version": "VO",
+       "subtitles": "S.t. fr/nl",
+       "special": null
+      },
+      {
+       "time": "2026-12-12 17:15",
+       "version": "VO",
+       "subtitles": "S.t. fr/nl",
+       "special": null
+      },
+      {
+       "time": "2026-12-14 17:45",
+       "version": "VO",
+       "subtitles": "S.t. fr/nl",
+       "special": null
       }
      ],
      "posterThumb": "data/posters/0488b9bce8f1e3df.jpg"
+    },
+    {
+     "title": "L'Invitation",
+     "originalTitle": "The Invite",
+     "year": 2026,
+     "duration": 107,
+     "directors": [
+      "Olivia Wilde"
+     ],
+     "poster": "https://static.cinebel.be/img/movie/poster/small/1027719_fr_l_invitation_1787823611554.jpg",
+     "cinebelId": 1027719,
+     "url": "https://cinebel.dhnet.be/film/1027719/The%20Invite",
+     "cinebelUrl": "https://cinebel.dhnet.be/film/1027719/The%20Invite",
+     "showtimes": [
+      {
+       "time": "2026-12-11 22:45",
+       "version": "VO",
+       "subtitles": "S.t. fr/nl",
+       "special": null
+      },
+      {
+       "time": "2026-12-12 22:30",
+       "version": "VO",
+       "subtitles": "S.t. fr/nl",
+       "special": null
+      }
+     ],
+     "posterThumb": "data/posters/7f3c156df3da8c26.jpg"
     },
     {
      "title": "La bola negra",
@@ -7300,13 +7401,37 @@
        "special": null
       },
       {
+       "time": "2026-12-09 14:15",
+       "version": "VO",
+       "subtitles": "S.t. fr/nl",
+       "special": null
+      },
+      {
        "time": "2026-12-09 17:00",
        "version": "VO",
        "subtitles": "S.t. fr/nl",
        "special": null
       },
       {
+       "time": "2026-12-10 14:15",
+       "version": "VO",
+       "subtitles": "S.t. fr/nl",
+       "special": null
+      },
+      {
+       "time": "2026-12-10 19:45",
+       "version": "VO",
+       "subtitles": "S.t. fr/nl",
+       "special": null
+      },
+      {
        "time": "2026-12-11 17:00",
+       "version": "VO",
+       "subtitles": "S.t. fr/nl",
+       "special": null
+      },
+      {
+       "time": "2026-12-11 19:45",
        "version": "VO",
        "subtitles": "S.t. fr/nl",
        "special": null
@@ -7331,6 +7456,30 @@
       },
       {
        "time": "2026-12-13 17:00",
+       "version": "VO",
+       "subtitles": "S.t. fr/nl",
+       "special": null
+      },
+      {
+       "time": "2026-12-13 19:45",
+       "version": "VO",
+       "subtitles": "S.t. fr/nl",
+       "special": null
+      },
+      {
+       "time": "2026-12-14 14:15",
+       "version": "VO",
+       "subtitles": "S.t. fr/nl",
+       "special": null
+      },
+      {
+       "time": "2026-12-15 14:15",
+       "version": "VO",
+       "subtitles": "S.t. fr/nl",
+       "special": null
+      },
+      {
+       "time": "2026-12-15 19:45",
        "version": "VO",
        "subtitles": "S.t. fr/nl",
        "special": null
