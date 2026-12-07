@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-07T10:19:38.130Z",
+ "generatedAt": "2026-12-07T13:14:51.380Z",
  "status": {
   "cinemas": {
-   "pathe-sint-niklaas": "fresh: 41 films",
+   "pathe-sint-niklaas": "fresh: 42 films",
    "sphinx-gent": "fresh: 13 films",
    "studio-skoop-gent": "fresh: 13 films"
   },
@@ -449,6 +449,54 @@
       }
      ],
      "posterThumb": "data/posters/9420e14822437ec4.jpg"
+    },
+    {
+     "title": "Violetta Villas",
+     "originalTitle": "Violetta Villas",
+     "year": 2027,
+     "duration": 126,
+     "directors": [
+      "Karolina Bielawska"
+     ],
+     "genres": [
+      "Biopic",
+      "Drame"
+     ],
+     "releaseAt": "2027-01-03",
+     "url": "https://www.pathe.be/nl/films/violetta-villas-57208",
+     "poster": null,
+     "slug": "violetta-villas-57208",
+     "isNew": false,
+     "isComingSoon": true,
+     "specialEvent": false,
+     "allDays": [
+      "2027-01-03",
+      "2027-01-05"
+     ],
+     "showtimes": [
+      {
+       "time": "2027-01-03 16:00",
+       "version": "vobe",
+       "tags": [
+        "DEFAULT",
+        "pmr",
+        "relaxseats"
+       ],
+       "status": "available",
+       "special": null
+      },
+      {
+       "time": "2027-01-05 20:00",
+       "version": "vobe",
+       "tags": [
+        "DEFAULT",
+        "pmr",
+        "relaxseats"
+       ],
+       "status": "available",
+       "special": null
+      }
+     ]
     },
     {
      "title": "I Play Rocky",
@@ -1938,7 +1986,7 @@
      ],
      "showtimes": [
       {
-       "time": "2026-12-10 20:00",
+       "time": "2026-12-10 20:15",
        "version": "vobe",
        "tags": [
         "DEFAULT",
@@ -2722,18 +2770,6 @@
      ],
      "showtimes": [
       {
-       "time": "2026-12-07 13:45",
-       "version": "vobe",
-       "tags": [
-        "ATMOS",
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
-      {
        "time": "2026-12-07 17:00",
        "version": "vobe",
        "tags": [
@@ -3137,21 +3173,9 @@
      "isComingSoon": false,
      "specialEvent": false,
      "allDays": [
-      "2026-12-07",
       "2026-12-08"
      ],
      "showtimes": [
-      {
-       "time": "2026-12-07 13:45",
-       "version": "vobe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
       {
        "time": "2026-12-08 13:45",
        "version": "vobe",
