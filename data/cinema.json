@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-07T22:50:56.185Z",
+ "generatedAt": "2026-12-08T01:09:41.005Z",
  "status": {
   "cinemas": {
    "pathe-sint-niklaas": "fresh: 47 films",
@@ -5344,12 +5344,6 @@
      "cinebelUrl": "https://cinebel.dhnet.be/film/1028017/Club%20Kid",
      "showtimes": [
       {
-       "time": "2026-12-07 17:30",
-       "version": "VO",
-       "subtitles": "S.t. fr/nl",
-       "special": null
-      },
-      {
        "time": "2026-12-08 20:30",
        "version": "VO",
        "subtitles": "S.t. fr/nl",
@@ -5390,12 +5384,6 @@
      "cinebelUrl": "https://cinebel.dhnet.be/film/1027860/Congo%20Boy",
      "showtimes": [
       {
-       "time": "2026-12-07 17:30",
-       "version": "VO",
-       "subtitles": "S.t. fr/nl",
-       "special": null
-      },
-      {
        "time": "2026-12-08 14:30",
        "version": "VO",
        "subtitles": "S.t. fr/nl",
@@ -5417,12 +5405,6 @@
      "url": "https://cinebel.dhnet.be/film/1027586/Coward",
      "cinebelUrl": "https://cinebel.dhnet.be/film/1027586/Coward",
      "showtimes": [
-      {
-       "time": "2026-12-07 17:30",
-       "version": "VO",
-       "subtitles": "S.t. fr/nl",
-       "special": null
-      },
       {
        "time": "2026-12-08 14:30",
        "version": "VO",
@@ -5475,12 +5457,6 @@
      "url": "https://cinebel.dhnet.be/film/1027945/D'Andriezenstraat",
      "cinebelUrl": "https://cinebel.dhnet.be/film/1027945/D'Andriezenstraat",
      "showtimes": [
-      {
-       "time": "2026-12-07 20:30",
-       "version": "VO",
-       "subtitles": "S.t. nl",
-       "special": null
-      },
       {
        "time": "2026-12-08 14:30",
        "version": "VO",
@@ -5700,12 +5676,6 @@
      "cinebelUrl": "https://cinebel.dhnet.be/film/1026489/Heysel%2085",
      "showtimes": [
       {
-       "time": "2026-12-07 17:30",
-       "version": "VO",
-       "subtitles": "S.t. fr/nl",
-       "special": null
-      },
-      {
        "time": "2026-12-08 14:30",
        "version": "VO",
        "subtitles": "S.t. fr/nl",
@@ -5820,12 +5790,6 @@
      "cinebelUrl": "https://cinebel.dhnet.be/film/1027753/La%20Gradiva",
      "showtimes": [
       {
-       "time": "2026-12-07 14:15",
-       "version": "VO",
-       "subtitles": "S.t. nl",
-       "special": null
-      },
-      {
        "time": "2026-12-08 17:15",
        "version": "VO",
        "subtitles": "S.t. nl",
@@ -5912,12 +5876,6 @@
      "cinebelUrl": "https://cinebel.dhnet.be/film/4851/Le%20Fabuleux%20Destin%20d'Am%C3%A9lie%20Poulain",
      "showtimes": [
       {
-       "time": "2026-12-07 20:30",
-       "version": "VO",
-       "subtitles": "S.t. nl",
-       "special": null
-      },
-      {
        "time": "2026-12-09 20:30",
        "version": "VO",
        "subtitles": "S.t. nl",
@@ -5951,18 +5909,6 @@
      "url": "https://cinebel.dhnet.be/film/1027756/Le%20Faux%20Soir",
      "cinebelUrl": "https://cinebel.dhnet.be/film/1027756/Le%20Faux%20Soir",
      "showtimes": [
-      {
-       "time": "2026-12-07 14:15",
-       "version": "VO",
-       "subtitles": "S.t. nl",
-       "special": null
-      },
-      {
-       "time": "2026-12-07 20:15",
-       "version": "VO",
-       "subtitles": "S.t. nl",
-       "special": null
-      },
       {
        "time": "2026-12-08 17:15",
        "version": "VO",
@@ -6096,12 +6042,6 @@
      "cinebelUrl": "https://cinebel.dhnet.be/film/1027914/Minotaur",
      "showtimes": [
       {
-       "time": "2026-12-07 17:15",
-       "version": "VO",
-       "subtitles": "S.t. fr/nl",
-       "special": null
-      },
-      {
        "time": "2026-12-08 20:15",
        "version": "VO",
        "subtitles": "S.t. fr/nl",
@@ -6168,12 +6108,6 @@
      "cinebelUrl": "https://cinebel.dhnet.be/film/1027841/No%20Good%20Men",
      "showtimes": [
       {
-       "time": "2026-12-07 14:30",
-       "version": "VO",
-       "subtitles": "S.t. fr/nl",
-       "special": null
-      },
-      {
        "time": "2026-12-08 17:30",
        "version": "VO",
        "subtitles": "S.t. fr/nl",
@@ -6207,18 +6141,6 @@
      "url": "https://cinebel.dhnet.be/film/1027851/Paper%20Tiger",
      "cinebelUrl": "https://cinebel.dhnet.be/film/1027851/Paper%20Tiger",
      "showtimes": [
-      {
-       "time": "2026-12-07 14:30",
-       "version": "VO",
-       "subtitles": "S.t. fr/nl",
-       "special": null
-      },
-      {
-       "time": "2026-12-07 20:30",
-       "version": "VO",
-       "subtitles": "S.t. fr/nl",
-       "special": null
-      },
       {
        "time": "2026-12-08 17:30",
        "version": "VO",
@@ -6367,18 +6289,6 @@
      "url": "https://cinebel.dhnet.be/film/1027608/Wild%20Horse%20Nine",
      "cinebelUrl": "https://cinebel.dhnet.be/film/1027608/Wild%20Horse%20Nine",
      "showtimes": [
-      {
-       "time": "2026-12-07 14:30",
-       "version": "VO",
-       "subtitles": "S.t. fr/nl",
-       "special": null
-      },
-      {
-       "time": "2026-12-07 20:30",
-       "version": "VO",
-       "subtitles": "S.t. fr/nl",
-       "special": null
-      },
       {
        "time": "2026-12-08 17:30",
        "version": "VO",
@@ -6613,18 +6523,6 @@
      "cinebelUrl": "https://cinebel.dhnet.be/film/1027586/Coward",
      "showtimes": [
       {
-       "time": "2026-12-07 17:15",
-       "version": "VO",
-       "subtitles": "S.t. nl",
-       "special": null
-      },
-      {
-       "time": "2026-12-07 20:00",
-       "version": "VO",
-       "subtitles": "S.t. nl",
-       "special": null
-      },
-      {
        "time": "2026-12-08 14:30",
        "version": "VO",
        "subtitles": "S.t. nl",
@@ -6736,12 +6634,6 @@
      "url": "https://cinebel.dhnet.be/film/7640/Donnie%20Darko",
      "cinebelUrl": "https://cinebel.dhnet.be/film/7640/Donnie%20Darko",
      "showtimes": [
-      {
-       "time": "2026-12-07 17:00",
-       "version": "VO",
-       "subtitles": "S.t. nl",
-       "special": null
-      },
       {
        "time": "2026-12-09 22:30",
        "version": "VO",
@@ -6899,12 +6791,6 @@
      "cinebelUrl": "https://cinebel.dhnet.be/film/1026489/Heysel%2085",
      "showtimes": [
       {
-       "time": "2026-12-07 14:30",
-       "version": "VO",
-       "subtitles": "S.t. fr/nl",
-       "special": null
-      },
-      {
        "time": "2026-12-08 17:30",
        "version": "VO",
        "subtitles": "S.t. fr/nl",
@@ -7007,12 +6893,6 @@
      "cinebelUrl": "https://cinebel.dhnet.be/film/1027753/La%20Gradiva",
      "showtimes": [
       {
-       "time": "2026-12-07 14:15",
-       "version": "VO",
-       "subtitles": "S.t. nl",
-       "special": null
-      },
-      {
        "time": "2026-12-10 17:00",
        "version": "VO",
        "subtitles": "S.t. nl",
@@ -7046,12 +6926,6 @@
      "url": "https://cinebel.dhnet.be/film/154/La%20Haine",
      "cinebelUrl": "https://cinebel.dhnet.be/film/154/La%20Haine",
      "showtimes": [
-      {
-       "time": "2026-12-07 17:00",
-       "version": "VO",
-       "subtitles": "S.t. nl",
-       "special": null
-      },
       {
        "time": "2026-12-09 22:30",
        "version": "VO",
@@ -7092,24 +6966,6 @@
      "url": "https://cinebel.dhnet.be/film/1027756/Le%20Faux%20Soir",
      "cinebelUrl": "https://cinebel.dhnet.be/film/1027756/Le%20Faux%20Soir",
      "showtimes": [
-      {
-       "time": "2026-12-07 14:15",
-       "version": "VO",
-       "subtitles": "S.t. nl",
-       "special": null
-      },
-      {
-       "time": "2026-12-07 17:15",
-       "version": "VO",
-       "subtitles": "S.t. nl",
-       "special": null
-      },
-      {
-       "time": "2026-12-07 20:00",
-       "version": "VO",
-       "subtitles": "S.t. nl",
-       "special": null
-      },
       {
        "time": "2026-12-08 14:30",
        "version": "VO",
@@ -7281,18 +7137,6 @@
      "cinebelUrl": "https://cinebel.dhnet.be/film/1027914/Minotaur",
      "showtimes": [
       {
-       "time": "2026-12-07 14:15",
-       "version": "VO",
-       "subtitles": "S.t. fr/nl",
-       "special": null
-      },
-      {
-       "time": "2026-12-07 19:45",
-       "version": "VO",
-       "subtitles": "S.t. fr/nl",
-       "special": null
-      },
-      {
        "time": "2026-12-08 14:30",
        "version": "VO",
        "subtitles": "S.t. fr/nl",
@@ -7461,12 +7305,6 @@
      "cinebelUrl": "https://cinebel.dhnet.be/film/1027595/All%20of%20a%20Sudden",
      "showtimes": [
       {
-       "time": "2026-12-07 19:30",
-       "version": "VO",
-       "subtitles": "S.t. fr/nl",
-       "special": null
-      },
-      {
        "time": "2026-12-08 16:30",
        "version": "VO",
        "subtitles": "S.t. fr/nl",
@@ -7525,12 +7363,6 @@
      "cinebelUrl": "https://cinebel.dhnet.be/film/1027894/The%20Only%20Living%20Pickpocket%20in%20New%20York",
      "showtimes": [
       {
-       "time": "2026-12-07 20:00",
-       "version": "VO",
-       "subtitles": "S.t. fr/nl",
-       "special": null
-      },
-      {
        "time": "2026-12-08 14:30",
        "version": "VO",
        "subtitles": "S.t. fr/nl",
@@ -7570,18 +7402,6 @@
      "url": "https://cinebel.dhnet.be/film/1027608/Wild%20Horse%20Nine",
      "cinebelUrl": "https://cinebel.dhnet.be/film/1027608/Wild%20Horse%20Nine",
      "showtimes": [
-      {
-       "time": "2026-12-07 14:30",
-       "version": "VO",
-       "subtitles": "S.t. fr/nl",
-       "special": null
-      },
-      {
-       "time": "2026-12-07 17:15",
-       "version": "VO",
-       "subtitles": "S.t. fr/nl",
-       "special": null
-      },
       {
        "time": "2026-12-08 14:30",
        "version": "VO",
