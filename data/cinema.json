@@ -1,12 +1,12 @@
 {
- "generatedAt": "2026-12-09T13:33:47.368Z",
+ "generatedAt": "2026-12-09T16:48:51.850Z",
  "status": {
   "cinemas": {
-   "pathe-sint-niklaas": "fresh: 46 films",
+   "pathe-sint-niklaas": "fresh: 48 films",
    "sphinx-gent": "fresh: 28 films",
    "studio-skoop-gent": "fresh: 20 films"
   },
-  "watchlist": "letterboxd: 1346",
+  "watchlist": "letterboxd: 1347",
   "watched": "2044 films (1849 rated, 1187 liked); history from export + new watches added automatically",
   "errors": []
  },
@@ -17,6 +17,29 @@
    "primary": true,
    "source": "pathe.be",
    "films": [
+    {
+     "title": "André Rieu: Zomerconcert 2027",
+     "originalTitle": "André Rieu: Concert d'été 2027",
+     "year": 2027,
+     "duration": 150,
+     "directors": [],
+     "genres": [
+      "Musical"
+     ],
+     "releaseAt": "2027-08-28",
+     "url": "https://www.pathe.be/nl/films/andre-rieu-zomerconcert-2027-57295",
+     "poster": "https://media.pathe.be/movie/alex/HO00003881/poster/md/1/movie&uuid=65C92E12-F91A-4843-8E78-1E911EC0D3CB",
+     "slug": "andre-rieu-zomerconcert-2027-57295",
+     "isNew": false,
+     "isComingSoon": true,
+     "specialEvent": false,
+     "allDays": [
+      "2027-08-28",
+      "2027-08-29"
+     ],
+     "showtimes": [],
+     "posterThumb": "data/posters/76df029559740ce4.jpg"
+    },
     {
      "title": "Notre-Dame de Paris (Opéra National de Paris)",
      "originalTitle": "Notre-Dame de Paris (Opéra National de Paris)",
@@ -289,6 +312,44 @@
       }
      ],
      "posterThumb": "data/posters/0800276083348a9b.jpg"
+    },
+    {
+     "title": "Terror Night : River",
+     "originalTitle": "Terror Night : River",
+     "year": 2027,
+     "duration": 92,
+     "directors": [
+      "Joshua Giuliano"
+     ],
+     "genres": [
+      "Drame",
+      "Epouvante-Horreur",
+      "Thriller"
+     ],
+     "releaseAt": "2027-01-20",
+     "url": "https://www.pathe.be/nl/films/terror-night-river-57270",
+     "poster": "https://media.pathe.be/movie/alex/HO00003879/poster/md/2/movie&uuid=0B100EFA-4A43-4657-A876-7F8094CF19FB",
+     "slug": "terror-night-river-57270",
+     "isNew": false,
+     "isComingSoon": true,
+     "specialEvent": false,
+     "allDays": [
+      "2027-01-20"
+     ],
+     "showtimes": [
+      {
+       "time": "2027-01-20 20:00",
+       "version": "vobe",
+       "tags": [
+        "DEFAULT",
+        "pmr",
+        "relaxseats"
+       ],
+       "status": "available",
+       "special": null
+      }
+     ],
+     "posterThumb": "data/posters/c0bf1a9367e44ed2.jpg"
     },
     {
      "title": "Avant-première: Jonah Was Here",
@@ -1971,7 +2032,7 @@
         "pmr",
         "relaxseats"
        ],
-       "status": "available",
+       "status": "soldout",
        "special": null
       }
      ],
@@ -2127,28 +2188,6 @@
       "2026-12-15"
      ],
      "showtimes": [
-      {
-       "time": "2026-12-09 14:15",
-       "version": "vobe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
-      {
-       "time": "2026-12-09 17:15",
-       "version": "vobe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
       {
        "time": "2026-12-09 20:15",
        "version": "vobe",
@@ -2382,7 +2421,6 @@
      "isComingSoon": false,
      "specialEvent": false,
      "allDays": [
-      "2026-12-09",
       "2026-12-10",
       "2026-12-11",
       "2026-12-12",
@@ -2391,17 +2429,6 @@
       "2026-12-15"
      ],
      "showtimes": [
-      {
-       "time": "2026-12-09 16:45",
-       "version": "vobe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
       {
        "time": "2026-12-10 20:00",
        "version": "vobe",
@@ -2548,22 +2575,10 @@
      "isComingSoon": false,
      "specialEvent": false,
      "allDays": [
-      "2026-12-09",
       "2026-12-12",
       "2026-12-13"
      ],
      "showtimes": [
-      {
-       "time": "2026-12-09 16:15",
-       "version": "nlbe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
       {
        "time": "2026-12-12 11:00",
        "version": "nlbe",
@@ -2966,17 +2981,6 @@
       "2026-12-15"
      ],
      "showtimes": [
-      {
-       "time": "2026-12-09 16:45",
-       "version": "vobe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
       {
        "time": "2026-12-09 19:30",
        "version": "vobe",
@@ -3385,22 +3389,10 @@
      "isComingSoon": false,
      "specialEvent": false,
      "allDays": [
-      "2026-12-09",
       "2026-12-12",
       "2026-12-13"
      ],
      "showtimes": [
-      {
-       "time": "2026-12-09 15:45",
-       "version": "nlbe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
       {
        "time": "2026-12-12 11:00",
        "version": "nlbe",
@@ -3743,29 +3735,6 @@
      ],
      "showtimes": [
       {
-       "time": "2026-12-09 14:30",
-       "version": "nlbe",
-       "tags": [
-        "3d",
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
-      {
-       "time": "2026-12-09 16:00",
-       "version": "nlbe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
-      {
        "time": "2026-12-09 17:45",
        "version": "vobe",
        "tags": [
@@ -3955,6 +3924,7 @@
      "specialEvent": false,
      "allDays": [
       "2026-12-09",
+      "2026-12-11",
       "2026-12-12",
       "2026-12-13"
      ],
@@ -3972,6 +3942,17 @@
       },
       {
        "time": "2026-12-09 22:00",
+       "version": "vobe",
+       "tags": [
+        "DEFAULT",
+        "pmr",
+        "relaxseats"
+       ],
+       "status": "available",
+       "special": null
+      },
+      {
+       "time": "2026-12-11 22:15",
        "version": "vobe",
        "tags": [
         "DEFAULT",
@@ -4047,18 +4028,6 @@
       "2026-12-15"
      ],
      "showtimes": [
-      {
-       "time": "2026-12-09 17:00",
-       "version": "vobe",
-       "tags": [
-        "ATMOS",
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
       {
        "time": "2026-12-09 20:15",
        "version": "vobe",
@@ -4800,7 +4769,6 @@
      "isComingSoon": false,
      "specialEvent": false,
      "allDays": [
-      "2026-12-09",
       "2026-12-10",
       "2026-12-11",
       "2026-12-12",
@@ -4809,17 +4777,6 @@
       "2026-12-15"
      ],
      "showtimes": [
-      {
-       "time": "2026-12-09 17:15",
-       "version": "vobe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
       {
        "time": "2026-12-10 14:30",
        "version": "vobe",
@@ -7138,6 +7095,10 @@
  "letterboxd": {
   "user": "Nyrax",
   "watchlist": [
+   {
+    "slug": "not-alone-2027",
+    "name": "Not Alone (2027)"
+   },
    {
     "slug": "all-of-a-sudden-2026",
     "name": "All of a Sudden (2026)"
