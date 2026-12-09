@@ -1,12 +1,12 @@
 {
- "generatedAt": "2026-12-09T19:01:20.073Z",
+ "generatedAt": "2026-12-09T22:11:57.854Z",
  "status": {
   "cinemas": {
    "pathe-sint-niklaas": "fresh: 48 films",
    "sphinx-gent": "fresh: 28 films",
    "studio-skoop-gent": "fresh: 20 films"
   },
-  "watchlist": "letterboxd: 1347",
+  "watchlist": "letterboxd: 1348",
   "watched": "2044 films (1849 rated, 1187 liked); history from export + new watches added automatically",
   "errors": []
  },
@@ -2179,7 +2179,6 @@
      "isComingSoon": false,
      "specialEvent": false,
      "allDays": [
-      "2026-12-09",
       "2026-12-10",
       "2026-12-11",
       "2026-12-12",
@@ -2188,17 +2187,6 @@
       "2026-12-15"
      ],
      "showtimes": [
-      {
-       "time": "2026-12-09 20:15",
-       "version": "vobe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
       {
        "time": "2026-12-10 14:15",
        "version": "vobe",
@@ -2972,7 +2960,6 @@
      "isComingSoon": false,
      "specialEvent": false,
      "allDays": [
-      "2026-12-09",
       "2026-12-10",
       "2026-12-11",
       "2026-12-12",
@@ -2981,17 +2968,6 @@
       "2026-12-15"
      ],
      "showtimes": [
-      {
-       "time": "2026-12-09 21:45",
-       "version": "vobe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
       {
        "time": "2026-12-10 14:15",
        "version": "vobe",
@@ -3247,7 +3223,6 @@
      "isComingSoon": false,
      "specialEvent": false,
      "allDays": [
-      "2026-12-09",
       "2026-12-10",
       "2026-12-11",
       "2026-12-12",
@@ -3256,17 +3231,6 @@
       "2026-12-15"
      ],
      "showtimes": [
-      {
-       "time": "2026-12-09 20:15",
-       "version": "vobe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
       {
        "time": "2026-12-10 20:15",
        "version": "vobe",
@@ -3471,7 +3435,6 @@
      "isComingSoon": false,
      "specialEvent": false,
      "allDays": [
-      "2026-12-09",
       "2026-12-10",
       "2026-12-11",
       "2026-12-12",
@@ -3480,17 +3443,6 @@
       "2026-12-15"
      ],
      "showtimes": [
-      {
-       "time": "2026-12-09 21:45",
-       "version": "vobe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
       {
        "time": "2026-12-10 14:30",
        "version": "vobe",
@@ -3889,23 +3841,11 @@
      "isComingSoon": false,
      "specialEvent": false,
      "allDays": [
-      "2026-12-09",
       "2026-12-11",
       "2026-12-12",
       "2026-12-13"
      ],
      "showtimes": [
-      {
-       "time": "2026-12-09 22:00",
-       "version": "vobe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
       {
        "time": "2026-12-11 22:15",
        "version": "vobe",
@@ -3974,7 +3914,6 @@
      "isComingSoon": false,
      "specialEvent": false,
      "allDays": [
-      "2026-12-09",
       "2026-12-10",
       "2026-12-11",
       "2026-12-12",
@@ -3983,29 +3922,6 @@
       "2026-12-15"
      ],
      "showtimes": [
-      {
-       "time": "2026-12-09 20:15",
-       "version": "vobe",
-       "tags": [
-        "ATMOS",
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
-      {
-       "time": "2026-12-09 21:00",
-       "version": "vobe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
       {
        "time": "2026-12-10 13:45",
        "version": "vobe",
@@ -4580,7 +4496,6 @@
      "isComingSoon": false,
      "specialEvent": false,
      "allDays": [
-      "2026-12-09",
       "2026-12-10",
       "2026-12-11",
       "2026-12-12",
@@ -4589,17 +4504,6 @@
       "2026-12-15"
      ],
      "showtimes": [
-      {
-       "time": "2026-12-09 20:00",
-       "version": "vobe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
       {
        "time": "2026-12-10 17:30",
        "version": "vobe",
@@ -7038,6 +6942,10 @@
  "letterboxd": {
   "user": "Nyrax",
   "watchlist": [
+   {
+    "slug": "relative-2",
+    "name": "Relative"
+   },
    {
     "slug": "not-alone-2027",
     "name": "Not Alone (2027)"
