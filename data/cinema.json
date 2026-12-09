@@ -1,10 +1,10 @@
 {
- "generatedAt": "2026-12-08T21:59:29.634Z",
+ "generatedAt": "2026-12-09T01:18:55.595Z",
  "status": {
   "cinemas": {
    "pathe-sint-niklaas": "fresh: 44 films",
-   "sphinx-gent": "fresh: 29 films",
-   "studio-skoop-gent": "fresh: 21 films"
+   "sphinx-gent": "fresh: 28 films",
+   "studio-skoop-gent": "fresh: 20 films"
   },
   "watchlist": "letterboxd: 1346",
   "watched": "2044 films (1849 rated, 1187 liked); history from export + new watches added automatically",
@@ -1831,45 +1831,6 @@
      "posterThumb": "data/posters/ce4ee7392d5670db.jpg"
     },
     {
-     "title": "Dune : Part Three Exclusieve Avant-première",
-     "originalTitle": "Avant-première exceptionnelle Dune : Troisième partie",
-     "year": 2026,
-     "duration": 150,
-     "directors": [
-      "Denis Villeneuve"
-     ],
-     "genres": [
-      "Action",
-      "Aventure",
-      "Science-Fiction"
-     ],
-     "releaseAt": "2026-12-15",
-     "url": "https://www.pathe.be/nl/films/dune-part-three-exclusieve-avant-premiere-55266",
-     "poster": "https://media.pathe.be/movie/alex/HO00003652/poster/md/4/movie&uuid=ECE4CE76-6E31-4DAA-B4D0-60341673F73E",
-     "slug": "dune-part-three-exclusieve-avant-premiere-55266",
-     "isNew": false,
-     "isComingSoon": true,
-     "specialEvent": false,
-     "allDays": [
-      "2026-12-15"
-     ],
-     "showtimes": [
-      {
-       "time": "2026-12-15 19:30",
-       "version": "vobe",
-       "tags": [
-        "ATMOS",
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      }
-     ],
-     "posterThumb": "data/posters/8443f1ffb89eedbe.jpg"
-    },
-    {
      "title": "Fan Event : Avengers : Doomsday",
      "originalTitle": "Fan Event : Avengers : Doomsday",
      "year": 2026,
@@ -1886,8 +1847,8 @@
      "url": "https://www.pathe.be/nl/films/fan-event-avengers-doomsday-56069",
      "poster": "https://media.pathe.be/movie/alex/HO00003738/poster/md/4/movie&uuid=AD46DC96-E00A-4362-8478-4CB71FD5FFFF",
      "slug": "fan-event-avengers-doomsday-56069",
-     "isNew": false,
-     "isComingSoon": true,
+     "isNew": true,
+     "isComingSoon": false,
      "specialEvent": false,
      "allDays": [
       "2026-12-15"
@@ -1922,6 +1883,45 @@
      "posterThumb": "data/posters/6ea76779573b638a.jpg"
     },
     {
+     "title": "Dune : Part Three Exclusieve Avant-première",
+     "originalTitle": "Avant-première exceptionnelle Dune : Troisième partie",
+     "year": 2026,
+     "duration": 150,
+     "directors": [
+      "Denis Villeneuve"
+     ],
+     "genres": [
+      "Action",
+      "Aventure",
+      "Science-Fiction"
+     ],
+     "releaseAt": "2026-12-15",
+     "url": "https://www.pathe.be/nl/films/dune-part-three-exclusieve-avant-premiere-55266",
+     "poster": "https://media.pathe.be/movie/alex/HO00003652/poster/md/4/movie&uuid=ECE4CE76-6E31-4DAA-B4D0-60341673F73E",
+     "slug": "dune-part-three-exclusieve-avant-premiere-55266",
+     "isNew": true,
+     "isComingSoon": false,
+     "specialEvent": false,
+     "allDays": [
+      "2026-12-15"
+     ],
+     "showtimes": [
+      {
+       "time": "2026-12-15 19:30",
+       "version": "vobe",
+       "tags": [
+        "ATMOS",
+        "DEFAULT",
+        "pmr",
+        "relaxseats"
+       ],
+       "status": "available",
+       "special": null
+      }
+     ],
+     "posterThumb": "data/posters/8443f1ffb89eedbe.jpg"
+    },
+    {
      "title": "Le Lac des Cygnes (Opéra National de Paris)",
      "originalTitle": "Le Lac des Cygnes (Opéra National de Paris)",
      "year": 2026,
@@ -1936,8 +1936,8 @@
      "url": "https://www.pathe.be/nl/films/le-lac-des-cygnes-opera-national-de-paris-56065",
      "poster": "https://media.pathe.be/movie/alex/HO00003734/poster/md/1/movie&uuid=15510B6C-2D98-4FDE-A71D-B00B09FE9242",
      "slug": "le-lac-des-cygnes-opera-national-de-paris-56065",
-     "isNew": false,
-     "isComingSoon": true,
+     "isNew": true,
+     "isComingSoon": false,
      "specialEvent": false,
      "allDays": [
       "2026-12-13"
@@ -1970,8 +1970,8 @@
      "url": "https://www.pathe.be/nl/films/andre-rieu-s-2026-christmas-concert-let-it-snow-56068",
      "poster": "https://media.pathe.be/movie/alex/HO00003737/poster/md/1/movie&uuid=51FFD206-5ABC-465B-A023-686AE1DAADBF",
      "slug": "andre-rieu-s-2026-christmas-concert-let-it-snow-56068",
-     "isNew": false,
-     "isComingSoon": true,
+     "isNew": true,
+     "isComingSoon": false,
      "specialEvent": false,
      "allDays": [
       "2026-12-12",
@@ -2004,316 +2004,6 @@
      "posterThumb": "data/posters/f1cdaa30705abb8d.jpg"
     },
     {
-     "title": "De Kat met de Hoed",
-     "originalTitle": "Le Chat chapeauté",
-     "year": 2026,
-     "duration": 113,
-     "directors": [
-      "Alessandro Carloni",
-      "Erica Rivinoja"
-     ],
-     "genres": [
-      "Animation",
-      "Aventure",
-      "Comédie"
-     ],
-     "releaseAt": "2026-12-09",
-     "url": "https://www.pathe.be/nl/films/de-kat-met-de-hoed-56378",
-     "poster": "https://media.pathe.be/movie/alex/HO00003773/poster/md/2/movie&uuid=8794B0D0-2922-4CBB-8D84-AA8CB0A92C57",
-     "slug": "de-kat-met-de-hoed-56378",
-     "isNew": false,
-     "isComingSoon": true,
-     "specialEvent": false,
-     "allDays": [
-      "2026-12-09",
-      "2026-12-12",
-      "2026-12-13"
-     ],
-     "showtimes": [
-      {
-       "time": "2026-12-09 13:30",
-       "version": "nlbe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
-      {
-       "time": "2026-12-09 16:15",
-       "version": "nlbe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
-      {
-       "time": "2026-12-12 11:00",
-       "version": "nlbe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
-      {
-       "time": "2026-12-12 13:30",
-       "version": "nlbe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
-      {
-       "time": "2026-12-12 16:00",
-       "version": "nlbe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
-      {
-       "time": "2026-12-13 11:00",
-       "version": "nlbe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
-      {
-       "time": "2026-12-13 13:30",
-       "version": "nlbe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
-      {
-       "time": "2026-12-13 16:15",
-       "version": "nlbe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      }
-     ],
-     "posterThumb": "data/posters/30eae661bef2da62.jpg"
-    },
-    {
-     "title": "De kerst van Ernest & Célestine",
-     "originalTitle": "Le Noël d'Ernest et Célestine",
-     "year": 2026,
-     "duration": 60,
-     "directors": [
-      "Aurélie Raphaël"
-     ],
-     "genres": [
-      "Animation"
-     ],
-     "releaseAt": "2026-12-09",
-     "url": "https://www.pathe.be/nl/films/de-kerst-van-ernest-celestine-57000",
-     "poster": "https://media.pathe.be/movie/alex/HO00003834/poster/md/2/movie&uuid=0A25CE3E-A7C9-444B-AB13-CE489994D317",
-     "slug": "de-kerst-van-ernest-celestine-57000",
-     "isNew": false,
-     "isComingSoon": true,
-     "specialEvent": false,
-     "allDays": [
-      "2026-12-12",
-      "2026-12-13"
-     ],
-     "showtimes": [
-      {
-       "time": "2026-12-12 11:00",
-       "version": "nlbe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
-      {
-       "time": "2026-12-13 11:00",
-       "version": "nlbe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      }
-     ],
-     "posterThumb": "data/posters/920a3bdccf24ae57.jpg"
-    },
-    {
-     "title": "Fjord",
-     "originalTitle": "Fjord",
-     "year": 2026,
-     "duration": 146,
-     "directors": [
-      "Cristian Mungiu"
-     ],
-     "genres": [
-      "Drame"
-     ],
-     "releaseAt": "2026-12-09",
-     "url": "https://www.pathe.be/nl/films/fjord-57007",
-     "poster": "https://media.pathe.be/movie/alex/HO00003841/poster/md/2/movie&uuid=5EB5D266-E860-40A0-9DC1-BF87309869EA",
-     "slug": "fjord-57007",
-     "isNew": false,
-     "isComingSoon": true,
-     "specialEvent": false,
-     "allDays": [
-      "2026-12-10",
-      "2026-12-14"
-     ],
-     "showtimes": [
-      {
-       "time": "2026-12-10 20:15",
-       "version": "vobe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
-      {
-       "time": "2026-12-14 20:00",
-       "version": "vobe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      }
-     ],
-     "posterThumb": "data/posters/180d30de0452438c.jpg"
-    },
-    {
-     "title": "Mini Movie Club: Nijntje en vriendjes: Winterpret",
-     "originalTitle": "Mini Movie Club: Nijntje en vriendjes: Winterpret",
-     "year": 2026,
-     "duration": 42,
-     "directors": [
-      "Jean Christophe Roger"
-     ],
-     "genres": [
-      "Animation"
-     ],
-     "releaseAt": "2026-12-09",
-     "url": "https://www.pathe.be/nl/films/mini-movie-club-nijntje-en-vriendjes-winterpret-56999",
-     "poster": "https://media.pathe.be/movie/alex/HO00003833/poster/md/1/movie&uuid=BE96444B-36AB-498F-B3B4-4824DA2B5C4C",
-     "slug": "mini-movie-club-nijntje-en-vriendjes-winterpret-56999",
-     "isNew": false,
-     "isComingSoon": true,
-     "specialEvent": false,
-     "allDays": [
-      "2026-12-13"
-     ],
-     "showtimes": [
-      {
-       "time": "2026-12-13 11:00",
-       "version": "nlbe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      }
-     ],
-     "posterThumb": "data/posters/fd818bbb3d2ec47e.jpg"
-    },
-    {
-     "title": "Siniclub: Fjord",
-     "originalTitle": "Siniclub: Fjord",
-     "year": 2026,
-     "duration": 146,
-     "directors": [
-      "Cristian Mungiu"
-     ],
-     "genres": [
-      "Drame"
-     ],
-     "releaseAt": "2026-12-09",
-     "url": "https://www.pathe.be/nl/films/siniclub-fjord-56372",
-     "poster": "https://media.pathe.be/movie/alex/HO00003771/poster/md/2/movie&uuid=57E95C25-E696-4EFD-8D8C-76DC032F7A14",
-     "slug": "siniclub-fjord-56372",
-     "isNew": false,
-     "isComingSoon": true,
-     "specialEvent": false,
-     "allDays": [
-      "2026-12-10",
-      "2026-12-13",
-      "2026-12-15"
-     ],
-     "showtimes": [
-      {
-       "time": "2026-12-10 14:30",
-       "version": "vobe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
-      {
-       "time": "2026-12-13 11:00",
-       "version": "vobe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
-      {
-       "time": "2026-12-15 20:00",
-       "version": "vobe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      }
-     ],
-     "posterThumb": "data/posters/007750e9e51956d3.jpg"
-    },
-    {
      "title": "Violette",
      "originalTitle": "Changer l'eau des fleurs",
      "year": 2026,
@@ -2329,8 +2019,8 @@
      "url": "https://www.pathe.be/nl/films/violette-55487",
      "poster": "https://media.pathe.be/movie/alex/HO00003687/poster/md/1/movie&uuid=848EA4DC-94A2-4ECA-BCAD-560C15B2F055",
      "slug": "violette-55487",
-     "isNew": false,
-     "isComingSoon": true,
+     "isNew": true,
+     "isComingSoon": false,
      "specialEvent": false,
      "allDays": [
       "2026-12-09",
@@ -2593,8 +2283,8 @@
      "url": "https://www.pathe.be/nl/films/wildwood-57009",
      "poster": "https://media.pathe.be/movie/alex/HO00003843/poster/md/2/movie&uuid=9403FD7E-5421-415E-B6A0-1A2402930163",
      "slug": "wildwood-57009",
-     "isNew": false,
-     "isComingSoon": true,
+     "isNew": true,
+     "isComingSoon": false,
      "specialEvent": false,
      "allDays": [
       "2026-12-09",
@@ -2753,6 +2443,316 @@
      "posterThumb": "data/posters/2cf01fb8f62ba238.jpg"
     },
     {
+     "title": "De Kat met de Hoed",
+     "originalTitle": "Le Chat chapeauté",
+     "year": 2026,
+     "duration": 113,
+     "directors": [
+      "Alessandro Carloni",
+      "Erica Rivinoja"
+     ],
+     "genres": [
+      "Animation",
+      "Aventure",
+      "Comédie"
+     ],
+     "releaseAt": "2026-12-09",
+     "url": "https://www.pathe.be/nl/films/de-kat-met-de-hoed-56378",
+     "poster": "https://media.pathe.be/movie/alex/HO00003773/poster/md/2/movie&uuid=8794B0D0-2922-4CBB-8D84-AA8CB0A92C57",
+     "slug": "de-kat-met-de-hoed-56378",
+     "isNew": true,
+     "isComingSoon": false,
+     "specialEvent": false,
+     "allDays": [
+      "2026-12-09",
+      "2026-12-12",
+      "2026-12-13"
+     ],
+     "showtimes": [
+      {
+       "time": "2026-12-09 13:30",
+       "version": "nlbe",
+       "tags": [
+        "DEFAULT",
+        "pmr",
+        "relaxseats"
+       ],
+       "status": "available",
+       "special": null
+      },
+      {
+       "time": "2026-12-09 16:15",
+       "version": "nlbe",
+       "tags": [
+        "DEFAULT",
+        "pmr",
+        "relaxseats"
+       ],
+       "status": "available",
+       "special": null
+      },
+      {
+       "time": "2026-12-12 11:00",
+       "version": "nlbe",
+       "tags": [
+        "DEFAULT",
+        "pmr",
+        "relaxseats"
+       ],
+       "status": "available",
+       "special": null
+      },
+      {
+       "time": "2026-12-12 13:30",
+       "version": "nlbe",
+       "tags": [
+        "DEFAULT",
+        "pmr",
+        "relaxseats"
+       ],
+       "status": "available",
+       "special": null
+      },
+      {
+       "time": "2026-12-12 16:00",
+       "version": "nlbe",
+       "tags": [
+        "DEFAULT",
+        "pmr",
+        "relaxseats"
+       ],
+       "status": "available",
+       "special": null
+      },
+      {
+       "time": "2026-12-13 11:00",
+       "version": "nlbe",
+       "tags": [
+        "DEFAULT",
+        "pmr",
+        "relaxseats"
+       ],
+       "status": "available",
+       "special": null
+      },
+      {
+       "time": "2026-12-13 13:30",
+       "version": "nlbe",
+       "tags": [
+        "DEFAULT",
+        "pmr",
+        "relaxseats"
+       ],
+       "status": "available",
+       "special": null
+      },
+      {
+       "time": "2026-12-13 16:15",
+       "version": "nlbe",
+       "tags": [
+        "DEFAULT",
+        "pmr",
+        "relaxseats"
+       ],
+       "status": "available",
+       "special": null
+      }
+     ],
+     "posterThumb": "data/posters/30eae661bef2da62.jpg"
+    },
+    {
+     "title": "Siniclub: Fjord",
+     "originalTitle": "Siniclub: Fjord",
+     "year": 2026,
+     "duration": 146,
+     "directors": [
+      "Cristian Mungiu"
+     ],
+     "genres": [
+      "Drame"
+     ],
+     "releaseAt": "2026-12-09",
+     "url": "https://www.pathe.be/nl/films/siniclub-fjord-56372",
+     "poster": "https://media.pathe.be/movie/alex/HO00003771/poster/md/2/movie&uuid=57E95C25-E696-4EFD-8D8C-76DC032F7A14",
+     "slug": "siniclub-fjord-56372",
+     "isNew": true,
+     "isComingSoon": false,
+     "specialEvent": false,
+     "allDays": [
+      "2026-12-10",
+      "2026-12-13",
+      "2026-12-15"
+     ],
+     "showtimes": [
+      {
+       "time": "2026-12-10 14:30",
+       "version": "vobe",
+       "tags": [
+        "DEFAULT",
+        "pmr",
+        "relaxseats"
+       ],
+       "status": "available",
+       "special": null
+      },
+      {
+       "time": "2026-12-13 11:00",
+       "version": "vobe",
+       "tags": [
+        "DEFAULT",
+        "pmr",
+        "relaxseats"
+       ],
+       "status": "available",
+       "special": null
+      },
+      {
+       "time": "2026-12-15 20:00",
+       "version": "vobe",
+       "tags": [
+        "DEFAULT",
+        "pmr",
+        "relaxseats"
+       ],
+       "status": "available",
+       "special": null
+      }
+     ],
+     "posterThumb": "data/posters/007750e9e51956d3.jpg"
+    },
+    {
+     "title": "De kerst van Ernest & Célestine",
+     "originalTitle": "Le Noël d'Ernest et Célestine",
+     "year": 2026,
+     "duration": 60,
+     "directors": [
+      "Aurélie Raphaël"
+     ],
+     "genres": [
+      "Animation"
+     ],
+     "releaseAt": "2026-12-09",
+     "url": "https://www.pathe.be/nl/films/de-kerst-van-ernest-celestine-57000",
+     "poster": "https://media.pathe.be/movie/alex/HO00003834/poster/md/2/movie&uuid=0A25CE3E-A7C9-444B-AB13-CE489994D317",
+     "slug": "de-kerst-van-ernest-celestine-57000",
+     "isNew": true,
+     "isComingSoon": false,
+     "specialEvent": false,
+     "allDays": [
+      "2026-12-12",
+      "2026-12-13"
+     ],
+     "showtimes": [
+      {
+       "time": "2026-12-12 11:00",
+       "version": "nlbe",
+       "tags": [
+        "DEFAULT",
+        "pmr",
+        "relaxseats"
+       ],
+       "status": "available",
+       "special": null
+      },
+      {
+       "time": "2026-12-13 11:00",
+       "version": "nlbe",
+       "tags": [
+        "DEFAULT",
+        "pmr",
+        "relaxseats"
+       ],
+       "status": "available",
+       "special": null
+      }
+     ],
+     "posterThumb": "data/posters/920a3bdccf24ae57.jpg"
+    },
+    {
+     "title": "Fjord",
+     "originalTitle": "Fjord",
+     "year": 2026,
+     "duration": 146,
+     "directors": [
+      "Cristian Mungiu"
+     ],
+     "genres": [
+      "Drame"
+     ],
+     "releaseAt": "2026-12-09",
+     "url": "https://www.pathe.be/nl/films/fjord-57007",
+     "poster": "https://media.pathe.be/movie/alex/HO00003841/poster/md/2/movie&uuid=5EB5D266-E860-40A0-9DC1-BF87309869EA",
+     "slug": "fjord-57007",
+     "isNew": true,
+     "isComingSoon": false,
+     "specialEvent": false,
+     "allDays": [
+      "2026-12-10",
+      "2026-12-14"
+     ],
+     "showtimes": [
+      {
+       "time": "2026-12-10 20:15",
+       "version": "vobe",
+       "tags": [
+        "DEFAULT",
+        "pmr",
+        "relaxseats"
+       ],
+       "status": "available",
+       "special": null
+      },
+      {
+       "time": "2026-12-14 20:00",
+       "version": "vobe",
+       "tags": [
+        "DEFAULT",
+        "pmr",
+        "relaxseats"
+       ],
+       "status": "available",
+       "special": null
+      }
+     ],
+     "posterThumb": "data/posters/180d30de0452438c.jpg"
+    },
+    {
+     "title": "Mini Movie Club: Nijntje en vriendjes: Winterpret",
+     "originalTitle": "Mini Movie Club: Nijntje en vriendjes: Winterpret",
+     "year": 2026,
+     "duration": 42,
+     "directors": [
+      "Jean Christophe Roger"
+     ],
+     "genres": [
+      "Animation"
+     ],
+     "releaseAt": "2026-12-09",
+     "url": "https://www.pathe.be/nl/films/mini-movie-club-nijntje-en-vriendjes-winterpret-56999",
+     "poster": "https://media.pathe.be/movie/alex/HO00003833/poster/md/1/movie&uuid=BE96444B-36AB-498F-B3B4-4824DA2B5C4C",
+     "slug": "mini-movie-club-nijntje-en-vriendjes-winterpret-56999",
+     "isNew": true,
+     "isComingSoon": false,
+     "specialEvent": false,
+     "allDays": [
+      "2026-12-13"
+     ],
+     "showtimes": [
+      {
+       "time": "2026-12-13 11:00",
+       "version": "nlbe",
+       "tags": [
+        "DEFAULT",
+        "pmr",
+        "relaxseats"
+       ],
+       "status": "available",
+       "special": null
+      }
+     ],
+     "posterThumb": "data/posters/fd818bbb3d2ec47e.jpg"
+    },
+    {
      "title": "Przepis na Swieta",
      "originalTitle": "Przepis na Swieta",
      "year": 2026,
@@ -2769,7 +2769,7 @@
      "url": "https://www.pathe.be/nl/films/przepis-na-swieta-57108",
      "poster": "https://media.pathe.be/movie/alex/HO00003859/poster/md/2/movie&uuid=9AFA548D-481B-45FA-9597-E3CFB24A4478",
      "slug": "przepis-na-swieta-57108",
-     "isNew": true,
+     "isNew": false,
      "isComingSoon": false,
      "specialEvent": false,
      "allDays": [
@@ -2806,7 +2806,7 @@
      "url": "https://www.pathe.be/nl/films/2-aile-arasinda-55462",
      "poster": "https://media.pathe.be/movie/alex/HO00003675/poster/md/2/movie&uuid=63030C9E-E4D1-4086-B791-8464E176E6FD",
      "slug": "2-aile-arasinda-55462",
-     "isNew": true,
+     "isNew": false,
      "isComingSoon": false,
      "specialEvent": false,
      "allDays": [
@@ -2843,7 +2843,7 @@
      "url": "https://www.pathe.be/nl/films/cine-seniors-coward-56977",
      "poster": "https://media.pathe.be/movie/alex/HO00003828/poster/md/2/movie&uuid=95750B94-B08A-4323-ACCF-B81720E6C1E9",
      "slug": "cine-seniors-coward-56977",
-     "isNew": true,
+     "isNew": false,
      "isComingSoon": false,
      "specialEvent": false,
      "allDays": [
@@ -2865,255 +2865,6 @@
      "posterThumb": "data/posters/b71442268fdaf58f.jpg"
     },
     {
-     "title": "Asterix - Het Koninkrijk Nubië",
-     "originalTitle": "Astérix – Le Royaume de Nubie",
-     "year": 2026,
-     "duration": 86,
-     "directors": [
-      "Alexandre Heboyan"
-     ],
-     "genres": [
-      "Animation",
-      "Famille"
-     ],
-     "releaseAt": "2026-12-02",
-     "url": "https://www.pathe.be/nl/films/asterix-het-koninkrijk-nubie-56997",
-     "poster": "https://media.pathe.be/movie/alex/HO00003831/poster/md/2/movie&uuid=9F22ADDE-13C0-46AF-BDEA-6B2DDD3C64E6",
-     "slug": "asterix-het-koninkrijk-nubie-56997",
-     "isNew": true,
-     "isComingSoon": false,
-     "specialEvent": false,
-     "allDays": [
-      "2026-12-09",
-      "2026-12-12",
-      "2026-12-13"
-     ],
-     "showtimes": [
-      {
-       "time": "2026-12-09 13:45",
-       "version": "nlbe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
-      {
-       "time": "2026-12-09 15:45",
-       "version": "nlbe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
-      {
-       "time": "2026-12-12 11:00",
-       "version": "nlbe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
-      {
-       "time": "2026-12-12 13:45",
-       "version": "nlbe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
-      {
-       "time": "2026-12-12 15:45",
-       "version": "nlbe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
-      {
-       "time": "2026-12-13 11:00",
-       "version": "nlbe",
-       "tags": [
-        "ATMOS",
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
-      {
-       "time": "2026-12-13 14:00",
-       "version": "nlbe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
-      {
-       "time": "2026-12-13 16:00",
-       "version": "nlbe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      }
-     ],
-     "posterThumb": "data/posters/689796e09772ff22.jpg"
-    },
-    {
-     "title": "Le Faux Soir",
-     "originalTitle": "Le Faux Soir",
-     "year": 2026,
-     "duration": 134,
-     "directors": [
-      "Michaël R. Roskam"
-     ],
-     "genres": [
-      "Drame",
-      "Guerre",
-      "Historique"
-     ],
-     "releaseAt": "2026-12-02",
-     "url": "https://www.pathe.be/nl/films/le-faux-soir-56233",
-     "poster": "https://media.pathe.be/movie/alex/HO00003755/poster/md/1/movie&uuid=B32D4E9C-9CB5-4CD8-A5BD-35F0AD477D65",
-     "slug": "le-faux-soir-56233",
-     "isNew": true,
-     "isComingSoon": false,
-     "specialEvent": false,
-     "allDays": [
-      "2026-12-09",
-      "2026-12-10",
-      "2026-12-11",
-      "2026-12-12",
-      "2026-12-13",
-      "2026-12-14",
-      "2026-12-15"
-     ],
-     "showtimes": [
-      {
-       "time": "2026-12-09 20:15",
-       "version": "vobe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
-      {
-       "time": "2026-12-10 20:15",
-       "version": "vobe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
-      {
-       "time": "2026-12-11 14:00",
-       "version": "vobe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
-      {
-       "time": "2026-12-11 19:20",
-       "version": "vobe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
-      {
-       "time": "2026-12-12 20:30",
-       "version": "vobe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
-      {
-       "time": "2026-12-13 20:30",
-       "version": "vobe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
-      {
-       "time": "2026-12-14 14:30",
-       "version": "vobe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
-      {
-       "time": "2026-12-14 20:15",
-       "version": "vobe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
-      {
-       "time": "2026-12-15 14:00",
-       "version": "vobe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      }
-     ],
-     "posterThumb": "data/posters/1a55d75e3f5e6d67.jpg"
-    },
-    {
      "title": "Violent Night 2",
      "originalTitle": "Violent Night 2",
      "year": 2026,
@@ -3129,7 +2880,7 @@
      "url": "https://www.pathe.be/nl/films/violent-night-2-57004",
      "poster": "https://media.pathe.be/movie/alex/HO00003838/poster/md/2/movie&uuid=FA011C15-CE3A-4E91-99FF-4DEC709ED869",
      "slug": "violent-night-2-57004",
-     "isNew": true,
+     "isNew": false,
      "isComingSoon": false,
      "specialEvent": false,
      "allDays": [
@@ -3322,31 +3073,37 @@
      "posterThumb": "data/posters/bf816545ac71f800.jpg"
     },
     {
-     "title": "Buddy",
-     "originalTitle": "Buddy",
+     "title": "Le Faux Soir",
+     "originalTitle": "Le Faux Soir",
      "year": 2026,
-     "duration": 96,
+     "duration": 134,
      "directors": [
-      "Casper Kelly"
+      "Michaël R. Roskam"
      ],
      "genres": [
-      "Epouvante-Horreur"
+      "Drame",
+      "Guerre",
+      "Historique"
      ],
-     "releaseAt": "2026-11-25",
-     "url": "https://www.pathe.be/nl/films/buddy-57082",
-     "poster": "https://media.pathe.be/movie/alex/HO00003857/poster/md/2/movie&uuid=0D9425C7-1F64-4941-AA46-F35034110DA8",
-     "slug": "buddy-57082",
+     "releaseAt": "2026-12-02",
+     "url": "https://www.pathe.be/nl/films/le-faux-soir-56233",
+     "poster": "https://media.pathe.be/movie/alex/HO00003755/poster/md/1/movie&uuid=B32D4E9C-9CB5-4CD8-A5BD-35F0AD477D65",
+     "slug": "le-faux-soir-56233",
      "isNew": false,
      "isComingSoon": false,
      "specialEvent": false,
      "allDays": [
       "2026-12-09",
+      "2026-12-10",
+      "2026-12-11",
       "2026-12-12",
-      "2026-12-13"
+      "2026-12-13",
+      "2026-12-14",
+      "2026-12-15"
      ],
      "showtimes": [
       {
-       "time": "2026-12-09 22:00",
+       "time": "2026-12-09 20:15",
        "version": "vobe",
        "tags": [
         "DEFAULT",
@@ -3357,7 +3114,7 @@
        "special": null
       },
       {
-       "time": "2026-12-12 22:20",
+       "time": "2026-12-10 20:15",
        "version": "vobe",
        "tags": [
         "DEFAULT",
@@ -3368,7 +3125,7 @@
        "special": null
       },
       {
-       "time": "2026-12-13 19:30",
+       "time": "2026-12-11 14:00",
        "version": "vobe",
        "tags": [
         "DEFAULT",
@@ -3379,7 +3136,62 @@
        "special": null
       },
       {
-       "time": "2026-12-13 22:00",
+       "time": "2026-12-11 19:20",
+       "version": "vobe",
+       "tags": [
+        "DEFAULT",
+        "pmr",
+        "relaxseats"
+       ],
+       "status": "available",
+       "special": null
+      },
+      {
+       "time": "2026-12-12 20:30",
+       "version": "vobe",
+       "tags": [
+        "DEFAULT",
+        "pmr",
+        "relaxseats"
+       ],
+       "status": "available",
+       "special": null
+      },
+      {
+       "time": "2026-12-13 20:30",
+       "version": "vobe",
+       "tags": [
+        "DEFAULT",
+        "pmr",
+        "relaxseats"
+       ],
+       "status": "available",
+       "special": null
+      },
+      {
+       "time": "2026-12-14 14:30",
+       "version": "vobe",
+       "tags": [
+        "DEFAULT",
+        "pmr",
+        "relaxseats"
+       ],
+       "status": "available",
+       "special": null
+      },
+      {
+       "time": "2026-12-14 20:15",
+       "version": "vobe",
+       "tags": [
+        "DEFAULT",
+        "pmr",
+        "relaxseats"
+       ],
+       "status": "available",
+       "special": null
+      },
+      {
+       "time": "2026-12-15 14:00",
        "version": "vobe",
        "tags": [
         "DEFAULT",
@@ -3390,7 +3202,124 @@
        "special": null
       }
      ],
-     "posterThumb": "data/posters/43e7f535c2a80c61.jpg"
+     "posterThumb": "data/posters/1a55d75e3f5e6d67.jpg"
+    },
+    {
+     "title": "Asterix - Het Koninkrijk Nubië",
+     "originalTitle": "Astérix – Le Royaume de Nubie",
+     "year": 2026,
+     "duration": 86,
+     "directors": [
+      "Alexandre Heboyan"
+     ],
+     "genres": [
+      "Animation",
+      "Famille"
+     ],
+     "releaseAt": "2026-12-02",
+     "url": "https://www.pathe.be/nl/films/asterix-het-koninkrijk-nubie-56997",
+     "poster": "https://media.pathe.be/movie/alex/HO00003831/poster/md/2/movie&uuid=9F22ADDE-13C0-46AF-BDEA-6B2DDD3C64E6",
+     "slug": "asterix-het-koninkrijk-nubie-56997",
+     "isNew": false,
+     "isComingSoon": false,
+     "specialEvent": false,
+     "allDays": [
+      "2026-12-09",
+      "2026-12-12",
+      "2026-12-13"
+     ],
+     "showtimes": [
+      {
+       "time": "2026-12-09 13:45",
+       "version": "nlbe",
+       "tags": [
+        "DEFAULT",
+        "pmr",
+        "relaxseats"
+       ],
+       "status": "available",
+       "special": null
+      },
+      {
+       "time": "2026-12-09 15:45",
+       "version": "nlbe",
+       "tags": [
+        "DEFAULT",
+        "pmr",
+        "relaxseats"
+       ],
+       "status": "available",
+       "special": null
+      },
+      {
+       "time": "2026-12-12 11:00",
+       "version": "nlbe",
+       "tags": [
+        "DEFAULT",
+        "pmr",
+        "relaxseats"
+       ],
+       "status": "available",
+       "special": null
+      },
+      {
+       "time": "2026-12-12 13:45",
+       "version": "nlbe",
+       "tags": [
+        "DEFAULT",
+        "pmr",
+        "relaxseats"
+       ],
+       "status": "available",
+       "special": null
+      },
+      {
+       "time": "2026-12-12 15:45",
+       "version": "nlbe",
+       "tags": [
+        "DEFAULT",
+        "pmr",
+        "relaxseats"
+       ],
+       "status": "available",
+       "special": null
+      },
+      {
+       "time": "2026-12-13 11:00",
+       "version": "nlbe",
+       "tags": [
+        "ATMOS",
+        "DEFAULT",
+        "pmr",
+        "relaxseats"
+       ],
+       "status": "available",
+       "special": null
+      },
+      {
+       "time": "2026-12-13 14:00",
+       "version": "nlbe",
+       "tags": [
+        "DEFAULT",
+        "pmr",
+        "relaxseats"
+       ],
+       "status": "available",
+       "special": null
+      },
+      {
+       "time": "2026-12-13 16:00",
+       "version": "nlbe",
+       "tags": [
+        "DEFAULT",
+        "pmr",
+        "relaxseats"
+       ],
+       "status": "available",
+       "special": null
+      }
+     ],
+     "posterThumb": "data/posters/689796e09772ff22.jpg"
     },
     {
      "title": "Disney's Hexed",
@@ -3857,38 +3786,32 @@
      "posterThumb": "data/posters/7ceb10eceee1e7ba.jpg"
     },
     {
-     "title": "Heysel 85",
-     "originalTitle": "Heysel 85",
+     "title": "Buddy",
+     "originalTitle": "Buddy",
      "year": 2026,
-     "duration": 91,
+     "duration": 96,
      "directors": [
-      "Teodora Mihai"
+      "Casper Kelly"
      ],
      "genres": [
-      "Drame",
-      "Historique",
-      "Sport Event"
+      "Epouvante-Horreur"
      ],
-     "releaseAt": "2026-11-18",
-     "url": "https://www.pathe.be/nl/films/heysel-85-55068",
-     "poster": "https://media.pathe.be/movie/alex/HO00003609/poster/md/4/movie&uuid=2E7DCB7C-EADC-418D-9FFB-5D98357E0B82",
-     "slug": "heysel-85-55068",
+     "releaseAt": "2026-11-25",
+     "url": "https://www.pathe.be/nl/films/buddy-57082",
+     "poster": "https://media.pathe.be/movie/alex/HO00003857/poster/md/2/movie&uuid=0D9425C7-1F64-4941-AA46-F35034110DA8",
+     "slug": "buddy-57082",
      "isNew": false,
      "isComingSoon": false,
      "specialEvent": false,
      "allDays": [
       "2026-12-09",
-      "2026-12-10",
-      "2026-12-11",
       "2026-12-12",
-      "2026-12-13",
-      "2026-12-14",
-      "2026-12-15"
+      "2026-12-13"
      ],
      "showtimes": [
       {
-       "time": "2026-12-09 19:00",
-       "version": "nlbe",
+       "time": "2026-12-09 22:00",
+       "version": "vobe",
        "tags": [
         "DEFAULT",
         "pmr",
@@ -3898,8 +3821,8 @@
        "special": null
       },
       {
-       "time": "2026-12-10 14:30",
-       "version": "nlbe",
+       "time": "2026-12-12 22:20",
+       "version": "vobe",
        "tags": [
         "DEFAULT",
         "pmr",
@@ -3909,8 +3832,8 @@
        "special": null
       },
       {
-       "time": "2026-12-10 17:00",
-       "version": "nlbe",
+       "time": "2026-12-13 19:30",
+       "version": "vobe",
        "tags": [
         "DEFAULT",
         "pmr",
@@ -3920,163 +3843,8 @@
        "special": null
       },
       {
-       "time": "2026-12-10 19:00",
-       "version": "nlbe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
-      {
-       "time": "2026-12-11 14:30",
-       "version": "nlbe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
-      {
-       "time": "2026-12-11 17:00",
-       "version": "nlbe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
-      {
-       "time": "2026-12-11 19:15",
-       "version": "nlbe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
-      {
-       "time": "2026-12-12 11:00",
-       "version": "nlbe",
-       "tags": [
-        "ATMOS",
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
-      {
-       "time": "2026-12-12 14:20",
-       "version": "nlbe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
-      {
-       "time": "2026-12-12 19:15",
-       "version": "nlbe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
-      {
-       "time": "2026-12-13 13:45",
-       "version": "nlbe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
-      {
-       "time": "2026-12-13 19:00",
-       "version": "nlbe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
-      {
-       "time": "2026-12-14 14:30",
-       "version": "nlbe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
-      {
-       "time": "2026-12-14 17:00",
-       "version": "nlbe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
-      {
-       "time": "2026-12-14 19:00",
-       "version": "nlbe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
-      {
-       "time": "2026-12-15 14:30",
-       "version": "nlbe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
-      {
-       "time": "2026-12-15 17:45",
-       "version": "nlbe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
-      {
-       "time": "2026-12-15 20:00",
-       "version": "nlbe",
+       "time": "2026-12-13 22:00",
+       "version": "vobe",
        "tags": [
         "DEFAULT",
         "pmr",
@@ -4086,7 +3854,7 @@
        "special": null
       }
      ],
-     "posterThumb": "data/posters/a68eba2e5e904d2a.jpg"
+     "posterThumb": "data/posters/43e7f535c2a80c61.jpg"
     },
     {
      "title": "The Hunger Games : Sunrise on the Reaping",
@@ -4462,6 +4230,238 @@
       }
      ],
      "posterThumb": "data/posters/319cc7c70e451585.jpg"
+    },
+    {
+     "title": "Heysel 85",
+     "originalTitle": "Heysel 85",
+     "year": 2026,
+     "duration": 91,
+     "directors": [
+      "Teodora Mihai"
+     ],
+     "genres": [
+      "Drame",
+      "Historique",
+      "Sport Event"
+     ],
+     "releaseAt": "2026-11-18",
+     "url": "https://www.pathe.be/nl/films/heysel-85-55068",
+     "poster": "https://media.pathe.be/movie/alex/HO00003609/poster/md/4/movie&uuid=2E7DCB7C-EADC-418D-9FFB-5D98357E0B82",
+     "slug": "heysel-85-55068",
+     "isNew": false,
+     "isComingSoon": false,
+     "specialEvent": false,
+     "allDays": [
+      "2026-12-09",
+      "2026-12-10",
+      "2026-12-11",
+      "2026-12-12",
+      "2026-12-13",
+      "2026-12-14",
+      "2026-12-15"
+     ],
+     "showtimes": [
+      {
+       "time": "2026-12-09 19:00",
+       "version": "nlbe",
+       "tags": [
+        "DEFAULT",
+        "pmr",
+        "relaxseats"
+       ],
+       "status": "available",
+       "special": null
+      },
+      {
+       "time": "2026-12-10 14:30",
+       "version": "nlbe",
+       "tags": [
+        "DEFAULT",
+        "pmr",
+        "relaxseats"
+       ],
+       "status": "available",
+       "special": null
+      },
+      {
+       "time": "2026-12-10 17:00",
+       "version": "nlbe",
+       "tags": [
+        "DEFAULT",
+        "pmr",
+        "relaxseats"
+       ],
+       "status": "available",
+       "special": null
+      },
+      {
+       "time": "2026-12-10 19:00",
+       "version": "nlbe",
+       "tags": [
+        "DEFAULT",
+        "pmr",
+        "relaxseats"
+       ],
+       "status": "available",
+       "special": null
+      },
+      {
+       "time": "2026-12-11 14:30",
+       "version": "nlbe",
+       "tags": [
+        "DEFAULT",
+        "pmr",
+        "relaxseats"
+       ],
+       "status": "available",
+       "special": null
+      },
+      {
+       "time": "2026-12-11 17:00",
+       "version": "nlbe",
+       "tags": [
+        "DEFAULT",
+        "pmr",
+        "relaxseats"
+       ],
+       "status": "available",
+       "special": null
+      },
+      {
+       "time": "2026-12-11 19:15",
+       "version": "nlbe",
+       "tags": [
+        "DEFAULT",
+        "pmr",
+        "relaxseats"
+       ],
+       "status": "available",
+       "special": null
+      },
+      {
+       "time": "2026-12-12 11:00",
+       "version": "nlbe",
+       "tags": [
+        "ATMOS",
+        "DEFAULT",
+        "pmr",
+        "relaxseats"
+       ],
+       "status": "available",
+       "special": null
+      },
+      {
+       "time": "2026-12-12 14:20",
+       "version": "nlbe",
+       "tags": [
+        "DEFAULT",
+        "pmr",
+        "relaxseats"
+       ],
+       "status": "available",
+       "special": null
+      },
+      {
+       "time": "2026-12-12 19:15",
+       "version": "nlbe",
+       "tags": [
+        "DEFAULT",
+        "pmr",
+        "relaxseats"
+       ],
+       "status": "available",
+       "special": null
+      },
+      {
+       "time": "2026-12-13 13:45",
+       "version": "nlbe",
+       "tags": [
+        "DEFAULT",
+        "pmr",
+        "relaxseats"
+       ],
+       "status": "available",
+       "special": null
+      },
+      {
+       "time": "2026-12-13 19:00",
+       "version": "nlbe",
+       "tags": [
+        "DEFAULT",
+        "pmr",
+        "relaxseats"
+       ],
+       "status": "available",
+       "special": null
+      },
+      {
+       "time": "2026-12-14 14:30",
+       "version": "nlbe",
+       "tags": [
+        "DEFAULT",
+        "pmr",
+        "relaxseats"
+       ],
+       "status": "available",
+       "special": null
+      },
+      {
+       "time": "2026-12-14 17:00",
+       "version": "nlbe",
+       "tags": [
+        "DEFAULT",
+        "pmr",
+        "relaxseats"
+       ],
+       "status": "available",
+       "special": null
+      },
+      {
+       "time": "2026-12-14 19:00",
+       "version": "nlbe",
+       "tags": [
+        "DEFAULT",
+        "pmr",
+        "relaxseats"
+       ],
+       "status": "available",
+       "special": null
+      },
+      {
+       "time": "2026-12-15 14:30",
+       "version": "nlbe",
+       "tags": [
+        "DEFAULT",
+        "pmr",
+        "relaxseats"
+       ],
+       "status": "available",
+       "special": null
+      },
+      {
+       "time": "2026-12-15 17:45",
+       "version": "nlbe",
+       "tags": [
+        "DEFAULT",
+        "pmr",
+        "relaxseats"
+       ],
+       "status": "available",
+       "special": null
+      },
+      {
+       "time": "2026-12-15 20:00",
+       "version": "nlbe",
+       "tags": [
+        "DEFAULT",
+        "pmr",
+        "relaxseats"
+       ],
+       "status": "available",
+       "special": null
+      }
+     ],
+     "posterThumb": "data/posters/a68eba2e5e904d2a.jpg"
     },
     {
      "title": "CineLive : Het Zwanenmeer",
@@ -4967,12 +4967,6 @@
      "cinebelUrl": "https://cinebel.dhnet.be/film/1028017/Club%20Kid",
      "showtimes": [
       {
-       "time": "2026-12-08 20:30",
-       "version": "VO",
-       "subtitles": "S.t. fr/nl",
-       "special": null
-      },
-      {
        "time": "2026-12-09 20:30",
        "version": "VO",
        "subtitles": "S.t. fr/nl",
@@ -4994,28 +4988,6 @@
      "posterThumb": "data/posters/3684bb436c829601.jpg"
     },
     {
-     "title": "Congo Boy",
-     "originalTitle": null,
-     "year": 2025,
-     "duration": 90,
-     "directors": [
-      "Rafiki Fariala"
-     ],
-     "poster": "https://static.cinebel.be/img/movie/poster/small/1027860_fr__1784199847625.jpg",
-     "cinebelId": 1027860,
-     "url": "https://cinebel.dhnet.be/film/1027860/Congo%20Boy",
-     "cinebelUrl": "https://cinebel.dhnet.be/film/1027860/Congo%20Boy",
-     "showtimes": [
-      {
-       "time": "2026-12-08 14:30",
-       "version": "VO",
-       "subtitles": "S.t. fr/nl",
-       "special": null
-      }
-     ],
-     "posterThumb": "data/posters/e47a270830a70cdc.jpg"
-    },
-    {
      "title": "Coward",
      "originalTitle": null,
      "year": 2026,
@@ -5028,18 +5000,6 @@
      "url": "https://cinebel.dhnet.be/film/1027586/Coward",
      "cinebelUrl": "https://cinebel.dhnet.be/film/1027586/Coward",
      "showtimes": [
-      {
-       "time": "2026-12-08 14:30",
-       "version": "VO",
-       "subtitles": "S.t. fr/nl",
-       "special": null
-      },
-      {
-       "time": "2026-12-08 20:30",
-       "version": "VO",
-       "subtitles": "S.t. fr/nl",
-       "special": null
-      },
       {
        "time": "2026-12-09 17:30",
        "version": "VO",
@@ -5080,12 +5040,6 @@
      "url": "https://cinebel.dhnet.be/film/1027945/D'Andriezenstraat",
      "cinebelUrl": "https://cinebel.dhnet.be/film/1027945/D'Andriezenstraat",
      "showtimes": [
-      {
-       "time": "2026-12-08 14:30",
-       "version": "VO",
-       "subtitles": "S.t. nl",
-       "special": null
-      },
       {
        "time": "2026-12-11 14:30",
        "version": "VO",
@@ -5299,12 +5253,6 @@
      "cinebelUrl": "https://cinebel.dhnet.be/film/1026489/Heysel%2085",
      "showtimes": [
       {
-       "time": "2026-12-08 14:30",
-       "version": "VO",
-       "subtitles": "S.t. fr/nl",
-       "special": null
-      },
-      {
        "time": "2026-12-11 20:30",
        "version": "VO",
        "subtitles": "S.t. fr/nl",
@@ -5412,12 +5360,6 @@
      "url": "https://cinebel.dhnet.be/film/1027753/La%20Gradiva",
      "cinebelUrl": "https://cinebel.dhnet.be/film/1027753/La%20Gradiva",
      "showtimes": [
-      {
-       "time": "2026-12-08 17:15",
-       "version": "VO",
-       "subtitles": "S.t. nl",
-       "special": null
-      },
       {
        "time": "2026-12-10 20:00",
        "version": "VO",
@@ -5532,18 +5474,6 @@
      "url": "https://cinebel.dhnet.be/film/1027756/Le%20Faux%20Soir",
      "cinebelUrl": "https://cinebel.dhnet.be/film/1027756/Le%20Faux%20Soir",
      "showtimes": [
-      {
-       "time": "2026-12-08 17:15",
-       "version": "VO",
-       "subtitles": "S.t. nl",
-       "special": null
-      },
-      {
-       "time": "2026-12-08 20:15",
-       "version": "VO",
-       "subtitles": "S.t. nl",
-       "special": null
-      },
       {
        "time": "2026-12-09 20:15",
        "version": "VO",
@@ -5665,12 +5595,6 @@
      "cinebelUrl": "https://cinebel.dhnet.be/film/1027914/Minotaur",
      "showtimes": [
       {
-       "time": "2026-12-08 20:15",
-       "version": "VO",
-       "subtitles": "S.t. fr/nl",
-       "special": null
-      },
-      {
        "time": "2026-12-09 17:15",
        "version": "VO",
        "subtitles": "S.t. fr/nl",
@@ -5731,12 +5655,6 @@
      "cinebelUrl": "https://cinebel.dhnet.be/film/1027841/No%20Good%20Men",
      "showtimes": [
       {
-       "time": "2026-12-08 17:30",
-       "version": "VO",
-       "subtitles": "S.t. fr/nl",
-       "special": null
-      },
-      {
        "time": "2026-12-14 14:30",
        "version": "VO",
        "subtitles": "S.t. fr/nl",
@@ -5764,12 +5682,6 @@
      "url": "https://cinebel.dhnet.be/film/1027851/Paper%20Tiger",
      "cinebelUrl": "https://cinebel.dhnet.be/film/1027851/Paper%20Tiger",
      "showtimes": [
-      {
-       "time": "2026-12-08 17:30",
-       "version": "VO",
-       "subtitles": "S.t. fr/nl",
-       "special": null
-      },
       {
        "time": "2026-12-11 14:30",
        "version": "VO",
@@ -5845,12 +5757,6 @@
      "cinebelUrl": "https://cinebel.dhnet.be/film/1027595/All%20of%20a%20Sudden",
      "showtimes": [
       {
-       "time": "2026-12-08 13:30",
-       "version": "VO",
-       "subtitles": "S.t. fr/nl",
-       "special": null
-      },
-      {
        "time": "2026-12-09 20:00",
        "version": "VO",
        "subtitles": "S.t. fr/nl",
@@ -5912,12 +5818,6 @@
      "url": "https://cinebel.dhnet.be/film/1027608/Wild%20Horse%20Nine",
      "cinebelUrl": "https://cinebel.dhnet.be/film/1027608/Wild%20Horse%20Nine",
      "showtimes": [
-      {
-       "time": "2026-12-08 17:30",
-       "version": "VO",
-       "subtitles": "S.t. fr/nl",
-       "special": null
-      },
       {
        "time": "2026-12-09 17:30",
        "version": "VO",
@@ -6100,12 +6000,6 @@
      "cinebelUrl": "https://cinebel.dhnet.be/film/1028017/Club%20Kid",
      "showtimes": [
       {
-       "time": "2026-12-08 17:30",
-       "version": "VO",
-       "subtitles": "S.t. fr/nl",
-       "special": null
-      },
-      {
        "time": "2026-12-09 22:30",
        "version": "VO",
        "subtitles": "S.t. fr/nl",
@@ -6145,18 +6039,6 @@
      "url": "https://cinebel.dhnet.be/film/1027586/Coward",
      "cinebelUrl": "https://cinebel.dhnet.be/film/1027586/Coward",
      "showtimes": [
-      {
-       "time": "2026-12-08 14:30",
-       "version": "VO",
-       "subtitles": "S.t. nl",
-       "special": null
-      },
-      {
-       "time": "2026-12-08 20:15",
-       "version": "VO",
-       "subtitles": "S.t. nl",
-       "special": null
-      },
       {
        "time": "2026-12-09 14:30",
        "version": "VO",
@@ -6414,12 +6296,6 @@
      "cinebelUrl": "https://cinebel.dhnet.be/film/1026489/Heysel%2085",
      "showtimes": [
       {
-       "time": "2026-12-08 17:30",
-       "version": "VO",
-       "subtitles": "S.t. fr/nl",
-       "special": null
-      },
-      {
        "time": "2026-12-09 17:15",
        "version": "VO",
        "subtitles": "S.t. fr/nl",
@@ -6590,24 +6466,6 @@
      "cinebelUrl": "https://cinebel.dhnet.be/film/1027756/Le%20Faux%20Soir",
      "showtimes": [
       {
-       "time": "2026-12-08 14:30",
-       "version": "VO",
-       "subtitles": "S.t. nl",
-       "special": null
-      },
-      {
-       "time": "2026-12-08 17:15",
-       "version": "VO",
-       "subtitles": "S.t. nl",
-       "special": null
-      },
-      {
-       "time": "2026-12-08 20:00",
-       "version": "VO",
-       "subtitles": "S.t. nl",
-       "special": null
-      },
-      {
        "time": "2026-12-09 14:30",
        "version": "VO",
        "subtitles": "S.t. nl",
@@ -6760,18 +6618,6 @@
      "cinebelUrl": "https://cinebel.dhnet.be/film/1027914/Minotaur",
      "showtimes": [
       {
-       "time": "2026-12-08 14:30",
-       "version": "VO",
-       "subtitles": "S.t. fr/nl",
-       "special": null
-      },
-      {
-       "time": "2026-12-08 20:00",
-       "version": "VO",
-       "subtitles": "S.t. fr/nl",
-       "special": null
-      },
-      {
        "time": "2026-12-09 14:15",
        "version": "VO",
        "subtitles": "S.t. fr/nl",
@@ -6872,12 +6718,6 @@
      "cinebelUrl": "https://cinebel.dhnet.be/film/1025590/Nosferatu",
      "showtimes": [
       {
-       "time": "2026-12-08 17:15",
-       "version": "VO",
-       "subtitles": null,
-       "special": null
-      },
-      {
        "time": "2026-12-10 22:15",
        "version": "VO",
        "subtitles": null,
@@ -6893,28 +6733,6 @@
      "posterThumb": "data/posters/e7e9352e2f657071.jpg"
     },
     {
-     "title": "Paprika",
-     "originalTitle": "Papurika",
-     "year": 2006,
-     "duration": 90,
-     "directors": [
-      "Satoshi Kon"
-     ],
-     "poster": "https://static.cinebel.be/img/movie/poster/small/1002013_fr_paprika_1310562197980.jpg",
-     "cinebelId": 1002013,
-     "url": "https://cinebel.dhnet.be/film/1002013/Papurika",
-     "cinebelUrl": "https://cinebel.dhnet.be/film/1002013/Papurika",
-     "showtimes": [
-      {
-       "time": "2026-12-08 20:00",
-       "version": "VO",
-       "subtitles": "S.t. ang",
-       "special": null
-      }
-     ],
-     "posterThumb": "data/posters/a71e0ee27d685151.jpg"
-    },
-    {
      "title": "Soudain",
      "originalTitle": "All of a Sudden",
      "year": 2026,
@@ -6927,12 +6745,6 @@
      "url": "https://cinebel.dhnet.be/film/1027595/All%20of%20a%20Sudden",
      "cinebelUrl": "https://cinebel.dhnet.be/film/1027595/All%20of%20a%20Sudden",
      "showtimes": [
-      {
-       "time": "2026-12-08 16:30",
-       "version": "VO",
-       "subtitles": "S.t. fr/nl",
-       "special": null
-      },
       {
        "time": "2026-12-10 13:45",
        "version": "VO",
@@ -6986,12 +6798,6 @@
      "cinebelUrl": "https://cinebel.dhnet.be/film/1027894/The%20Only%20Living%20Pickpocket%20in%20New%20York",
      "showtimes": [
       {
-       "time": "2026-12-08 14:30",
-       "version": "VO",
-       "subtitles": "S.t. fr/nl",
-       "special": null
-      },
-      {
        "time": "2026-12-11 17:15",
        "version": "VO",
        "subtitles": "S.t. fr/nl",
@@ -7025,18 +6831,6 @@
      "url": "https://cinebel.dhnet.be/film/1027608/Wild%20Horse%20Nine",
      "cinebelUrl": "https://cinebel.dhnet.be/film/1027608/Wild%20Horse%20Nine",
      "showtimes": [
-      {
-       "time": "2026-12-08 14:30",
-       "version": "VO",
-       "subtitles": "S.t. fr/nl",
-       "special": null
-      },
-      {
-       "time": "2026-12-08 20:00",
-       "version": "VO",
-       "subtitles": "S.t. fr/nl",
-       "special": null
-      },
       {
        "time": "2026-12-09 17:15",
        "version": "VO",
