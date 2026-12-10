@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-10T07:56:19.736Z",
+ "generatedAt": "2026-12-10T10:49:18.214Z",
  "status": {
   "cinemas": {
    "pathe-sint-niklaas": "fresh: 48 films",
@@ -7,7 +7,7 @@
    "studio-skoop-gent": "fresh: 20 films"
   },
   "watchlist": "letterboxd: 1348",
-  "watched": "2045 films (1850 rated, 1188 liked); history from export + new watches added automatically",
+  "watched": "2076 films (1856 rated, 1208 liked); history from export + new watches added automatically",
   "errors": []
  },
  "cinemas": [
@@ -24401,6 +24401,192 @@
     "slug": "dustin-nickerson-is-that-your-dad",
     "rating": 3.5,
     "liked": true
+   },
+   {
+    "name": "Bo Burnham: The Inside Outtakes (2022)",
+    "slug": "bo-burnham-the-inside-outtakes",
+    "rating": null,
+    "liked": true
+   },
+   {
+    "name": "Lukas Lelie - Ik doe mijn best (2018)",
+    "slug": "lukas-lelie-ik-doe-mijn-best",
+    "rating": null,
+    "liked": false
+   },
+   {
+    "name": "Henk Rijckaert: Technostress (2017)",
+    "slug": "henk-rijckaert-technostress",
+    "rating": null,
+    "liked": false
+   },
+   {
+    "name": "Xander De Rycke: Houdt Het Voor Beluisterd (2023)",
+    "slug": "xander-de-rycke-houdt-het-voor-beluisterd",
+    "rating": null,
+    "liked": true
+   },
+   {
+    "name": "Xander De Rycke: Houdt Het Voor Bekeken - Covid-19 (2021)",
+    "slug": "xander-de-rycke-houdt-het-voor-bekeken-covid",
+    "rating": null,
+    "liked": true
+   },
+   {
+    "name": "Xander De Rycke: Houdt Het Voor Bekeken 2018-2019 (2019)",
+    "slug": "xander-de-rycke-houdt-het-voor-bekeken-2018-2019",
+    "rating": null,
+    "liked": true
+   },
+   {
+    "name": "Xander De Rycke: Houdt Het Voor Bekeken 2016-2017 (2017)",
+    "slug": "xander-de-rycke-houdt-het-voor-bekeken-2016-2017",
+    "rating": null,
+    "liked": true
+   },
+   {
+    "name": "Xander De Rycke: Houdt Het Voor Bekeken 2015-2016 (2016)",
+    "slug": "xander-de-rycke-houdt-het-voor-bekeken-2015-2016",
+    "rating": null,
+    "liked": true
+   },
+   {
+    "name": "Tom Cashman: Pests (2024)",
+    "slug": "tom-cashman-pests",
+    "rating": null,
+    "liked": true
+   },
+   {
+    "name": "Tom Cashman: After the Fall (2025)",
+    "slug": "tom-cashman-after-the-fall",
+    "rating": 4,
+    "liked": true
+   },
+   {
+    "name": "Tom Cashman: The Formula for Happiness (2026)",
+    "slug": "tom-cashman-the-formula-for-happiness",
+    "rating": null,
+    "liked": true
+   },
+   {
+    "name": "Michael McIntyre's 25th Year Stand-Up Special (2024)",
+    "slug": "michael-mcintyres-25th-year-stand-up-special",
+    "rating": null,
+    "liked": true
+   },
+   {
+    "name": "Lukas Lelie - Kwestie van smaak (2024)",
+    "slug": "lukas-lelie-kwestie-van-smaak",
+    "rating": null,
+    "liked": true
+   },
+   {
+    "name": "Paddy Young: Hungry. Horny. Scared. (2023)",
+    "slug": "paddy-young-hungry-horny-scared",
+    "rating": null,
+    "liked": false
+   },
+   {
+    "name": "Azeem Banatwalla: Minor Celebrity (2024)",
+    "slug": "azeem-banatwalla-minor-celebrity",
+    "rating": null,
+    "liked": false
+   },
+   {
+    "name": "Hank Green: Pissing Out Cancer (2024)",
+    "slug": "hank-green-pissing-out-cancer",
+    "rating": 3.5,
+    "liked": true
+   },
+   {
+    "name": "Xander De Rycke: Uitgerust & Immuun (2021)",
+    "slug": "xander-de-rycke-uitgerust-immuun",
+    "rating": 4,
+    "liked": true
+   },
+   {
+    "name": "Joe List: Small Ball (2025)",
+    "slug": "joe-list-small-ball",
+    "rating": null,
+    "liked": false
+   },
+   {
+    "name": "Ray O'Leary: Your Laughter is Just Making Me Stronger (2025)",
+    "slug": "ray-oleary-your-laughter-is-just-making-me",
+    "rating": null,
+    "liked": false
+   },
+   {
+    "name": "Joe List: Enough For Everybody (2023)",
+    "slug": "joe-list-enough-for-everybody",
+    "rating": null,
+    "liked": false
+   },
+   {
+    "name": "Randy Feltface: Purple Privilege (2021)",
+    "slug": "randy-feltface-purple-privilege",
+    "rating": null,
+    "liked": false
+   },
+   {
+    "name": "Randy Feltface: Feltopia (2024)",
+    "slug": "randy-feltface-feltopia",
+    "rating": null,
+    "liked": true
+   },
+   {
+    "name": "Dustin Nickerson: Runs in the Family (2023)",
+    "slug": "dustin-nickerson-runs-in-the-family",
+    "rating": null,
+    "liked": false
+   },
+   {
+    "name": "Xander De Rycke: Dit Terzijde (2023)",
+    "slug": "xander-de-rycke-dit-terzijde",
+    "rating": 4,
+    "liked": true
+   },
+   {
+    "name": "Joe List: I Hate Myself (2020)",
+    "slug": "joe-list-i-hate-myself",
+    "rating": null,
+    "liked": true
+   },
+   {
+    "name": "Joe List: This Year's Material (2022)",
+    "slug": "joe-list-this-years-material",
+    "rating": null,
+    "liked": true
+   },
+   {
+    "name": "Rosebud Baker: Whiskey Fists (2021)",
+    "slug": "rosebud-baker-whiskey-fists",
+    "rating": null,
+    "liked": false
+   },
+   {
+    "name": "Raising Kratos (2019)",
+    "slug": "raising-kratos",
+    "rating": null,
+    "liked": true
+   },
+   {
+    "name": "Xander De Rycke: Quarter-Life Crisis (2019)",
+    "slug": "xander-de-rycke-quarter-life-crisis",
+    "rating": 4,
+    "liked": true
+   },
+   {
+    "name": "Xander De Rycke: Houdt Het Voor Bekeken 2017-2018 (2018)",
+    "slug": "xander-de-rycke-houdt-het-voor-bekeken-2017-2018",
+    "rating": 4,
+    "liked": true
+   },
+   {
+    "name": "Dara Ó Briain: Re:Creation (2026)",
+    "slug": "dara-o-briain-re-creation",
+    "rating": null,
+    "liked": false
    }
   ]
  }
