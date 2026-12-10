@@ -1,12 +1,12 @@
 {
- "generatedAt": "2026-12-10T10:49:18.214Z",
+ "generatedAt": "2026-12-10T13:46:23.369Z",
  "status": {
   "cinemas": {
-   "pathe-sint-niklaas": "fresh: 48 films",
+   "pathe-sint-niklaas": "fresh: 47 films",
    "sphinx-gent": "fresh: 28 films",
    "studio-skoop-gent": "fresh: 20 films"
   },
-  "watchlist": "letterboxd: 1348",
+  "watchlist": "letterboxd: 1349",
   "watched": "2076 films (1856 rated, 1208 liked); history from export + new watches added automatically",
   "errors": []
  },
@@ -2188,17 +2188,6 @@
      ],
      "showtimes": [
       {
-       "time": "2026-12-10 14:15",
-       "version": "vobe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
-      {
        "time": "2026-12-10 17:15",
        "version": "vobe",
        "tags": [
@@ -2904,43 +2893,6 @@
      "posterThumb": "data/posters/0b107331eeefbd4a.jpg"
     },
     {
-     "title": "Cine Seniors : Coward",
-     "originalTitle": "Cine Seniors : Coward",
-     "year": 2026,
-     "duration": 125,
-     "directors": [
-      "Lukas Dhont"
-     ],
-     "genres": [
-      "Drame",
-      "Guerre"
-     ],
-     "releaseAt": "2026-12-03",
-     "url": "https://www.pathe.be/nl/films/cine-seniors-coward-56977",
-     "poster": "https://media.pathe.be/movie/alex/HO00003828/poster/md/2/movie&uuid=95750B94-B08A-4323-ACCF-B81720E6C1E9",
-     "slug": "cine-seniors-coward-56977",
-     "isNew": false,
-     "isComingSoon": false,
-     "specialEvent": false,
-     "allDays": [
-      "2026-12-10"
-     ],
-     "showtimes": [
-      {
-       "time": "2026-12-10 14:00",
-       "version": "vobe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      }
-     ],
-     "posterThumb": "data/posters/b71442268fdaf58f.jpg"
-    },
-    {
      "title": "Violent Night 2",
      "originalTitle": "Violent Night 2",
      "year": 2026,
@@ -2968,17 +2920,6 @@
       "2026-12-15"
      ],
      "showtimes": [
-      {
-       "time": "2026-12-10 14:15",
-       "version": "vobe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
       {
        "time": "2026-12-10 16:45",
        "version": "vobe",
@@ -3922,18 +3863,6 @@
       "2026-12-15"
      ],
      "showtimes": [
-      {
-       "time": "2026-12-10 13:45",
-       "version": "vobe",
-       "tags": [
-        "ATMOS",
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
       {
        "time": "2026-12-10 17:00",
        "version": "vobe",
@@ -6738,6 +6667,10 @@
  "letterboxd": {
   "user": "Nyrax",
   "watchlist": [
+   {
+    "slug": "miss-minoes",
+    "name": "Miss Minoes (2001)"
+   },
    {
     "slug": "relative-2",
     "name": "Relative"
