@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-10T04:50:11.475Z",
+ "generatedAt": "2026-12-10T07:56:19.736Z",
  "status": {
   "cinemas": {
    "pathe-sint-niklaas": "fresh: 48 films",
@@ -7971,8 +7971,8 @@
     "name": "Honeymoon / Funeral"
    },
    {
-    "slug": "remain-2027",
-    "name": "Remain (2027)"
+    "slug": "remain-2026-1",
+    "name": "Remain (2026)"
    },
    {
     "slug": "upgrade",
@@ -9059,8 +9059,8 @@
     "name": "Brotherhood of the Wolf (2001)"
    },
    {
-    "slug": "octet-1",
-    "name": "Octet"
+    "slug": "octet",
+    "name": "Octet (2027)"
    },
    {
     "slug": "klara-and-the-sun",
