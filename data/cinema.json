@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-10T13:46:23.369Z",
+ "generatedAt": "2026-12-10T16:42:45.955Z",
  "status": {
   "cinemas": {
    "pathe-sint-niklaas": "fresh: 47 films",
@@ -2188,17 +2188,6 @@
      ],
      "showtimes": [
       {
-       "time": "2026-12-10 17:15",
-       "version": "vobe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
-      {
        "time": "2026-12-10 20:15",
        "version": "vobe",
        "tags": [
@@ -2626,66 +2615,6 @@
      "posterThumb": "data/posters/30eae661bef2da62.jpg"
     },
     {
-     "title": "Siniclub: Fjord",
-     "originalTitle": "Siniclub: Fjord",
-     "year": 2026,
-     "duration": 146,
-     "directors": [
-      "Cristian Mungiu"
-     ],
-     "genres": [
-      "Drame"
-     ],
-     "releaseAt": "2026-12-09",
-     "url": "https://www.pathe.be/nl/films/siniclub-fjord-56372",
-     "poster": "https://media.pathe.be/movie/alex/HO00003771/poster/md/2/movie&uuid=57E95C25-E696-4EFD-8D8C-76DC032F7A14",
-     "slug": "siniclub-fjord-56372",
-     "isNew": true,
-     "isComingSoon": false,
-     "specialEvent": false,
-     "allDays": [
-      "2026-12-10",
-      "2026-12-13",
-      "2026-12-15"
-     ],
-     "showtimes": [
-      {
-       "time": "2026-12-10 14:30",
-       "version": "vobe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
-      {
-       "time": "2026-12-13 11:00",
-       "version": "vobe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
-      {
-       "time": "2026-12-15 20:00",
-       "version": "vobe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      }
-     ],
-     "posterThumb": "data/posters/007750e9e51956d3.jpg"
-    },
-    {
      "title": "De kerst van Ernest & Célestine",
      "originalTitle": "Le Noël d'Ernest et Célestine",
      "year": 2026,
@@ -2780,6 +2709,54 @@
       }
      ],
      "posterThumb": "data/posters/180d30de0452438c.jpg"
+    },
+    {
+     "title": "Siniclub: Fjord",
+     "originalTitle": "Siniclub: Fjord",
+     "year": 2026,
+     "duration": 146,
+     "directors": [
+      "Cristian Mungiu"
+     ],
+     "genres": [
+      "Drame"
+     ],
+     "releaseAt": "2026-12-09",
+     "url": "https://www.pathe.be/nl/films/siniclub-fjord-56372",
+     "poster": "https://media.pathe.be/movie/alex/HO00003771/poster/md/2/movie&uuid=57E95C25-E696-4EFD-8D8C-76DC032F7A14",
+     "slug": "siniclub-fjord-56372",
+     "isNew": true,
+     "isComingSoon": false,
+     "specialEvent": false,
+     "allDays": [
+      "2026-12-13",
+      "2026-12-15"
+     ],
+     "showtimes": [
+      {
+       "time": "2026-12-13 11:00",
+       "version": "vobe",
+       "tags": [
+        "DEFAULT",
+        "pmr",
+        "relaxseats"
+       ],
+       "status": "available",
+       "special": null
+      },
+      {
+       "time": "2026-12-15 20:00",
+       "version": "vobe",
+       "tags": [
+        "DEFAULT",
+        "pmr",
+        "relaxseats"
+       ],
+       "status": "available",
+       "special": null
+      }
+     ],
+     "posterThumb": "data/posters/007750e9e51956d3.jpg"
     },
     {
      "title": "Mini Movie Club: Nijntje en vriendjes: Winterpret",
@@ -2920,17 +2897,6 @@
       "2026-12-15"
      ],
      "showtimes": [
-      {
-       "time": "2026-12-10 16:45",
-       "version": "vobe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
       {
        "time": "2026-12-10 19:15",
        "version": "vobe",
@@ -3384,28 +3350,6 @@
       "2026-12-15"
      ],
      "showtimes": [
-      {
-       "time": "2026-12-10 14:30",
-       "version": "vobe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
-      {
-       "time": "2026-12-10 17:00",
-       "version": "vobe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
       {
        "time": "2026-12-10 19:20",
        "version": "vobe",
@@ -3864,18 +3808,6 @@
      ],
      "showtimes": [
       {
-       "time": "2026-12-10 17:00",
-       "version": "vobe",
-       "tags": [
-        "ATMOS",
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
-      {
        "time": "2026-12-10 20:15",
        "version": "vobe",
        "tags": [
@@ -4126,7 +4058,6 @@
        "time": "2026-12-15 17:00",
        "version": "vobe",
        "tags": [
-        "ATMOS",
         "DEFAULT",
         "pmr",
         "relaxseats"
@@ -4138,7 +4069,6 @@
        "time": "2026-12-15 20:15",
        "version": "vobe",
        "tags": [
-        "ATMOS",
         "DEFAULT",
         "pmr",
         "relaxseats"
@@ -4178,28 +4108,6 @@
       "2026-12-15"
      ],
      "showtimes": [
-      {
-       "time": "2026-12-10 14:30",
-       "version": "nlbe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
-      {
-       "time": "2026-12-10 17:00",
-       "version": "nlbe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
       {
        "time": "2026-12-10 19:00",
        "version": "nlbe",
@@ -4545,7 +4453,6 @@
      "isComingSoon": false,
      "specialEvent": false,
      "allDays": [
-      "2026-12-10",
       "2026-12-11",
       "2026-12-12",
       "2026-12-13",
@@ -4553,28 +4460,6 @@
       "2026-12-15"
      ],
      "showtimes": [
-      {
-       "time": "2026-12-10 14:30",
-       "version": "vobe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
-      {
-       "time": "2026-12-10 17:15",
-       "version": "vobe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
       {
        "time": "2026-12-11 14:45",
        "version": "vobe",
