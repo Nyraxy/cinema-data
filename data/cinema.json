@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-10T16:42:45.955Z",
+ "generatedAt": "2026-12-10T19:22:30.660Z",
  "status": {
   "cinemas": {
    "pathe-sint-niklaas": "fresh: 47 films",
@@ -2898,17 +2898,6 @@
      ],
      "showtimes": [
       {
-       "time": "2026-12-10 19:15",
-       "version": "vobe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
-      {
        "time": "2026-12-10 21:45",
        "version": "vobe",
        "tags": [
@@ -3351,17 +3340,6 @@
      ],
      "showtimes": [
       {
-       "time": "2026-12-10 19:20",
-       "version": "vobe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
-      {
        "time": "2026-12-10 21:45",
        "version": "vobe",
        "tags": [
@@ -3540,7 +3518,6 @@
      "isComingSoon": false,
      "specialEvent": false,
      "allDays": [
-      "2026-12-10",
       "2026-12-11",
       "2026-12-12",
       "2026-12-13",
@@ -3548,17 +3525,6 @@
       "2026-12-15"
      ],
      "showtimes": [
-      {
-       "time": "2026-12-10 17:45",
-       "version": "vobe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
       {
        "time": "2026-12-11 17:00",
        "version": "vobe",
@@ -4100,7 +4066,6 @@
      "isComingSoon": false,
      "specialEvent": false,
      "allDays": [
-      "2026-12-10",
       "2026-12-11",
       "2026-12-12",
       "2026-12-13",
@@ -4108,17 +4073,6 @@
       "2026-12-15"
      ],
      "showtimes": [
-      {
-       "time": "2026-12-10 19:00",
-       "version": "nlbe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
       {
        "time": "2026-12-11 14:30",
        "version": "nlbe",
@@ -4333,7 +4287,6 @@
      "isComingSoon": false,
      "specialEvent": false,
      "allDays": [
-      "2026-12-10",
       "2026-12-11",
       "2026-12-12",
       "2026-12-13",
@@ -4341,17 +4294,6 @@
       "2026-12-15"
      ],
      "showtimes": [
-      {
-       "time": "2026-12-10 17:30",
-       "version": "vobe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
       {
        "time": "2026-12-11 14:30",
        "version": "vobe",
