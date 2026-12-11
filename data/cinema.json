@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-11T10:45:02.016Z",
+ "generatedAt": "2026-12-11T13:34:03.944Z",
  "status": {
   "cinemas": {
    "pathe-sint-niklaas": "fresh: 48 films",
@@ -164,33 +164,6 @@
       }
      ],
      "posterThumb": "data/posters/e6aa6e0b1b22b61d.jpg"
-    },
-    {
-     "title": "Siniclub: Bunker",
-     "originalTitle": "Siniclub: Bunker",
-     "year": 2027,
-     "duration": 126,
-     "directors": [
-      "Florian Zeller"
-     ],
-     "genres": [
-      "Drame",
-      "Thriller"
-     ],
-     "releaseAt": "2027-01-27",
-     "url": "https://www.pathe.be/nl/films/siniclub-bunker-57163",
-     "poster": "https://media.pathe.be/movie/alex/HO00003867/poster/md/3/movie&uuid=E1044956-D53B-4F9D-9172-CE7C7461B80F",
-     "slug": "siniclub-bunker-57163",
-     "isNew": false,
-     "isComingSoon": true,
-     "specialEvent": false,
-     "allDays": [
-      "2027-02-18",
-      "2027-02-21",
-      "2027-02-23"
-     ],
-     "showtimes": [],
-     "posterThumb": "data/posters/a8aab83f8f3f7c1f.jpg"
     },
     {
      "title": "Siniclub: Jonah Was Here",
@@ -638,7 +611,7 @@
      ],
      "releaseAt": "2027-01-03",
      "url": "https://www.pathe.be/nl/films/violetta-villas-57208",
-     "poster": null,
+     "poster": "https://media.pathe.be/movie/alex/HO00003876/poster/md/1/movie&uuid=759C1C0B-E397-4E5F-AE3A-A26C2986EAE5",
      "slug": "violetta-villas-57208",
      "isNew": false,
      "isComingSoon": true,
@@ -670,7 +643,8 @@
        "status": "available",
        "special": null
       }
-     ]
+     ],
+     "posterThumb": "data/posters/0c83fc121cac2ea8.jpg"
     },
     {
      "title": "The Greatest Showman",
@@ -1083,6 +1057,97 @@
       }
      ],
      "posterThumb": "data/posters/be879986afe95027.jpg"
+    },
+    {
+     "title": "The Angry Birds Movie 3",
+     "originalTitle": "Angry Birds : La grande envolée",
+     "year": 2026,
+     "duration": 98,
+     "directors": [
+      "John Rice"
+     ],
+     "genres": [
+      "Action",
+      "Animation",
+      "Comédie"
+     ],
+     "releaseAt": "2026-12-23",
+     "url": "https://www.pathe.be/nl/films/the-angry-birds-movie-3-57166",
+     "poster": "https://media.pathe.be/movie/alex/HO00003869/poster/md/2/movie&uuid=F7AD55CB-2BBD-4EDC-9B98-3D783805542D",
+     "slug": "the-angry-birds-movie-3-57166",
+     "isNew": false,
+     "isComingSoon": true,
+     "specialEvent": false,
+     "allDays": [
+      "2026-12-18",
+      "2026-12-19",
+      "2026-12-20",
+      "2026-12-21",
+      "2026-12-22"
+     ],
+     "showtimes": [
+      {
+       "time": "2026-12-18 13:45",
+       "version": "nlbe",
+       "tags": [
+        "DEFAULT",
+        "pmr",
+        "relaxseats",
+        "AVP"
+       ],
+       "status": "available",
+       "special": "Voorpremière"
+      },
+      {
+       "time": "2026-12-19 13:45",
+       "version": "nlbe",
+       "tags": [
+        "DEFAULT",
+        "pmr",
+        "relaxseats",
+        "AVP"
+       ],
+       "status": "available",
+       "special": "Voorpremière"
+      },
+      {
+       "time": "2026-12-20 13:45",
+       "version": "nlbe",
+       "tags": [
+        "DEFAULT",
+        "pmr",
+        "relaxseats",
+        "AVP"
+       ],
+       "status": "available",
+       "special": "Voorpremière"
+      },
+      {
+       "time": "2026-12-21 13:45",
+       "version": "nlbe",
+       "tags": [
+        "DEFAULT",
+        "pmr",
+        "relaxseats",
+        "AVP"
+       ],
+       "status": "available",
+       "special": "Voorpremière"
+      },
+      {
+       "time": "2026-12-22 13:45",
+       "version": "nlbe",
+       "tags": [
+        "DEFAULT",
+        "pmr",
+        "relaxseats",
+        "AVP"
+       ],
+       "status": "available",
+       "special": "Voorpremière"
+      }
+     ],
+     "posterThumb": "data/posters/f0a5261b7ee2e031.jpg"
     },
     {
      "title": "Cine Seniors: Heysel 85",
@@ -2535,7 +2600,7 @@
      "title": "De Kat met de Hoed",
      "originalTitle": "Le Chat chapeauté",
      "year": 2026,
-     "duration": 113,
+     "duration": 107,
      "directors": [
       "Alessandro Carloni",
       "Erica Rivinoja"
@@ -3087,114 +3152,6 @@
      "posterThumb": "data/posters/bf816545ac71f800.jpg"
     },
     {
-     "title": "Le Faux Soir",
-     "originalTitle": "Le Faux Soir",
-     "year": 2026,
-     "duration": 134,
-     "directors": [
-      "Michaël R. Roskam"
-     ],
-     "genres": [
-      "Drame",
-      "Guerre",
-      "Historique"
-     ],
-     "releaseAt": "2026-12-02",
-     "url": "https://www.pathe.be/nl/films/le-faux-soir-56233",
-     "poster": "https://media.pathe.be/movie/alex/HO00003755/poster/md/1/movie&uuid=B32D4E9C-9CB5-4CD8-A5BD-35F0AD477D65",
-     "slug": "le-faux-soir-56233",
-     "isNew": false,
-     "isComingSoon": false,
-     "specialEvent": false,
-     "allDays": [
-      "2026-12-11",
-      "2026-12-12",
-      "2026-12-13",
-      "2026-12-14",
-      "2026-12-15"
-     ],
-     "showtimes": [
-      {
-       "time": "2026-12-11 14:00",
-       "version": "vobe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
-      {
-       "time": "2026-12-11 19:20",
-       "version": "vobe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
-      {
-       "time": "2026-12-12 20:30",
-       "version": "vobe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
-      {
-       "time": "2026-12-13 20:30",
-       "version": "vobe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
-      {
-       "time": "2026-12-14 14:30",
-       "version": "vobe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
-      {
-       "time": "2026-12-14 20:15",
-       "version": "vobe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
-      {
-       "time": "2026-12-15 14:00",
-       "version": "vobe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      }
-     ],
-     "posterThumb": "data/posters/1a55d75e3f5e6d67.jpg"
-    },
-    {
      "title": "Asterix - Het Koninkrijk Nubië",
      "originalTitle": "Astérix – Le Royaume de Nubie",
      "year": 2026,
@@ -3287,6 +3244,103 @@
       }
      ],
      "posterThumb": "data/posters/689796e09772ff22.jpg"
+    },
+    {
+     "title": "Le Faux Soir",
+     "originalTitle": "Le Faux Soir",
+     "year": 2026,
+     "duration": 134,
+     "directors": [
+      "Michaël R. Roskam"
+     ],
+     "genres": [
+      "Drame",
+      "Guerre",
+      "Historique"
+     ],
+     "releaseAt": "2026-12-02",
+     "url": "https://www.pathe.be/nl/films/le-faux-soir-56233",
+     "poster": "https://media.pathe.be/movie/alex/HO00003755/poster/md/1/movie&uuid=B32D4E9C-9CB5-4CD8-A5BD-35F0AD477D65",
+     "slug": "le-faux-soir-56233",
+     "isNew": false,
+     "isComingSoon": false,
+     "specialEvent": false,
+     "allDays": [
+      "2026-12-11",
+      "2026-12-12",
+      "2026-12-13",
+      "2026-12-14",
+      "2026-12-15"
+     ],
+     "showtimes": [
+      {
+       "time": "2026-12-11 19:20",
+       "version": "vobe",
+       "tags": [
+        "DEFAULT",
+        "pmr",
+        "relaxseats"
+       ],
+       "status": "available",
+       "special": null
+      },
+      {
+       "time": "2026-12-12 20:30",
+       "version": "vobe",
+       "tags": [
+        "DEFAULT",
+        "pmr",
+        "relaxseats"
+       ],
+       "status": "available",
+       "special": null
+      },
+      {
+       "time": "2026-12-13 20:30",
+       "version": "vobe",
+       "tags": [
+        "DEFAULT",
+        "pmr",
+        "relaxseats"
+       ],
+       "status": "available",
+       "special": null
+      },
+      {
+       "time": "2026-12-14 14:30",
+       "version": "vobe",
+       "tags": [
+        "DEFAULT",
+        "pmr",
+        "relaxseats"
+       ],
+       "status": "available",
+       "special": null
+      },
+      {
+       "time": "2026-12-14 20:15",
+       "version": "vobe",
+       "tags": [
+        "DEFAULT",
+        "pmr",
+        "relaxseats"
+       ],
+       "status": "available",
+       "special": null
+      },
+      {
+       "time": "2026-12-15 14:00",
+       "version": "vobe",
+       "tags": [
+        "DEFAULT",
+        "pmr",
+        "relaxseats"
+       ],
+       "status": "available",
+       "special": null
+      }
+     ],
+     "posterThumb": "data/posters/1a55d75e3f5e6d67.jpg"
     },
     {
      "title": "Disney's Hexed",
@@ -3736,18 +3790,6 @@
       "2026-12-15"
      ],
      "showtimes": [
-      {
-       "time": "2026-12-11 13:45",
-       "version": "vobe",
-       "tags": [
-        "ATMOS",
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
       {
        "time": "2026-12-11 17:00",
        "version": "vobe",
@@ -4234,17 +4276,6 @@
       "2026-12-15"
      ],
      "showtimes": [
-      {
-       "time": "2026-12-11 14:30",
-       "version": "vobe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
       {
        "time": "2026-12-11 17:15",
        "version": "vobe",
@@ -4760,19 +4791,19 @@
      "cinebelUrl": "https://cinebel.dhnet.be/film/1027746/Fjord",
      "showtimes": [
       {
-       "time": "2026-12-11 17:30",
+       "time": "2026-12-11 17:15",
        "version": "VO",
        "subtitles": "S.t. fr/nl",
        "special": null
       },
       {
-       "time": "2026-12-12 14:30",
+       "time": "2026-12-12 14:15",
        "version": "VO",
        "subtitles": "S.t. fr/nl",
        "special": null
       },
       {
-       "time": "2026-12-12 20:30",
+       "time": "2026-12-12 20:15",
        "version": "VO",
        "subtitles": "S.t. fr/nl",
        "special": null
@@ -4784,19 +4815,19 @@
        "special": null
       },
       {
-       "time": "2026-12-13 17:30",
+       "time": "2026-12-13 17:15",
        "version": "VO",
        "subtitles": "S.t. fr/nl",
        "special": null
       },
       {
-       "time": "2026-12-14 20:30",
+       "time": "2026-12-14 20:15",
        "version": "VO",
        "subtitles": "S.t. fr/nl",
        "special": null
       },
       {
-       "time": "2026-12-15 17:30",
+       "time": "2026-12-15 17:15",
        "version": "VO",
        "subtitles": "S.t. fr/nl",
        "special": null
@@ -4914,31 +4945,31 @@
      "cinebelUrl": "https://cinebel.dhnet.be/film/1027753/La%20Gradiva",
      "showtimes": [
       {
-       "time": "2026-12-11 17:00",
+       "time": "2026-12-11 17:15",
        "version": "VO",
        "subtitles": "S.t. nl",
        "special": null
       },
       {
-       "time": "2026-12-12 14:00",
+       "time": "2026-12-12 14:15",
        "version": "VO",
        "subtitles": "S.t. nl",
        "special": null
       },
       {
-       "time": "2026-12-12 20:00",
+       "time": "2026-12-12 20:15",
        "version": "VO",
        "subtitles": "S.t. nl",
        "special": null
       },
       {
-       "time": "2026-12-13 17:00",
+       "time": "2026-12-13 17:15",
        "version": "VO",
        "subtitles": "S.t. nl",
        "special": null
       },
       {
-       "time": "2026-12-14 14:00",
+       "time": "2026-12-14 14:15",
        "version": "VO",
        "subtitles": "S.t. nl",
        "special": null
