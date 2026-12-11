@@ -1,16 +1,14 @@
 {
- "generatedAt": "2026-12-11T19:18:54.140Z",
+ "generatedAt": "2026-12-11T22:07:02.614Z",
  "status": {
   "cinemas": {
-   "pathe-sint-niklaas": "stale: 48 films",
+   "pathe-sint-niklaas": "fresh: 46 films",
    "sphinx-gent": "fresh: 28 films",
    "studio-skoop-gent": "fresh: 20 films"
   },
   "watchlist": "letterboxd: 1349",
   "watched": "2076 films (1856 rated, 1208 liked); history from export + new watches added automatically",
-  "errors": [
-   "cinema Pathé Sint-Niklaas: pathe /api/cinema/cinema-pathe-sint-niklaas/shows?language=nl: gave up"
-  ]
+  "errors": []
  },
  "cinemas": [
   {
@@ -684,44 +682,6 @@
        "special": null
       }
      ]
-    },
-    {
-     "title": "I Play Rocky",
-     "originalTitle": "I Play Rocky",
-     "year": 2026,
-     "duration": 128,
-     "directors": [
-      "Peter Farrelly"
-     ],
-     "genres": [
-      "Biopic",
-      "Drame"
-     ],
-     "releaseAt": "2026-12-23",
-     "url": "https://www.pathe.be/nl/films/i-play-rocky-56969",
-     "poster": "https://media.pathe.be/movie/alex/HO00003821/poster/md/1/movie&uuid=95BD485D-B960-4982-B0F4-09CE22F692A9",
-     "slug": "i-play-rocky-56969",
-     "isNew": false,
-     "isComingSoon": true,
-     "specialEvent": false,
-     "allDays": [
-      "2026-12-11"
-     ],
-     "showtimes": [
-      {
-       "time": "2026-12-11 20:00",
-       "version": "vobe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats",
-        "AVP"
-       ],
-       "status": "available",
-       "special": "Voorpremière"
-      }
-     ],
-     "posterThumb": "data/posters/4158f0e5059eb333.jpg"
     },
     {
      "title": "Jumanji : Open World",
@@ -2285,134 +2245,6 @@
      "posterThumb": "data/posters/f1cdaa30705abb8d.jpg"
     },
     {
-     "title": "Violette",
-     "originalTitle": "Changer l'eau des fleurs",
-     "year": 2026,
-     "duration": 138,
-     "directors": [
-      "Jean Pierre Jeunet"
-     ],
-     "genres": [
-      "Drame",
-      "Romance"
-     ],
-     "releaseAt": "2026-12-09",
-     "url": "https://www.pathe.be/nl/films/violette-55487",
-     "poster": "https://media.pathe.be/movie/alex/HO00003687/poster/md/1/movie&uuid=848EA4DC-94A2-4ECA-BCAD-560C15B2F055",
-     "slug": "violette-55487",
-     "isNew": true,
-     "isComingSoon": false,
-     "specialEvent": false,
-     "allDays": [
-      "2026-12-11",
-      "2026-12-13",
-      "2026-12-14",
-      "2026-12-15"
-     ],
-     "showtimes": [
-      {
-       "time": "2026-12-11 17:15",
-       "version": "vobe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
-      {
-       "time": "2026-12-11 20:15",
-       "version": "vobe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
-      {
-       "time": "2026-12-13 14:15",
-       "version": "vobe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
-      {
-       "time": "2026-12-13 20:15",
-       "version": "vobe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
-      {
-       "time": "2026-12-14 14:15",
-       "version": "vobe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
-      {
-       "time": "2026-12-14 17:15",
-       "version": "vobe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
-      {
-       "time": "2026-12-15 14:15",
-       "version": "vobe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
-      {
-       "time": "2026-12-15 17:15",
-       "version": "vobe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
-      {
-       "time": "2026-12-15 20:15",
-       "version": "vobe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      }
-     ],
-     "posterThumb": "data/posters/762d8749eb843c6c.jpg"
-    },
-    {
      "title": "Wildwood",
      "originalTitle": "Wildwood : La Prophétie de la forêt",
      "year": 2026,
@@ -2433,24 +2265,12 @@
      "isComingSoon": false,
      "specialEvent": false,
      "allDays": [
-      "2026-12-11",
       "2026-12-12",
       "2026-12-13",
       "2026-12-14",
       "2026-12-15"
      ],
      "showtimes": [
-      {
-       "time": "2026-12-11 20:30",
-       "version": "vobe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
       {
        "time": "2026-12-12 11:00",
        "version": "vobe",
@@ -2541,6 +2361,111 @@
       }
      ],
      "posterThumb": "data/posters/2cf01fb8f62ba238.jpg"
+    },
+    {
+     "title": "Violette",
+     "originalTitle": "Changer l'eau des fleurs",
+     "year": 2026,
+     "duration": 138,
+     "directors": [
+      "Jean Pierre Jeunet"
+     ],
+     "genres": [
+      "Drame",
+      "Romance"
+     ],
+     "releaseAt": "2026-12-09",
+     "url": "https://www.pathe.be/nl/films/violette-55487",
+     "poster": "https://media.pathe.be/movie/alex/HO00003687/poster/md/1/movie&uuid=848EA4DC-94A2-4ECA-BCAD-560C15B2F055",
+     "slug": "violette-55487",
+     "isNew": true,
+     "isComingSoon": false,
+     "specialEvent": false,
+     "allDays": [
+      "2026-12-13",
+      "2026-12-14",
+      "2026-12-15"
+     ],
+     "showtimes": [
+      {
+       "time": "2026-12-13 14:15",
+       "version": "vobe",
+       "tags": [
+        "DEFAULT",
+        "pmr",
+        "relaxseats"
+       ],
+       "status": "available",
+       "special": null
+      },
+      {
+       "time": "2026-12-13 20:15",
+       "version": "vobe",
+       "tags": [
+        "DEFAULT",
+        "pmr",
+        "relaxseats"
+       ],
+       "status": "available",
+       "special": null
+      },
+      {
+       "time": "2026-12-14 14:15",
+       "version": "vobe",
+       "tags": [
+        "DEFAULT",
+        "pmr",
+        "relaxseats"
+       ],
+       "status": "available",
+       "special": null
+      },
+      {
+       "time": "2026-12-14 17:15",
+       "version": "vobe",
+       "tags": [
+        "DEFAULT",
+        "pmr",
+        "relaxseats"
+       ],
+       "status": "available",
+       "special": null
+      },
+      {
+       "time": "2026-12-15 14:15",
+       "version": "vobe",
+       "tags": [
+        "DEFAULT",
+        "pmr",
+        "relaxseats"
+       ],
+       "status": "available",
+       "special": null
+      },
+      {
+       "time": "2026-12-15 17:15",
+       "version": "vobe",
+       "tags": [
+        "DEFAULT",
+        "pmr",
+        "relaxseats"
+       ],
+       "status": "available",
+       "special": null
+      },
+      {
+       "time": "2026-12-15 20:15",
+       "version": "vobe",
+       "tags": [
+        "DEFAULT",
+        "pmr",
+        "relaxseats"
+       ],
+       "status": "available",
+       "special": null
+      }
+     ],
+     "posterThumb": "data/posters/762d8749eb843c6c.jpg"
     },
     {
      "title": "De Kat met de Hoed",
@@ -2833,43 +2758,6 @@
      "posterThumb": "data/posters/8fb5bdb8a3a496b0.jpg"
     },
     {
-     "title": "2 Aile Arasinda",
-     "originalTitle": "2 Aile Arasinda",
-     "year": 2026,
-     "duration": 138,
-     "directors": [
-      "Ozan Açıktan"
-     ],
-     "genres": [
-      "Comédie",
-      "Famille"
-     ],
-     "releaseAt": "2026-12-03",
-     "url": "https://www.pathe.be/nl/films/2-aile-arasinda-55462",
-     "poster": "https://media.pathe.be/movie/alex/HO00003675/poster/md/2/movie&uuid=63030C9E-E4D1-4086-B791-8464E176E6FD",
-     "slug": "2-aile-arasinda-55462",
-     "isNew": false,
-     "isComingSoon": false,
-     "specialEvent": false,
-     "allDays": [
-      "2026-12-11"
-     ],
-     "showtimes": [
-      {
-       "time": "2026-12-11 19:20",
-       "version": "vobe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      }
-     ],
-     "posterThumb": "data/posters/0b107331eeefbd4a.jpg"
-    },
-    {
      "title": "Violent Night 2",
      "originalTitle": "Violent Night 2",
      "year": 2026,
@@ -2889,35 +2777,12 @@
      "isComingSoon": false,
      "specialEvent": false,
      "allDays": [
-      "2026-12-11",
       "2026-12-12",
       "2026-12-13",
       "2026-12-14",
       "2026-12-15"
      ],
      "showtimes": [
-      {
-       "time": "2026-12-11 17:15",
-       "version": "vobe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
-      {
-       "time": "2026-12-11 19:45",
-       "version": "vobe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
       {
        "time": "2026-12-12 16:30",
        "version": "vobe",
@@ -3359,24 +3224,12 @@
      "isComingSoon": false,
      "specialEvent": false,
      "allDays": [
-      "2026-12-11",
       "2026-12-12",
       "2026-12-13",
       "2026-12-14",
       "2026-12-15"
      ],
      "showtimes": [
-      {
-       "time": "2026-12-11 22:15",
-       "version": "vobe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
       {
        "time": "2026-12-12 22:15",
        "version": "vobe",
@@ -3498,22 +3351,10 @@
      "isComingSoon": false,
      "specialEvent": false,
      "allDays": [
-      "2026-12-11",
       "2026-12-12",
       "2026-12-13"
      ],
      "showtimes": [
-      {
-       "time": "2026-12-11 22:15",
-       "version": "vobe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
       {
        "time": "2026-12-12 22:20",
        "version": "vobe",
@@ -3571,36 +3412,12 @@
      "isComingSoon": false,
      "specialEvent": false,
      "allDays": [
-      "2026-12-11",
       "2026-12-12",
       "2026-12-13",
       "2026-12-14",
       "2026-12-15"
      ],
      "showtimes": [
-      {
-       "time": "2026-12-11 20:15",
-       "version": "vobe",
-       "tags": [
-        "ATMOS",
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
-      {
-       "time": "2026-12-11 21:20",
-       "version": "vobe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
       {
        "time": "2026-12-12 11:00",
        "version": "vobe",
@@ -3824,24 +3641,12 @@
      "isComingSoon": false,
      "specialEvent": false,
      "allDays": [
-      "2026-12-11",
       "2026-12-12",
       "2026-12-13",
       "2026-12-14",
       "2026-12-15"
      ],
      "showtimes": [
-      {
-       "time": "2026-12-11 19:15",
-       "version": "nlbe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
       {
        "time": "2026-12-12 11:00",
        "version": "nlbe",
@@ -4023,24 +3828,12 @@
      "isComingSoon": false,
      "specialEvent": false,
      "allDays": [
-      "2026-12-11",
       "2026-12-12",
       "2026-12-13",
       "2026-12-14",
       "2026-12-15"
      ],
      "showtimes": [
-      {
-       "time": "2026-12-11 17:15",
-       "version": "vobe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
       {
        "time": "2026-12-12 19:30",
        "version": "vobe",
@@ -4120,24 +3913,12 @@
      "isComingSoon": false,
      "specialEvent": false,
      "allDays": [
-      "2026-12-11",
       "2026-12-12",
       "2026-12-13",
       "2026-12-14",
       "2026-12-15"
      ],
      "showtimes": [
-      {
-       "time": "2026-12-11 18:00",
-       "version": "vobe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
       {
        "time": "2026-12-12 17:15",
        "version": "vobe",
@@ -4230,7 +4011,7 @@
      "posterThumb": "data/posters/020fb9097c9b3d3d.jpg"
     }
    ],
-   "state": "stale"
+   "state": "fresh"
   },
   {
    "id": 994,
