@@ -1,14 +1,16 @@
 {
- "generatedAt": "2026-12-11T16:35:56.361Z",
+ "generatedAt": "2026-12-11T19:18:54.140Z",
  "status": {
   "cinemas": {
-   "pathe-sint-niklaas": "fresh: 48 films",
+   "pathe-sint-niklaas": "stale: 48 films",
    "sphinx-gent": "fresh: 28 films",
    "studio-skoop-gent": "fresh: 20 films"
   },
   "watchlist": "letterboxd: 1349",
   "watched": "2076 films (1856 rated, 1208 liked); history from export + new watches added automatically",
-  "errors": []
+  "errors": [
+   "cinema Pathé Sint-Niklaas: pathe /api/cinema/cinema-pathe-sint-niklaas/shows?language=nl: gave up"
+  ]
  },
  "cinemas": [
   {
@@ -4228,7 +4230,7 @@
      "posterThumb": "data/posters/020fb9097c9b3d3d.jpg"
     }
    ],
-   "state": "fresh"
+   "state": "stale"
   },
   {
    "id": 994,
