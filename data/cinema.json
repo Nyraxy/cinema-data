@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-11T07:46:57.061Z",
+ "generatedAt": "2026-12-11T10:45:02.016Z",
  "status": {
   "cinemas": {
-   "pathe-sint-niklaas": "fresh: 47 films",
+   "pathe-sint-niklaas": "fresh: 48 films",
    "sphinx-gent": "fresh: 28 films",
    "studio-skoop-gent": "fresh: 20 films"
   },
@@ -525,6 +525,42 @@
       }
      ],
      "posterThumb": "data/posters/b0de1fefac836a55.jpg"
+    },
+    {
+     "title": "Pervaneler",
+     "originalTitle": "Pervaneler",
+     "year": 2027,
+     "duration": 120,
+     "directors": [
+      "Hakan Algül"
+     ],
+     "genres": [
+      "Comédie"
+     ],
+     "releaseAt": "2027-01-07",
+     "url": "https://www.pathe.be/nl/films/pervaneler-57310",
+     "poster": "https://media.pathe.be/movie/alex/HO00003887/poster/md/1/movie&uuid=01256A15-EF13-4A8F-90E3-261DBB0F08E9",
+     "slug": "pervaneler-57310",
+     "isNew": false,
+     "isComingSoon": true,
+     "specialEvent": false,
+     "allDays": [
+      "2027-01-08"
+     ],
+     "showtimes": [
+      {
+       "time": "2027-01-08 20:00",
+       "version": "vobe",
+       "tags": [
+        "DEFAULT",
+        "pmr",
+        "relaxseats"
+       ],
+       "status": "available",
+       "special": null
+      }
+     ],
+     "posterThumb": "data/posters/16831624d419382e.jpg"
     },
     {
      "title": "Siniclub: La Bola Negra",
