@@ -1,12 +1,12 @@
 {
- "generatedAt": "2026-12-12T07:31:11.675Z",
+ "generatedAt": "2026-12-12T10:21:34.980Z",
  "status": {
   "cinemas": {
    "pathe-sint-niklaas": "fresh: 46 films",
    "sphinx-gent": "fresh: 26 films",
    "studio-skoop-gent": "fresh: 19 films"
   },
-  "watchlist": "letterboxd: 1349",
+  "watchlist": "letterboxd: 1350",
   "watched": "2076 films (1856 rated, 1208 liked); history from export + new watches added automatically",
   "errors": []
  },
@@ -5551,6 +5551,10 @@
  "letterboxd": {
   "user": "Nyrax",
   "watchlist": [
+   {
+    "slug": "the-eternal-sunshine-tour",
+    "name": "the eternal sunshine tour (2026)"
+   },
    {
     "slug": "miss-minoes",
     "name": "Miss Minoes (2001)"
