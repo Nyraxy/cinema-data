@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-12T10:21:34.980Z",
+ "generatedAt": "2026-12-12T13:14:16.005Z",
  "status": {
   "cinemas": {
    "pathe-sint-niklaas": "fresh: 46 films",
@@ -2245,124 +2245,6 @@
      "posterThumb": "data/posters/f1cdaa30705abb8d.jpg"
     },
     {
-     "title": "Wildwood",
-     "originalTitle": "Wildwood : La Prophétie de la forêt",
-     "year": 2026,
-     "duration": 132,
-     "directors": [
-      "Travis Knight"
-     ],
-     "genres": [
-      "Animation",
-      "Aventure",
-      "Drame"
-     ],
-     "releaseAt": "2026-12-09",
-     "url": "https://www.pathe.be/nl/films/wildwood-57009",
-     "poster": "https://media.pathe.be/movie/alex/HO00003843/poster/md/2/movie&uuid=9403FD7E-5421-415E-B6A0-1A2402930163",
-     "slug": "wildwood-57009",
-     "isNew": true,
-     "isComingSoon": false,
-     "specialEvent": false,
-     "allDays": [
-      "2026-12-12",
-      "2026-12-13",
-      "2026-12-14",
-      "2026-12-15"
-     ],
-     "showtimes": [
-      {
-       "time": "2026-12-12 11:00",
-       "version": "vobe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
-      {
-       "time": "2026-12-12 14:00",
-       "version": "vobe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
-      {
-       "time": "2026-12-12 16:45",
-       "version": "vobe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
-      {
-       "time": "2026-12-13 13:15",
-       "version": "vobe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
-      {
-       "time": "2026-12-13 16:45",
-       "version": "vobe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
-      {
-       "time": "2026-12-14 20:00",
-       "version": "vobe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
-      {
-       "time": "2026-12-15 17:00",
-       "version": "vobe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
-      {
-       "time": "2026-12-15 20:00",
-       "version": "vobe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      }
-     ],
-     "posterThumb": "data/posters/2cf01fb8f62ba238.jpg"
-    },
-    {
      "title": "Violette",
      "originalTitle": "Changer l'eau des fleurs",
      "year": 2026,
@@ -2468,6 +2350,113 @@
      "posterThumb": "data/posters/762d8749eb843c6c.jpg"
     },
     {
+     "title": "Wildwood",
+     "originalTitle": "Wildwood : La Prophétie de la forêt",
+     "year": 2026,
+     "duration": 132,
+     "directors": [
+      "Travis Knight"
+     ],
+     "genres": [
+      "Animation",
+      "Aventure",
+      "Drame"
+     ],
+     "releaseAt": "2026-12-09",
+     "url": "https://www.pathe.be/nl/films/wildwood-57009",
+     "poster": "https://media.pathe.be/movie/alex/HO00003843/poster/md/2/movie&uuid=9403FD7E-5421-415E-B6A0-1A2402930163",
+     "slug": "wildwood-57009",
+     "isNew": true,
+     "isComingSoon": false,
+     "specialEvent": false,
+     "allDays": [
+      "2026-12-12",
+      "2026-12-13",
+      "2026-12-14",
+      "2026-12-15"
+     ],
+     "showtimes": [
+      {
+       "time": "2026-12-12 14:00",
+       "version": "vobe",
+       "tags": [
+        "DEFAULT",
+        "pmr",
+        "relaxseats"
+       ],
+       "status": "available",
+       "special": null
+      },
+      {
+       "time": "2026-12-12 16:45",
+       "version": "vobe",
+       "tags": [
+        "DEFAULT",
+        "pmr",
+        "relaxseats"
+       ],
+       "status": "available",
+       "special": null
+      },
+      {
+       "time": "2026-12-13 13:15",
+       "version": "vobe",
+       "tags": [
+        "DEFAULT",
+        "pmr",
+        "relaxseats"
+       ],
+       "status": "available",
+       "special": null
+      },
+      {
+       "time": "2026-12-13 16:45",
+       "version": "vobe",
+       "tags": [
+        "DEFAULT",
+        "pmr",
+        "relaxseats"
+       ],
+       "status": "available",
+       "special": null
+      },
+      {
+       "time": "2026-12-14 20:00",
+       "version": "vobe",
+       "tags": [
+        "DEFAULT",
+        "pmr",
+        "relaxseats"
+       ],
+       "status": "available",
+       "special": null
+      },
+      {
+       "time": "2026-12-15 17:00",
+       "version": "vobe",
+       "tags": [
+        "DEFAULT",
+        "pmr",
+        "relaxseats"
+       ],
+       "status": "available",
+       "special": null
+      },
+      {
+       "time": "2026-12-15 20:00",
+       "version": "vobe",
+       "tags": [
+        "DEFAULT",
+        "pmr",
+        "relaxseats"
+       ],
+       "status": "available",
+       "special": null
+      }
+     ],
+     "posterThumb": "data/posters/2cf01fb8f62ba238.jpg"
+    },
+    {
      "title": "De Kat met de Hoed",
      "originalTitle": "Le Chat chapeauté",
      "year": 2026,
@@ -2493,28 +2482,6 @@
       "2026-12-13"
      ],
      "showtimes": [
-      {
-       "time": "2026-12-12 11:00",
-       "version": "nlbe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
-      {
-       "time": "2026-12-12 13:30",
-       "version": "nlbe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
       {
        "time": "2026-12-12 16:00",
        "version": "nlbe",
@@ -2550,54 +2517,6 @@
       }
      ],
      "posterThumb": "data/posters/30eae661bef2da62.jpg"
-    },
-    {
-     "title": "De kerst van Ernest & Célestine",
-     "originalTitle": "Le Noël d'Ernest et Célestine",
-     "year": 2026,
-     "duration": 60,
-     "directors": [
-      "Aurélie Raphaël"
-     ],
-     "genres": [
-      "Animation"
-     ],
-     "releaseAt": "2026-12-09",
-     "url": "https://www.pathe.be/nl/films/de-kerst-van-ernest-celestine-57000",
-     "poster": "https://media.pathe.be/movie/alex/HO00003834/poster/md/2/movie&uuid=0A25CE3E-A7C9-444B-AB13-CE489994D317",
-     "slug": "de-kerst-van-ernest-celestine-57000",
-     "isNew": true,
-     "isComingSoon": false,
-     "specialEvent": false,
-     "allDays": [
-      "2026-12-12",
-      "2026-12-13"
-     ],
-     "showtimes": [
-      {
-       "time": "2026-12-12 11:00",
-       "version": "nlbe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
-      {
-       "time": "2026-12-13 11:00",
-       "version": "nlbe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      }
-     ],
-     "posterThumb": "data/posters/920a3bdccf24ae57.jpg"
     },
     {
      "title": "Siniclub: Fjord",
@@ -2646,6 +2565,42 @@
       }
      ],
      "posterThumb": "data/posters/007750e9e51956d3.jpg"
+    },
+    {
+     "title": "De kerst van Ernest & Célestine",
+     "originalTitle": "Le Noël d'Ernest et Célestine",
+     "year": 2026,
+     "duration": 60,
+     "directors": [
+      "Aurélie Raphaël"
+     ],
+     "genres": [
+      "Animation"
+     ],
+     "releaseAt": "2026-12-09",
+     "url": "https://www.pathe.be/nl/films/de-kerst-van-ernest-celestine-57000",
+     "poster": "https://media.pathe.be/movie/alex/HO00003834/poster/md/2/movie&uuid=0A25CE3E-A7C9-444B-AB13-CE489994D317",
+     "slug": "de-kerst-van-ernest-celestine-57000",
+     "isNew": true,
+     "isComingSoon": false,
+     "specialEvent": false,
+     "allDays": [
+      "2026-12-13"
+     ],
+     "showtimes": [
+      {
+       "time": "2026-12-13 11:00",
+       "version": "nlbe",
+       "tags": [
+        "DEFAULT",
+        "pmr",
+        "relaxseats"
+       ],
+       "status": "available",
+       "special": null
+      }
+     ],
+     "posterThumb": "data/posters/920a3bdccf24ae57.jpg"
     },
     {
      "title": "Fjord",
@@ -2943,28 +2898,6 @@
      ],
      "showtimes": [
       {
-       "time": "2026-12-12 11:00",
-       "version": "nlbe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
-      {
-       "time": "2026-12-12 13:45",
-       "version": "nlbe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
-      {
        "time": "2026-12-12 15:45",
        "version": "nlbe",
        "tags": [
@@ -3090,28 +3023,6 @@
       "2026-12-15"
      ],
      "showtimes": [
-      {
-       "time": "2026-12-12 11:00",
-       "version": "nlbe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
-      {
-       "time": "2026-12-12 13:30",
-       "version": "nlbe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
       {
        "time": "2026-12-12 14:30",
        "version": "nlbe",
@@ -3419,30 +3330,6 @@
      ],
      "showtimes": [
       {
-       "time": "2026-12-12 11:00",
-       "version": "vobe",
-       "tags": [
-        "ATMOS",
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
-      {
-       "time": "2026-12-12 13:45",
-       "version": "vobe",
-       "tags": [
-        "ATMOS",
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
-      {
        "time": "2026-12-12 17:00",
        "version": "vobe",
        "tags": [
@@ -3647,18 +3534,6 @@
       "2026-12-15"
      ],
      "showtimes": [
-      {
-       "time": "2026-12-12 11:00",
-       "version": "nlbe",
-       "tags": [
-        "ATMOS",
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
       {
        "time": "2026-12-12 14:20",
        "version": "nlbe",
