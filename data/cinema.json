@@ -1,13 +1,13 @@
 {
- "generatedAt": "2026-12-12T19:06:47.938Z",
+ "generatedAt": "2026-12-12T22:09:20.168Z",
  "status": {
   "cinemas": {
    "pathe-sint-niklaas": "fresh: 46 films",
    "sphinx-gent": "fresh: 26 films",
    "studio-skoop-gent": "fresh: 19 films"
   },
-  "watchlist": "letterboxd: 1350",
-  "watched": "2076 films (1856 rated, 1208 liked); history from export + new watches added automatically",
+  "watchlist": "letterboxd: 1349",
+  "watched": "2077 films (1857 rated, 1208 liked); history from export + new watches added automatically",
   "errors": []
  },
  "cinemas": [
@@ -2685,34 +2685,11 @@
      "isComingSoon": false,
      "specialEvent": false,
      "allDays": [
-      "2026-12-12",
       "2026-12-13",
       "2026-12-14",
       "2026-12-15"
      ],
      "showtimes": [
-      {
-       "time": "2026-12-12 19:45",
-       "version": "vobe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
-      {
-       "time": "2026-12-12 22:15",
-       "version": "vobe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
       {
        "time": "2026-12-13 21:45",
        "version": "vobe",
@@ -2816,68 +2793,6 @@
      "posterThumb": "data/posters/bf816545ac71f800.jpg"
     },
     {
-     "title": "Le Faux Soir",
-     "originalTitle": "Le Faux Soir",
-     "year": 2026,
-     "duration": 134,
-     "directors": [
-      "Michaël R. Roskam"
-     ],
-     "genres": [
-      "Drame",
-      "Guerre",
-      "Historique"
-     ],
-     "releaseAt": "2026-12-02",
-     "url": "https://www.pathe.be/nl/films/le-faux-soir-56233",
-     "poster": "https://media.pathe.be/movie/alex/HO00003755/poster/md/1/movie&uuid=B32D4E9C-9CB5-4CD8-A5BD-35F0AD477D65",
-     "slug": "le-faux-soir-56233",
-     "isNew": false,
-     "isComingSoon": false,
-     "specialEvent": false,
-     "allDays": [
-      "2026-12-12",
-      "2026-12-13",
-      "2026-12-14"
-     ],
-     "showtimes": [
-      {
-       "time": "2026-12-12 20:30",
-       "version": "vobe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
-      {
-       "time": "2026-12-13 20:30",
-       "version": "vobe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
-      {
-       "time": "2026-12-14 20:15",
-       "version": "vobe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      }
-     ],
-     "posterThumb": "data/posters/1a55d75e3f5e6d67.jpg"
-    },
-    {
      "title": "Asterix - Het Koninkrijk Nubië",
      "originalTitle": "Astérix – Le Royaume de Nubie",
      "year": 2026,
@@ -2927,6 +2842,56 @@
      "posterThumb": "data/posters/689796e09772ff22.jpg"
     },
     {
+     "title": "Le Faux Soir",
+     "originalTitle": "Le Faux Soir",
+     "year": 2026,
+     "duration": 134,
+     "directors": [
+      "Michaël R. Roskam"
+     ],
+     "genres": [
+      "Drame",
+      "Guerre",
+      "Historique"
+     ],
+     "releaseAt": "2026-12-02",
+     "url": "https://www.pathe.be/nl/films/le-faux-soir-56233",
+     "poster": "https://media.pathe.be/movie/alex/HO00003755/poster/md/1/movie&uuid=B32D4E9C-9CB5-4CD8-A5BD-35F0AD477D65",
+     "slug": "le-faux-soir-56233",
+     "isNew": false,
+     "isComingSoon": false,
+     "specialEvent": false,
+     "allDays": [
+      "2026-12-13",
+      "2026-12-14"
+     ],
+     "showtimes": [
+      {
+       "time": "2026-12-13 20:30",
+       "version": "vobe",
+       "tags": [
+        "DEFAULT",
+        "pmr",
+        "relaxseats"
+       ],
+       "status": "available",
+       "special": null
+      },
+      {
+       "time": "2026-12-14 20:15",
+       "version": "vobe",
+       "tags": [
+        "DEFAULT",
+        "pmr",
+        "relaxseats"
+       ],
+       "status": "available",
+       "special": null
+      }
+     ],
+     "posterThumb": "data/posters/1a55d75e3f5e6d67.jpg"
+    },
+    {
      "title": "Focker-in-Law",
      "originalTitle": "Mon beau-père, ma belle-fille et moi",
      "year": 2026,
@@ -2945,23 +2910,11 @@
      "isComingSoon": false,
      "specialEvent": false,
      "allDays": [
-      "2026-12-12",
       "2026-12-13",
       "2026-12-14",
       "2026-12-15"
      ],
      "showtimes": [
-      {
-       "time": "2026-12-12 22:15",
-       "version": "vobe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
       {
        "time": "2026-12-13 19:15",
        "version": "vobe",
@@ -3157,21 +3110,9 @@
      "isComingSoon": false,
      "specialEvent": false,
      "allDays": [
-      "2026-12-12",
       "2026-12-13"
      ],
      "showtimes": [
-      {
-       "time": "2026-12-12 22:20",
-       "version": "vobe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
       {
        "time": "2026-12-13 19:30",
        "version": "vobe",
@@ -3218,35 +3159,11 @@
      "isComingSoon": false,
      "specialEvent": false,
      "allDays": [
-      "2026-12-12",
       "2026-12-13",
       "2026-12-14",
       "2026-12-15"
      ],
      "showtimes": [
-      {
-       "time": "2026-12-12 20:15",
-       "version": "vobe",
-       "tags": [
-        "ATMOS",
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
-      {
-       "time": "2026-12-12 21:20",
-       "version": "vobe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
       {
        "time": "2026-12-13 11:00",
        "version": "vobe",
@@ -3636,34 +3553,11 @@
      "isComingSoon": false,
      "specialEvent": false,
      "allDays": [
-      "2026-12-12",
       "2026-12-13",
       "2026-12-14",
       "2026-12-15"
      ],
      "showtimes": [
-      {
-       "time": "2026-12-12 19:45",
-       "version": "vobe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
-      {
-       "time": "2026-12-12 22:15",
-       "version": "vobe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
       {
        "time": "2026-12-13 21:45",
        "version": "vobe",
@@ -7578,10 +7472,6 @@
    {
     "slug": "comedian",
     "name": "Comedian (2002)"
-   },
-   {
-    "slug": "big-girls-dont-cry-2026",
-    "name": "Big Girls Don't Cry (2026)"
    },
    {
     "slug": "avatar-aang-the-last-airbender",
@@ -12389,8 +12279,8 @@
    },
    {
     "name": "Crazy, Stupid, Love. (2011)",
-    "slug": null,
-    "rating": 4.5,
+    "slug": "crazy-stupid-love",
+    "rating": 5,
     "liked": true
    },
    {
@@ -23119,6 +23009,12 @@
     "name": "Dara Ó Briain: Re:Creation (2026)",
     "slug": "dara-o-briain-re-creation",
     "rating": null,
+    "liked": false
+   },
+   {
+    "name": "Big Girls Don't Cry (2026)",
+    "slug": "big-girls-dont-cry-2026",
+    "rating": 3.5,
     "liked": false
    }
   ]
