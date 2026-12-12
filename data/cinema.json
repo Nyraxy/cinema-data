@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-12T13:14:16.005Z",
+ "generatedAt": "2026-12-12T16:03:46.514Z",
  "status": {
   "cinemas": {
    "pathe-sint-niklaas": "fresh: 46 films",
@@ -2377,17 +2377,6 @@
      ],
      "showtimes": [
       {
-       "time": "2026-12-12 14:00",
-       "version": "vobe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
-      {
        "time": "2026-12-12 16:45",
        "version": "vobe",
        "tags": [
@@ -2478,21 +2467,9 @@
      "isComingSoon": false,
      "specialEvent": false,
      "allDays": [
-      "2026-12-12",
       "2026-12-13"
      ],
      "showtimes": [
-      {
-       "time": "2026-12-12 16:00",
-       "version": "nlbe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
       {
        "time": "2026-12-13 11:00",
        "version": "nlbe",
@@ -2739,17 +2716,6 @@
      ],
      "showtimes": [
       {
-       "time": "2026-12-12 16:30",
-       "version": "vobe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
-      {
        "time": "2026-12-12 19:45",
        "version": "vobe",
        "tags": [
@@ -2874,67 +2840,6 @@
      "posterThumb": "data/posters/bf816545ac71f800.jpg"
     },
     {
-     "title": "Asterix - Het Koninkrijk Nubië",
-     "originalTitle": "Astérix – Le Royaume de Nubie",
-     "year": 2026,
-     "duration": 86,
-     "directors": [
-      "Alexandre Heboyan"
-     ],
-     "genres": [
-      "Animation",
-      "Famille"
-     ],
-     "releaseAt": "2026-12-02",
-     "url": "https://www.pathe.be/nl/films/asterix-het-koninkrijk-nubie-56997",
-     "poster": "https://media.pathe.be/movie/alex/HO00003831/poster/md/2/movie&uuid=9F22ADDE-13C0-46AF-BDEA-6B2DDD3C64E6",
-     "slug": "asterix-het-koninkrijk-nubie-56997",
-     "isNew": false,
-     "isComingSoon": false,
-     "specialEvent": false,
-     "allDays": [
-      "2026-12-12",
-      "2026-12-13"
-     ],
-     "showtimes": [
-      {
-       "time": "2026-12-12 15:45",
-       "version": "nlbe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
-      {
-       "time": "2026-12-13 11:00",
-       "version": "nlbe",
-       "tags": [
-        "ATMOS",
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
-      {
-       "time": "2026-12-13 16:00",
-       "version": "nlbe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      }
-     ],
-     "posterThumb": "data/posters/689796e09772ff22.jpg"
-    },
-    {
      "title": "Le Faux Soir",
      "originalTitle": "Le Faux Soir",
      "year": 2026,
@@ -2997,70 +2902,33 @@
      "posterThumb": "data/posters/1a55d75e3f5e6d67.jpg"
     },
     {
-     "title": "Disney's Hexed",
-     "originalTitle": "Billie, à la croisée des mondes",
+     "title": "Asterix - Het Koninkrijk Nubië",
+     "originalTitle": "Astérix – Le Royaume de Nubie",
      "year": 2026,
-     "duration": 109,
+     "duration": 86,
      "directors": [
-      "Jason Hand",
-      "Josie Trinidad"
+      "Alexandre Heboyan"
      ],
      "genres": [
       "Animation",
-      "Aventure",
-      "Comédie"
+      "Famille"
      ],
-     "releaseAt": "2026-11-25",
-     "url": "https://www.pathe.be/nl/films/disney-s-hexed-56720",
-     "poster": "https://media.pathe.be/movie/alex/HO00003792/poster/md/2/movie&uuid=5C91EBE7-EB79-4085-9DD5-27C56A3FE7D0",
-     "slug": "disney-s-hexed-56720",
+     "releaseAt": "2026-12-02",
+     "url": "https://www.pathe.be/nl/films/asterix-het-koninkrijk-nubie-56997",
+     "poster": "https://media.pathe.be/movie/alex/HO00003831/poster/md/2/movie&uuid=9F22ADDE-13C0-46AF-BDEA-6B2DDD3C64E6",
+     "slug": "asterix-het-koninkrijk-nubie-56997",
      "isNew": false,
      "isComingSoon": false,
      "specialEvent": false,
      "allDays": [
-      "2026-12-12",
-      "2026-12-13",
-      "2026-12-15"
+      "2026-12-13"
      ],
      "showtimes": [
-      {
-       "time": "2026-12-12 14:30",
-       "version": "nlbe",
-       "tags": [
-        "3d",
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
-      {
-       "time": "2026-12-12 16:15",
-       "version": "nlbe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
-      {
-       "time": "2026-12-12 18:00",
-       "version": "vobe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
       {
        "time": "2026-12-13 11:00",
        "version": "nlbe",
        "tags": [
+        "ATMOS",
         "DEFAULT",
         "pmr",
         "relaxseats"
@@ -3069,41 +2937,7 @@
        "special": null
       },
       {
-       "time": "2026-12-13 13:45",
-       "version": "nlbe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
-      {
-       "time": "2026-12-13 14:15",
-       "version": "nlbe",
-       "tags": [
-        "3d",
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
-      {
-       "time": "2026-12-13 16:15",
-       "version": "nlbe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
-      {
-       "time": "2026-12-15 17:00",
+       "time": "2026-12-13 16:00",
        "version": "nlbe",
        "tags": [
         "DEFAULT",
@@ -3114,7 +2948,7 @@
        "special": null
       }
      ],
-     "posterThumb": "data/posters/3b4288ee2b00c9d5.jpg"
+     "posterThumb": "data/posters/689796e09772ff22.jpg"
     },
     {
      "title": "Focker-in-Law",
@@ -3242,6 +3076,103 @@
       }
      ],
      "posterThumb": "data/posters/7ceb10eceee1e7ba.jpg"
+    },
+    {
+     "title": "Disney's Hexed",
+     "originalTitle": "Billie, à la croisée des mondes",
+     "year": 2026,
+     "duration": 109,
+     "directors": [
+      "Jason Hand",
+      "Josie Trinidad"
+     ],
+     "genres": [
+      "Animation",
+      "Aventure",
+      "Comédie"
+     ],
+     "releaseAt": "2026-11-25",
+     "url": "https://www.pathe.be/nl/films/disney-s-hexed-56720",
+     "poster": "https://media.pathe.be/movie/alex/HO00003792/poster/md/2/movie&uuid=5C91EBE7-EB79-4085-9DD5-27C56A3FE7D0",
+     "slug": "disney-s-hexed-56720",
+     "isNew": false,
+     "isComingSoon": false,
+     "specialEvent": false,
+     "allDays": [
+      "2026-12-12",
+      "2026-12-13",
+      "2026-12-15"
+     ],
+     "showtimes": [
+      {
+       "time": "2026-12-12 18:00",
+       "version": "vobe",
+       "tags": [
+        "DEFAULT",
+        "pmr",
+        "relaxseats"
+       ],
+       "status": "available",
+       "special": null
+      },
+      {
+       "time": "2026-12-13 11:00",
+       "version": "nlbe",
+       "tags": [
+        "DEFAULT",
+        "pmr",
+        "relaxseats"
+       ],
+       "status": "available",
+       "special": null
+      },
+      {
+       "time": "2026-12-13 13:45",
+       "version": "nlbe",
+       "tags": [
+        "DEFAULT",
+        "pmr",
+        "relaxseats"
+       ],
+       "status": "available",
+       "special": null
+      },
+      {
+       "time": "2026-12-13 14:15",
+       "version": "nlbe",
+       "tags": [
+        "3d",
+        "DEFAULT",
+        "pmr",
+        "relaxseats"
+       ],
+       "status": "available",
+       "special": null
+      },
+      {
+       "time": "2026-12-13 16:15",
+       "version": "nlbe",
+       "tags": [
+        "DEFAULT",
+        "pmr",
+        "relaxseats"
+       ],
+       "status": "available",
+       "special": null
+      },
+      {
+       "time": "2026-12-15 17:00",
+       "version": "nlbe",
+       "tags": [
+        "DEFAULT",
+        "pmr",
+        "relaxseats"
+       ],
+       "status": "available",
+       "special": null
+      }
+     ],
+     "posterThumb": "data/posters/3b4288ee2b00c9d5.jpg"
     },
     {
      "title": "Buddy",
@@ -3534,17 +3465,6 @@
       "2026-12-15"
      ],
      "showtimes": [
-      {
-       "time": "2026-12-12 14:20",
-       "version": "nlbe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
       {
        "time": "2026-12-12 19:15",
        "version": "nlbe",
