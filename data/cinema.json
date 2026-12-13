@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-13T19:08:13.272Z",
+ "generatedAt": "2026-12-13T22:03:34.320Z",
  "status": {
   "cinemas": {
-   "pathe-sint-niklaas": "fresh: 39 films",
+   "pathe-sint-niklaas": "fresh: 38 films",
    "sphinx-gent": "fresh: 22 films",
    "studio-skoop-gent": "fresh: 16 films"
   },
@@ -2182,22 +2182,10 @@
      "isComingSoon": false,
      "specialEvent": false,
      "allDays": [
-      "2026-12-13",
       "2026-12-14",
       "2026-12-15"
      ],
      "showtimes": [
-      {
-       "time": "2026-12-13 20:15",
-       "version": "vobe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
       {
        "time": "2026-12-14 14:15",
        "version": "vobe",
@@ -2409,22 +2397,10 @@
      "isComingSoon": false,
      "specialEvent": false,
      "allDays": [
-      "2026-12-13",
       "2026-12-14",
       "2026-12-15"
      ],
      "showtimes": [
-      {
-       "time": "2026-12-13 21:45",
-       "version": "vobe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
       {
        "time": "2026-12-14 14:15",
        "version": "vobe",
@@ -2537,21 +2513,9 @@
      "isComingSoon": false,
      "specialEvent": false,
      "allDays": [
-      "2026-12-13",
       "2026-12-14"
      ],
      "showtimes": [
-      {
-       "time": "2026-12-13 20:30",
-       "version": "vobe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
       {
        "time": "2026-12-14 20:15",
        "version": "vobe",
@@ -2670,42 +2634,6 @@
      "posterThumb": "data/posters/7ceb10eceee1e7ba.jpg"
     },
     {
-     "title": "Buddy",
-     "originalTitle": "Buddy",
-     "year": 2026,
-     "duration": 96,
-     "directors": [
-      "Casper Kelly"
-     ],
-     "genres": [
-      "Epouvante-Horreur"
-     ],
-     "releaseAt": "2026-11-25",
-     "url": "https://www.pathe.be/nl/films/buddy-57082",
-     "poster": "https://media.pathe.be/movie/alex/HO00003857/poster/md/2/movie&uuid=0D9425C7-1F64-4941-AA46-F35034110DA8",
-     "slug": "buddy-57082",
-     "isNew": false,
-     "isComingSoon": false,
-     "specialEvent": false,
-     "allDays": [
-      "2026-12-13"
-     ],
-     "showtimes": [
-      {
-       "time": "2026-12-13 22:00",
-       "version": "vobe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      }
-     ],
-     "posterThumb": "data/posters/43e7f535c2a80c61.jpg"
-    },
-    {
      "title": "Disney's Hexed",
      "originalTitle": "Billie, à la croisée des mondes",
      "year": 2026,
@@ -2765,34 +2693,10 @@
      "isComingSoon": false,
      "specialEvent": false,
      "allDays": [
-      "2026-12-13",
       "2026-12-14",
       "2026-12-15"
      ],
      "showtimes": [
-      {
-       "time": "2026-12-13 20:15",
-       "version": "vobe",
-       "tags": [
-        "ATMOS",
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
-      {
-       "time": "2026-12-13 21:00",
-       "version": "vobe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
       {
        "time": "2026-12-14 13:45",
        "version": "vobe",
@@ -3088,22 +2992,10 @@
      "isComingSoon": false,
      "specialEvent": false,
      "allDays": [
-      "2026-12-13",
       "2026-12-14",
       "2026-12-15"
      ],
      "showtimes": [
-      {
-       "time": "2026-12-13 21:45",
-       "version": "vobe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
       {
        "time": "2026-12-14 14:30",
        "version": "vobe",
@@ -11474,7 +11366,7 @@
    },
    {
     "name": "Easy A (2010)",
-    "slug": null,
+    "slug": "easy-a",
     "rating": 5,
     "liked": true
    },
