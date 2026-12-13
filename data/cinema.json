@@ -1,13 +1,13 @@
 {
- "generatedAt": "2026-12-13T13:16:54.348Z",
+ "generatedAt": "2026-12-13T16:04:44.866Z",
  "status": {
   "cinemas": {
-   "pathe-sint-niklaas": "fresh: 43 films",
+   "pathe-sint-niklaas": "fresh: 40 films",
    "sphinx-gent": "fresh: 22 films",
    "studio-skoop-gent": "fresh: 16 films"
   },
-  "watchlist": "letterboxd: 1349",
-  "watched": "2078 films (1858 rated, 1209 liked); history from export + new watches added automatically",
+  "watchlist": "letterboxd: 1347",
+  "watched": "2080 films (1860 rated, 1211 liked); history from export + new watches added automatically",
   "errors": []
  },
  "cinemas": [
@@ -2163,76 +2163,6 @@
      "posterThumb": "data/posters/8443f1ffb89eedbe.jpg"
     },
     {
-     "title": "Le Lac des Cygnes (Opéra National de Paris)",
-     "originalTitle": "Le Lac des Cygnes (Opéra National de Paris)",
-     "year": 2026,
-     "duration": 140,
-     "directors": [
-      "Isabelle Julien"
-     ],
-     "genres": [
-      "Ballet"
-     ],
-     "releaseAt": "2026-12-13",
-     "url": "https://www.pathe.be/nl/films/le-lac-des-cygnes-opera-national-de-paris-56065",
-     "poster": "https://media.pathe.be/movie/alex/HO00003734/poster/md/1/movie&uuid=15510B6C-2D98-4FDE-A71D-B00B09FE9242",
-     "slug": "le-lac-des-cygnes-opera-national-de-paris-56065",
-     "isNew": true,
-     "isComingSoon": false,
-     "specialEvent": false,
-     "allDays": [
-      "2026-12-13"
-     ],
-     "showtimes": [
-      {
-       "time": "2026-12-13 16:00",
-       "version": "vobe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      }
-     ],
-     "posterThumb": "data/posters/142746466e042c37.jpg"
-    },
-    {
-     "title": "André Rieu’s 2026 Christmas Concert: Let It Snow",
-     "originalTitle": "André Rieu: Concert de Noël 2026",
-     "year": 2026,
-     "duration": 165,
-     "directors": [],
-     "genres": [
-      "Musical"
-     ],
-     "releaseAt": "2026-12-12",
-     "url": "https://www.pathe.be/nl/films/andre-rieu-s-2026-christmas-concert-let-it-snow-56068",
-     "poster": "https://media.pathe.be/movie/alex/HO00003737/poster/md/1/movie&uuid=51FFD206-5ABC-465B-A023-686AE1DAADBF",
-     "slug": "andre-rieu-s-2026-christmas-concert-let-it-snow-56068",
-     "isNew": true,
-     "isComingSoon": false,
-     "specialEvent": false,
-     "allDays": [
-      "2026-12-13"
-     ],
-     "showtimes": [
-      {
-       "time": "2026-12-13 16:00",
-       "version": "vobe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      }
-     ],
-     "posterThumb": "data/posters/f1cdaa30705abb8d.jpg"
-    },
-    {
      "title": "Violette",
      "originalTitle": "Changer l'eau des fleurs",
      "year": 2026,
@@ -2257,17 +2187,6 @@
       "2026-12-15"
      ],
      "showtimes": [
-      {
-       "time": "2026-12-13 14:15",
-       "version": "vobe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
       {
        "time": "2026-12-13 20:15",
        "version": "vobe",
@@ -2698,43 +2617,6 @@
      "posterThumb": "data/posters/1a55d75e3f5e6d67.jpg"
     },
     {
-     "title": "Asterix - Het Koninkrijk Nubië",
-     "originalTitle": "Astérix – Le Royaume de Nubie",
-     "year": 2026,
-     "duration": 86,
-     "directors": [
-      "Alexandre Heboyan"
-     ],
-     "genres": [
-      "Animation",
-      "Famille"
-     ],
-     "releaseAt": "2026-12-02",
-     "url": "https://www.pathe.be/nl/films/asterix-het-koninkrijk-nubie-56997",
-     "poster": "https://media.pathe.be/movie/alex/HO00003831/poster/md/2/movie&uuid=9F22ADDE-13C0-46AF-BDEA-6B2DDD3C64E6",
-     "slug": "asterix-het-koninkrijk-nubie-56997",
-     "isNew": false,
-     "isComingSoon": false,
-     "specialEvent": false,
-     "allDays": [
-      "2026-12-13"
-     ],
-     "showtimes": [
-      {
-       "time": "2026-12-13 16:00",
-       "version": "nlbe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      }
-     ],
-     "posterThumb": "data/posters/689796e09772ff22.jpg"
-    },
-    {
      "title": "Focker-in-Law",
      "originalTitle": "Mon beau-père, ma belle-fille et moi",
      "year": 2026,
@@ -2850,69 +2732,6 @@
      "posterThumb": "data/posters/7ceb10eceee1e7ba.jpg"
     },
     {
-     "title": "Disney's Hexed",
-     "originalTitle": "Billie, à la croisée des mondes",
-     "year": 2026,
-     "duration": 109,
-     "directors": [
-      "Jason Hand",
-      "Josie Trinidad"
-     ],
-     "genres": [
-      "Animation",
-      "Aventure",
-      "Comédie"
-     ],
-     "releaseAt": "2026-11-25",
-     "url": "https://www.pathe.be/nl/films/disney-s-hexed-56720",
-     "poster": "https://media.pathe.be/movie/alex/HO00003792/poster/md/2/movie&uuid=5C91EBE7-EB79-4085-9DD5-27C56A3FE7D0",
-     "slug": "disney-s-hexed-56720",
-     "isNew": false,
-     "isComingSoon": false,
-     "specialEvent": false,
-     "allDays": [
-      "2026-12-13",
-      "2026-12-15"
-     ],
-     "showtimes": [
-      {
-       "time": "2026-12-13 14:15",
-       "version": "nlbe",
-       "tags": [
-        "3d",
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
-      {
-       "time": "2026-12-13 16:15",
-       "version": "nlbe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
-      {
-       "time": "2026-12-15 17:00",
-       "version": "nlbe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      }
-     ],
-     "posterThumb": "data/posters/3b4288ee2b00c9d5.jpg"
-    },
-    {
      "title": "Buddy",
      "originalTitle": "Buddy",
      "year": 2026,
@@ -2958,6 +2777,45 @@
       }
      ],
      "posterThumb": "data/posters/43e7f535c2a80c61.jpg"
+    },
+    {
+     "title": "Disney's Hexed",
+     "originalTitle": "Billie, à la croisée des mondes",
+     "year": 2026,
+     "duration": 109,
+     "directors": [
+      "Jason Hand",
+      "Josie Trinidad"
+     ],
+     "genres": [
+      "Animation",
+      "Aventure",
+      "Comédie"
+     ],
+     "releaseAt": "2026-11-25",
+     "url": "https://www.pathe.be/nl/films/disney-s-hexed-56720",
+     "poster": "https://media.pathe.be/movie/alex/HO00003792/poster/md/2/movie&uuid=5C91EBE7-EB79-4085-9DD5-27C56A3FE7D0",
+     "slug": "disney-s-hexed-56720",
+     "isNew": false,
+     "isComingSoon": false,
+     "specialEvent": false,
+     "allDays": [
+      "2026-12-15"
+     ],
+     "showtimes": [
+      {
+       "time": "2026-12-15 17:00",
+       "version": "nlbe",
+       "tags": [
+        "DEFAULT",
+        "pmr",
+        "relaxseats"
+       ],
+       "status": "available",
+       "special": null
+      }
+     ],
+     "posterThumb": "data/posters/3b4288ee2b00c9d5.jpg"
     },
     {
      "title": "The Hunger Games : Sunrise on the Reaping",
@@ -4620,10 +4478,6 @@
    {
     "slug": "all-of-a-sudden-2026",
     "name": "All of a Sudden (2026)"
-   },
-   {
-    "slug": "instant-family",
-    "name": "Instant Family (2018)"
    },
    {
     "slug": "panic-carefully",
@@ -6928,10 +6782,6 @@
    {
     "slug": "octet",
     "name": "Octet (2027)"
-   },
-   {
-    "slug": "klara-and-the-sun",
-    "name": "Klara and the Sun (2026)"
    },
    {
     "slug": "the-grey",
@@ -22460,6 +22310,18 @@
    {
     "name": "Red Rocket (2021)",
     "slug": "red-rocket-2021",
+    "rating": 3.5,
+    "liked": true
+   },
+   {
+    "name": "Instant Family (2018)",
+    "slug": "instant-family",
+    "rating": 4,
+    "liked": true
+   },
+   {
+    "name": "Klara and the Sun (2026)",
+    "slug": "klara-and-the-sun",
     "rating": 3.5,
     "liked": true
    }
