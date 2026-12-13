@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-13T07:57:31.123Z",
+ "generatedAt": "2026-12-13T10:29:04.019Z",
  "status": {
   "cinemas": {
-   "pathe-sint-niklaas": "fresh: 46 films",
+   "pathe-sint-niklaas": "fresh: 44 films",
    "sphinx-gent": "fresh: 22 films",
    "studio-skoop-gent": "fresh: 16 films"
   },
@@ -2447,17 +2447,6 @@
      ],
      "showtimes": [
       {
-       "time": "2026-12-13 11:00",
-       "version": "nlbe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
-      {
        "time": "2026-12-13 13:30",
        "version": "nlbe",
        "tags": [
@@ -2470,90 +2459,6 @@
       }
      ],
      "posterThumb": "data/posters/30eae661bef2da62.jpg"
-    },
-    {
-     "title": "Siniclub: Fjord",
-     "originalTitle": "Siniclub: Fjord",
-     "year": 2026,
-     "duration": 146,
-     "directors": [
-      "Cristian Mungiu"
-     ],
-     "genres": [
-      "Drame"
-     ],
-     "releaseAt": "2026-12-09",
-     "url": "https://www.pathe.be/nl/films/siniclub-fjord-56372",
-     "poster": "https://media.pathe.be/movie/alex/HO00003771/poster/md/2/movie&uuid=57E95C25-E696-4EFD-8D8C-76DC032F7A14",
-     "slug": "siniclub-fjord-56372",
-     "isNew": true,
-     "isComingSoon": false,
-     "specialEvent": false,
-     "allDays": [
-      "2026-12-13",
-      "2026-12-15"
-     ],
-     "showtimes": [
-      {
-       "time": "2026-12-13 11:00",
-       "version": "vobe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
-      {
-       "time": "2026-12-15 20:00",
-       "version": "vobe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      }
-     ],
-     "posterThumb": "data/posters/007750e9e51956d3.jpg"
-    },
-    {
-     "title": "De kerst van Ernest & Célestine",
-     "originalTitle": "Le Noël d'Ernest et Célestine",
-     "year": 2026,
-     "duration": 60,
-     "directors": [
-      "Aurélie Raphaël"
-     ],
-     "genres": [
-      "Animation"
-     ],
-     "releaseAt": "2026-12-09",
-     "url": "https://www.pathe.be/nl/films/de-kerst-van-ernest-celestine-57000",
-     "poster": "https://media.pathe.be/movie/alex/HO00003834/poster/md/2/movie&uuid=0A25CE3E-A7C9-444B-AB13-CE489994D317",
-     "slug": "de-kerst-van-ernest-celestine-57000",
-     "isNew": true,
-     "isComingSoon": false,
-     "specialEvent": false,
-     "allDays": [
-      "2026-12-13"
-     ],
-     "showtimes": [
-      {
-       "time": "2026-12-13 11:00",
-       "version": "nlbe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      }
-     ],
-     "posterThumb": "data/posters/920a3bdccf24ae57.jpg"
     },
     {
      "title": "Fjord",
@@ -2592,30 +2497,30 @@
      "posterThumb": "data/posters/180d30de0452438c.jpg"
     },
     {
-     "title": "Mini Movie Club: Nijntje en vriendjes: Winterpret",
-     "originalTitle": "Mini Movie Club: Nijntje en vriendjes: Winterpret",
+     "title": "Siniclub: Fjord",
+     "originalTitle": "Siniclub: Fjord",
      "year": 2026,
-     "duration": 42,
+     "duration": 146,
      "directors": [
-      "Jean Christophe Roger"
+      "Cristian Mungiu"
      ],
      "genres": [
-      "Animation"
+      "Drame"
      ],
      "releaseAt": "2026-12-09",
-     "url": "https://www.pathe.be/nl/films/mini-movie-club-nijntje-en-vriendjes-winterpret-56999",
-     "poster": "https://media.pathe.be/movie/alex/HO00003833/poster/md/1/movie&uuid=BE96444B-36AB-498F-B3B4-4824DA2B5C4C",
-     "slug": "mini-movie-club-nijntje-en-vriendjes-winterpret-56999",
+     "url": "https://www.pathe.be/nl/films/siniclub-fjord-56372",
+     "poster": "https://media.pathe.be/movie/alex/HO00003771/poster/md/2/movie&uuid=57E95C25-E696-4EFD-8D8C-76DC032F7A14",
+     "slug": "siniclub-fjord-56372",
      "isNew": true,
      "isComingSoon": false,
      "specialEvent": false,
      "allDays": [
-      "2026-12-13"
+      "2026-12-15"
      ],
      "showtimes": [
       {
-       "time": "2026-12-13 11:00",
-       "version": "nlbe",
+       "time": "2026-12-15 20:00",
+       "version": "vobe",
        "tags": [
         "DEFAULT",
         "pmr",
@@ -2625,7 +2530,7 @@
        "special": null
       }
      ],
-     "posterThumb": "data/posters/fd818bbb3d2ec47e.jpg"
+     "posterThumb": "data/posters/007750e9e51956d3.jpg"
     },
     {
      "title": "Przepis na Swieta",
@@ -2793,55 +2698,6 @@
      "posterThumb": "data/posters/bf816545ac71f800.jpg"
     },
     {
-     "title": "Asterix - Het Koninkrijk Nubië",
-     "originalTitle": "Astérix – Le Royaume de Nubie",
-     "year": 2026,
-     "duration": 86,
-     "directors": [
-      "Alexandre Heboyan"
-     ],
-     "genres": [
-      "Animation",
-      "Famille"
-     ],
-     "releaseAt": "2026-12-02",
-     "url": "https://www.pathe.be/nl/films/asterix-het-koninkrijk-nubie-56997",
-     "poster": "https://media.pathe.be/movie/alex/HO00003831/poster/md/2/movie&uuid=9F22ADDE-13C0-46AF-BDEA-6B2DDD3C64E6",
-     "slug": "asterix-het-koninkrijk-nubie-56997",
-     "isNew": false,
-     "isComingSoon": false,
-     "specialEvent": false,
-     "allDays": [
-      "2026-12-13"
-     ],
-     "showtimes": [
-      {
-       "time": "2026-12-13 11:00",
-       "version": "nlbe",
-       "tags": [
-        "ATMOS",
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
-      {
-       "time": "2026-12-13 16:00",
-       "version": "nlbe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      }
-     ],
-     "posterThumb": "data/posters/689796e09772ff22.jpg"
-    },
-    {
      "title": "Le Faux Soir",
      "originalTitle": "Le Faux Soir",
      "year": 2026,
@@ -2890,6 +2746,43 @@
       }
      ],
      "posterThumb": "data/posters/1a55d75e3f5e6d67.jpg"
+    },
+    {
+     "title": "Asterix - Het Koninkrijk Nubië",
+     "originalTitle": "Astérix – Le Royaume de Nubie",
+     "year": 2026,
+     "duration": 86,
+     "directors": [
+      "Alexandre Heboyan"
+     ],
+     "genres": [
+      "Animation",
+      "Famille"
+     ],
+     "releaseAt": "2026-12-02",
+     "url": "https://www.pathe.be/nl/films/asterix-het-koninkrijk-nubie-56997",
+     "poster": "https://media.pathe.be/movie/alex/HO00003831/poster/md/2/movie&uuid=9F22ADDE-13C0-46AF-BDEA-6B2DDD3C64E6",
+     "slug": "asterix-het-koninkrijk-nubie-56997",
+     "isNew": false,
+     "isComingSoon": false,
+     "specialEvent": false,
+     "allDays": [
+      "2026-12-13"
+     ],
+     "showtimes": [
+      {
+       "time": "2026-12-13 16:00",
+       "version": "nlbe",
+       "tags": [
+        "DEFAULT",
+        "pmr",
+        "relaxseats"
+       ],
+       "status": "available",
+       "special": null
+      }
+     ],
+     "posterThumb": "data/posters/689796e09772ff22.jpg"
     },
     {
      "title": "Focker-in-Law",
@@ -3033,17 +2926,6 @@
      ],
      "showtimes": [
       {
-       "time": "2026-12-13 11:00",
-       "version": "nlbe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
-      {
        "time": "2026-12-13 13:45",
        "version": "nlbe",
        "tags": [
@@ -3164,18 +3046,6 @@
       "2026-12-15"
      ],
      "showtimes": [
-      {
-       "time": "2026-12-13 11:00",
-       "version": "vobe",
-       "tags": [
-        "ATMOS",
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
       {
        "time": "2026-12-13 13:45",
        "version": "vobe",
