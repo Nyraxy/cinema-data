@@ -1,13 +1,13 @@
 {
- "generatedAt": "2026-12-13T16:04:44.866Z",
+ "generatedAt": "2026-12-13T19:08:13.272Z",
  "status": {
   "cinemas": {
-   "pathe-sint-niklaas": "fresh: 40 films",
+   "pathe-sint-niklaas": "fresh: 39 films",
    "sphinx-gent": "fresh: 22 films",
    "studio-skoop-gent": "fresh: 16 films"
   },
-  "watchlist": "letterboxd: 1347",
-  "watched": "2080 films (1860 rated, 1211 liked); history from export + new watches added automatically",
+  "watchlist": "letterboxd: 1349",
+  "watched": "2081 films (1861 rated, 1212 liked); history from export + new watches added automatically",
   "errors": []
  },
  "cinemas": [
@@ -2277,22 +2277,10 @@
      "isComingSoon": false,
      "specialEvent": false,
      "allDays": [
-      "2026-12-13",
       "2026-12-14",
       "2026-12-15"
      ],
      "showtimes": [
-      {
-       "time": "2026-12-13 16:45",
-       "version": "vobe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
       {
        "time": "2026-12-14 20:00",
        "version": "vobe",
@@ -2400,44 +2388,6 @@
       }
      ],
      "posterThumb": "data/posters/007750e9e51956d3.jpg"
-    },
-    {
-     "title": "Przepis na Swieta",
-     "originalTitle": "Przepis na Swieta",
-     "year": 2026,
-     "duration": 110,
-     "directors": [
-      "Magdalena Nieć"
-     ],
-     "genres": [
-      "Comédie",
-      "Famille",
-      "Romance"
-     ],
-     "releaseAt": "2026-12-04",
-     "url": "https://www.pathe.be/nl/films/przepis-na-swieta-57108",
-     "poster": "https://media.pathe.be/movie/alex/HO00003859/poster/md/2/movie&uuid=9AFA548D-481B-45FA-9597-E3CFB24A4478",
-     "slug": "przepis-na-swieta-57108",
-     "isNew": false,
-     "isComingSoon": false,
-     "specialEvent": false,
-     "allDays": [
-      "2026-12-13"
-     ],
-     "showtimes": [
-      {
-       "time": "2026-12-13 17:30",
-       "version": "vobe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      }
-     ],
-     "posterThumb": "data/posters/8fb5bdb8a3a496b0.jpg"
     },
     {
      "title": "Violent Night 2",
@@ -2635,22 +2585,10 @@
      "isComingSoon": false,
      "specialEvent": false,
      "allDays": [
-      "2026-12-13",
       "2026-12-14",
       "2026-12-15"
      ],
      "showtimes": [
-      {
-       "time": "2026-12-13 19:15",
-       "version": "vobe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
       {
        "time": "2026-12-14 14:30",
        "version": "vobe",
@@ -2754,17 +2692,6 @@
      ],
      "showtimes": [
       {
-       "time": "2026-12-13 19:30",
-       "version": "vobe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
-      {
        "time": "2026-12-13 22:00",
        "version": "vobe",
        "tags": [
@@ -2843,18 +2770,6 @@
       "2026-12-15"
      ],
      "showtimes": [
-      {
-       "time": "2026-12-13 17:00",
-       "version": "vobe",
-       "tags": [
-        "ATMOS",
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
       {
        "time": "2026-12-13 20:15",
        "version": "vobe",
@@ -2983,22 +2898,10 @@
      "isComingSoon": false,
      "specialEvent": false,
      "allDays": [
-      "2026-12-13",
       "2026-12-14",
       "2026-12-15"
      ],
      "showtimes": [
-      {
-       "time": "2026-12-13 19:00",
-       "version": "nlbe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
       {
        "time": "2026-12-14 14:30",
        "version": "nlbe",
@@ -3124,22 +3027,10 @@
      "isComingSoon": false,
      "specialEvent": false,
      "allDays": [
-      "2026-12-13",
       "2026-12-14",
       "2026-12-15"
      ],
      "showtimes": [
-      {
-       "time": "2026-12-13 19:30",
-       "version": "vobe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
       {
        "time": "2026-12-14 14:45",
        "version": "vobe",
@@ -4456,6 +4347,18 @@
   "user": "Nyrax",
   "watchlist": [
    {
+    "slug": "bunker-2026-1",
+    "name": "Bunker (2026)"
+   },
+   {
+    "slug": "the-house-bunny",
+    "name": "The House Bunny (2008)"
+   },
+   {
+    "slug": "flight-of-the-navigator",
+    "name": "Flight of the Navigator (1986)"
+   },
+   {
     "slug": "wind-river-2017",
     "name": "Wind River (2017)"
    },
@@ -5594,10 +5497,6 @@
    {
     "slug": "thoroughbreds-2017",
     "name": "Thoroughbreds (2017)"
-   },
-   {
-    "slug": "the-incomer",
-    "name": "The Incomer (2026)"
    },
    {
     "slug": "the-lost-city-of-z",
@@ -22323,6 +22222,12 @@
     "name": "Klara and the Sun (2026)",
     "slug": "klara-and-the-sun",
     "rating": 3.5,
+    "liked": true
+   },
+   {
+    "name": "The Incomer (2026)",
+    "slug": "the-incomer",
+    "rating": 4,
     "liked": true
    }
   ]
