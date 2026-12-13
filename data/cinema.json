@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-13T10:29:04.019Z",
+ "generatedAt": "2026-12-13T13:16:54.348Z",
  "status": {
   "cinemas": {
-   "pathe-sint-niklaas": "fresh: 44 films",
+   "pathe-sint-niklaas": "fresh: 43 films",
    "sphinx-gent": "fresh: 22 films",
    "studio-skoop-gent": "fresh: 16 films"
   },
@@ -2364,17 +2364,6 @@
      ],
      "showtimes": [
       {
-       "time": "2026-12-13 13:15",
-       "version": "vobe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
-      {
        "time": "2026-12-13 16:45",
        "version": "vobe",
        "tags": [
@@ -2420,45 +2409,6 @@
       }
      ],
      "posterThumb": "data/posters/2cf01fb8f62ba238.jpg"
-    },
-    {
-     "title": "De Kat met de Hoed",
-     "originalTitle": "Le Chat chapeauté",
-     "year": 2026,
-     "duration": 107,
-     "directors": [
-      "Alessandro Carloni",
-      "Erica Rivinoja"
-     ],
-     "genres": [
-      "Animation",
-      "Aventure",
-      "Comédie"
-     ],
-     "releaseAt": "2026-12-09",
-     "url": "https://www.pathe.be/nl/films/de-kat-met-de-hoed-56378",
-     "poster": "https://media.pathe.be/movie/alex/HO00003773/poster/md/2/movie&uuid=8794B0D0-2922-4CBB-8D84-AA8CB0A92C57",
-     "slug": "de-kat-met-de-hoed-56378",
-     "isNew": true,
-     "isComingSoon": false,
-     "specialEvent": false,
-     "allDays": [
-      "2026-12-13"
-     ],
-     "showtimes": [
-      {
-       "time": "2026-12-13 13:30",
-       "version": "nlbe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      }
-     ],
-     "posterThumb": "data/posters/30eae661bef2da62.jpg"
     },
     {
      "title": "Fjord",
@@ -2926,17 +2876,6 @@
      ],
      "showtimes": [
       {
-       "time": "2026-12-13 13:45",
-       "version": "nlbe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
-      {
        "time": "2026-12-13 14:15",
        "version": "nlbe",
        "tags": [
@@ -3046,18 +2985,6 @@
       "2026-12-15"
      ],
      "showtimes": [
-      {
-       "time": "2026-12-13 13:45",
-       "version": "vobe",
-       "tags": [
-        "ATMOS",
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
       {
        "time": "2026-12-13 17:00",
        "version": "vobe",
@@ -3203,17 +3130,6 @@
       "2026-12-15"
      ],
      "showtimes": [
-      {
-       "time": "2026-12-13 13:45",
-       "version": "nlbe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
       {
        "time": "2026-12-13 19:00",
        "version": "nlbe",
