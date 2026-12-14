@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-14T08:16:47.465Z",
+ "generatedAt": "2026-12-14T10:55:10.762Z",
  "status": {
   "cinemas": {
    "pathe-sint-niklaas": "fresh: 38 films",
@@ -2513,11 +2513,23 @@
      "isComingSoon": false,
      "specialEvent": false,
      "allDays": [
-      "2026-12-14"
+      "2026-12-14",
+      "2026-12-15"
      ],
      "showtimes": [
       {
        "time": "2026-12-14 20:15",
+       "version": "vobe",
+       "tags": [
+        "DEFAULT",
+        "pmr",
+        "relaxseats"
+       ],
+       "status": "available",
+       "special": null
+      },
+      {
+       "time": "2026-12-15 14:00",
        "version": "vobe",
        "tags": [
         "DEFAULT",
@@ -5287,8 +5299,8 @@
     "name": "Bonnie and Clyde (1967)"
    },
    {
-    "slug": "she-gets-it-from-me-1",
-    "name": "She Gets It from Me"
+    "slug": "she-gets-it-from-me-2027",
+    "name": "She Gets It from Me (2027)"
    },
    {
     "slug": "oldboy",
