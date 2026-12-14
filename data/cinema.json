@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-14T19:06:49.822Z",
+ "generatedAt": "2026-12-14T19:26:32.267Z",
  "status": {
   "cinemas": {
-   "pathe-sint-niklaas": "fresh: 42 films",
+   "pathe-sint-niklaas": "fresh: 41 films",
    "sphinx-gent": "fresh: 28 films",
    "studio-skoop-gent": "fresh: 22 films"
   },
@@ -3126,7 +3126,6 @@
      "isComingSoon": false,
      "specialEvent": false,
      "allDays": [
-      "2026-12-14",
       "2026-12-15",
       "2026-12-16",
       "2026-12-17",
@@ -3136,17 +3135,6 @@
       "2026-12-22"
      ],
      "showtimes": [
-      {
-       "time": "2026-12-14 20:00",
-       "version": "vobe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
       {
        "time": "2026-12-15 17:00",
        "version": "vobe",
@@ -3237,42 +3225,6 @@
       }
      ],
      "posterThumb": "data/posters/2cf01fb8f62ba238.jpg"
-    },
-    {
-     "title": "Fjord",
-     "originalTitle": "Fjord",
-     "year": 2026,
-     "duration": 146,
-     "directors": [
-      "Cristian Mungiu"
-     ],
-     "genres": [
-      "Drame"
-     ],
-     "releaseAt": "2026-12-09",
-     "url": "https://www.pathe.be/nl/films/fjord-57007",
-     "poster": "https://media.pathe.be/movie/alex/HO00003841/poster/md/2/movie&uuid=5EB5D266-E860-40A0-9DC1-BF87309869EA",
-     "slug": "fjord-57007",
-     "isNew": true,
-     "isComingSoon": false,
-     "specialEvent": false,
-     "allDays": [
-      "2026-12-14"
-     ],
-     "showtimes": [
-      {
-       "time": "2026-12-14 20:00",
-       "version": "vobe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      }
-     ],
-     "posterThumb": "data/posters/180d30de0452438c.jpg"
     },
     {
      "title": "Siniclub: Fjord",
