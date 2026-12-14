@@ -1,10 +1,10 @@
 {
- "generatedAt": "2026-12-14T14:00:30.867Z",
+ "generatedAt": "2026-12-14T16:40:15.955Z",
  "status": {
   "cinemas": {
-   "pathe-sint-niklaas": "fresh: 37 films",
-   "sphinx-gent": "fresh: 16 films",
-   "studio-skoop-gent": "fresh: 15 films"
+   "pathe-sint-niklaas": "fresh: 42 films",
+   "sphinx-gent": "fresh: 28 films",
+   "studio-skoop-gent": "fresh: 22 films"
   },
   "watchlist": "letterboxd: 1349",
   "watched": "2081 films (1861 rated, 1212 liked); history from export + new watches added automatically",
@@ -301,7 +301,7 @@
      ],
      "releaseAt": "2027-01-20",
      "url": "https://www.pathe.be/nl/films/terror-night-river-57270",
-     "poster": "https://media.pathe.be/movie/alex/HO00003879/poster/md/2/movie&uuid=0B100EFA-4A43-4657-A876-7F8094CF19FB",
+     "poster": "https://media.pathe.be/movie/alex/HO00003879/poster/md/3/movie&uuid=E642F98E-FF15-48DD-979B-DC9CD87EB229",
      "slug": "terror-night-river-57270",
      "isNew": false,
      "isComingSoon": true,
@@ -322,7 +322,7 @@
        "special": null
       }
      ],
-     "posterThumb": "data/posters/c0bf1a9367e44ed2.jpg"
+     "posterThumb": "data/posters/8b277ebff6236641.jpg"
     },
     {
      "title": "Avant-première: Jonah Was Here",
@@ -611,7 +611,7 @@
      ],
      "releaseAt": "2027-01-03",
      "url": "https://www.pathe.be/nl/films/violetta-villas-57208",
-     "poster": "https://media.pathe.be/movie/alex/HO00003876/poster/md/1/movie&uuid=759C1C0B-E397-4E5F-AE3A-A26C2986EAE5",
+     "poster": "https://media.pathe.be/movie/alex/HO00003876/poster/md/2/movie&uuid=EDC70972-4FC8-4B3F-B92F-8EAEA536819D",
      "slug": "violetta-villas-57208",
      "isNew": false,
      "isComingSoon": true,
@@ -644,7 +644,7 @@
        "special": null
       }
      ],
-     "posterThumb": "data/posters/0c83fc121cac2ea8.jpg"
+     "posterThumb": "data/posters/497e374a00a7b3fd.jpg"
     },
     {
      "title": "The Greatest Showman",
@@ -1021,6 +1021,97 @@
      "posterThumb": "data/posters/be879986afe95027.jpg"
     },
     {
+     "title": "The Angry Birds Movie 3",
+     "originalTitle": "Angry Birds : La grande envolée",
+     "year": 2026,
+     "duration": 98,
+     "directors": [
+      "John Rice"
+     ],
+     "genres": [
+      "Action",
+      "Animation",
+      "Comédie"
+     ],
+     "releaseAt": "2026-12-23",
+     "url": "https://www.pathe.be/nl/films/the-angry-birds-movie-3-57166",
+     "poster": "https://media.pathe.be/movie/alex/HO00003869/poster/md/2/movie&uuid=F7AD55CB-2BBD-4EDC-9B98-3D783805542D",
+     "slug": "the-angry-birds-movie-3-57166",
+     "isNew": false,
+     "isComingSoon": true,
+     "specialEvent": false,
+     "allDays": [
+      "2026-12-18",
+      "2026-12-19",
+      "2026-12-20",
+      "2026-12-21",
+      "2026-12-22"
+     ],
+     "showtimes": [
+      {
+       "time": "2026-12-18 13:40",
+       "version": "nlbe",
+       "tags": [
+        "DEFAULT",
+        "pmr",
+        "relaxseats",
+        "AVP"
+       ],
+       "status": "available",
+       "special": "Voorpremière"
+      },
+      {
+       "time": "2026-12-19 13:45",
+       "version": "nlbe",
+       "tags": [
+        "DEFAULT",
+        "pmr",
+        "relaxseats",
+        "AVP"
+       ],
+       "status": "available",
+       "special": "Voorpremière"
+      },
+      {
+       "time": "2026-12-20 13:45",
+       "version": "nlbe",
+       "tags": [
+        "DEFAULT",
+        "pmr",
+        "relaxseats",
+        "AVP"
+       ],
+       "status": "available",
+       "special": "Voorpremière"
+      },
+      {
+       "time": "2026-12-21 13:45",
+       "version": "nlbe",
+       "tags": [
+        "DEFAULT",
+        "pmr",
+        "relaxseats",
+        "AVP"
+       ],
+       "status": "available",
+       "special": "Voorpremière"
+      },
+      {
+       "time": "2026-12-22 13:45",
+       "version": "nlbe",
+       "tags": [
+        "DEFAULT",
+        "pmr",
+        "relaxseats",
+        "AVP"
+       ],
+       "status": "available",
+       "special": "Voorpremière"
+      }
+     ],
+     "posterThumb": "data/posters/f0a5261b7ee2e031.jpg"
+    },
+    {
      "title": "Cine Seniors: Heysel 85",
      "originalTitle": "Cine Seniors : Heysel 85",
      "year": 2026,
@@ -1058,6 +1149,169 @@
      "posterThumb": "data/posters/8d2ea4e518e1efd9.jpg"
     },
     {
+     "title": "AUWCH de film",
+     "originalTitle": "AUWCH de film",
+     "year": 2026,
+     "duration": 97,
+     "directors": [
+      "Geoffrey Enthoven"
+     ],
+     "genres": [
+      "Comédie"
+     ],
+     "releaseAt": "2026-12-16",
+     "url": "https://www.pathe.be/nl/films/auwch-de-film-57190",
+     "poster": "https://media.pathe.be/movie/alex/HO00003873/poster/md/4/movie&uuid=144E29D0-EF03-4272-864E-79718854D172",
+     "slug": "auwch-de-film-57190",
+     "isNew": false,
+     "isComingSoon": true,
+     "specialEvent": false,
+     "allDays": [
+      "2026-12-16",
+      "2026-12-17",
+      "2026-12-18",
+      "2026-12-19",
+      "2026-12-20",
+      "2026-12-21",
+      "2026-12-22"
+     ],
+     "showtimes": [
+      {
+       "time": "2026-12-16 10:30",
+       "version": "nlbe",
+       "tags": [
+        "DEFAULT",
+        "pmr",
+        "relaxseats"
+       ],
+       "status": "available",
+       "special": null
+      },
+      {
+       "time": "2026-12-16 13:40",
+       "version": "nlbe",
+       "tags": [
+        "DEFAULT",
+        "pmr",
+        "relaxseats"
+       ],
+       "status": "available",
+       "special": null
+      },
+      {
+       "time": "2026-12-16 19:30",
+       "version": "nlbe",
+       "tags": [
+        "DEFAULT",
+        "pmr",
+        "relaxseats"
+       ],
+       "status": "available",
+       "special": null
+      },
+      {
+       "time": "2026-12-17 13:45",
+       "version": "nlbe",
+       "tags": [
+        "DEFAULT",
+        "pmr",
+        "relaxseats"
+       ],
+       "status": "available",
+       "special": null
+      },
+      {
+       "time": "2026-12-17 19:30",
+       "version": "nlbe",
+       "tags": [
+        "DEFAULT",
+        "pmr",
+        "relaxseats"
+       ],
+       "status": "available",
+       "special": null
+      },
+      {
+       "time": "2026-12-18 19:30",
+       "version": "nlbe",
+       "tags": [
+        "DEFAULT",
+        "pmr",
+        "relaxseats"
+       ],
+       "status": "available",
+       "special": null
+      },
+      {
+       "time": "2026-12-19 19:30",
+       "version": "nlbe",
+       "tags": [
+        "DEFAULT",
+        "pmr",
+        "relaxseats"
+       ],
+       "status": "available",
+       "special": null
+      },
+      {
+       "time": "2026-12-19 22:30",
+       "version": "nlbe",
+       "tags": [
+        "DEFAULT",
+        "pmr",
+        "relaxseats"
+       ],
+       "status": "available",
+       "special": null
+      },
+      {
+       "time": "2026-12-20 19:30",
+       "version": "nlbe",
+       "tags": [
+        "DEFAULT",
+        "pmr",
+        "relaxseats"
+       ],
+       "status": "available",
+       "special": null
+      },
+      {
+       "time": "2026-12-21 19:30",
+       "version": "nlbe",
+       "tags": [
+        "DEFAULT",
+        "pmr",
+        "relaxseats"
+       ],
+       "status": "available",
+       "special": null
+      },
+      {
+       "time": "2026-12-21 22:30",
+       "version": "nlbe",
+       "tags": [
+        "DEFAULT",
+        "pmr",
+        "relaxseats"
+       ],
+       "status": "available",
+       "special": null
+      },
+      {
+       "time": "2026-12-22 19:30",
+       "version": "nlbe",
+       "tags": [
+        "DEFAULT",
+        "pmr",
+        "relaxseats"
+       ],
+       "status": "available",
+       "special": null
+      }
+     ],
+     "posterThumb": "data/posters/a0878c2725a24005.jpg"
+    },
+    {
      "title": "Avengers : Doomsday",
      "originalTitle": "Avengers : Doomsday",
      "year": 2026,
@@ -1088,6 +1342,17 @@
      ],
      "showtimes": [
       {
+       "time": "2026-12-16 10:30",
+       "version": "vobe",
+       "tags": [
+        "DEFAULT",
+        "pmr",
+        "relaxseats"
+       ],
+       "status": "available",
+       "special": null
+      },
+      {
        "time": "2026-12-16 13:15",
        "version": "vobe",
        "tags": [
@@ -1104,6 +1369,17 @@
        "version": "vobe",
        "tags": [
         "3d",
+        "DEFAULT",
+        "pmr",
+        "relaxseats"
+       ],
+       "status": "available",
+       "special": null
+      },
+      {
+       "time": "2026-12-16 15:50",
+       "version": "vobe",
+       "tags": [
         "DEFAULT",
         "pmr",
         "relaxseats"
@@ -1147,6 +1423,17 @@
        "special": null
       },
       {
+       "time": "2026-12-16 19:00",
+       "version": "vobe",
+       "tags": [
+        "DEFAULT",
+        "pmr",
+        "relaxseats"
+       ],
+       "status": "available",
+       "special": null
+      },
+      {
        "time": "2026-12-16 20:15",
        "version": "vobe",
        "tags": [
@@ -1171,6 +1458,28 @@
       },
       {
        "time": "2026-12-16 21:45",
+       "version": "vobe",
+       "tags": [
+        "DEFAULT",
+        "pmr",
+        "relaxseats"
+       ],
+       "status": "available",
+       "special": null
+      },
+      {
+       "time": "2026-12-16 22:00",
+       "version": "vobe",
+       "tags": [
+        "DEFAULT",
+        "pmr",
+        "relaxseats"
+       ],
+       "status": "available",
+       "special": null
+      },
+      {
+       "time": "2026-12-17 10:30",
        "version": "vobe",
        "tags": [
         "DEFAULT",
@@ -1228,6 +1537,17 @@
        "special": null
       },
       {
+       "time": "2026-12-17 18:30",
+       "version": "vobe",
+       "tags": [
+        "DEFAULT",
+        "pmr",
+        "relaxseats"
+       ],
+       "status": "available",
+       "special": null
+      },
+      {
        "time": "2026-12-17 20:15",
        "version": "vobe",
        "tags": [
@@ -1240,6 +1560,39 @@
       },
       {
        "time": "2026-12-17 21:00",
+       "version": "vobe",
+       "tags": [
+        "DEFAULT",
+        "pmr",
+        "relaxseats"
+       ],
+       "status": "available",
+       "special": null
+      },
+      {
+       "time": "2026-12-17 21:45",
+       "version": "vobe",
+       "tags": [
+        "DEFAULT",
+        "pmr",
+        "relaxseats"
+       ],
+       "status": "available",
+       "special": null
+      },
+      {
+       "time": "2026-12-17 22:00",
+       "version": "vobe",
+       "tags": [
+        "DEFAULT",
+        "pmr",
+        "relaxseats"
+       ],
+       "status": "available",
+       "special": null
+      },
+      {
+       "time": "2026-12-18 10:30",
        "version": "vobe",
        "tags": [
         "DEFAULT",
@@ -1274,6 +1627,17 @@
        "special": null
       },
       {
+       "time": "2026-12-18 15:50",
+       "version": "vobe",
+       "tags": [
+        "DEFAULT",
+        "pmr",
+        "relaxseats"
+       ],
+       "status": "available",
+       "special": null
+      },
+      {
        "time": "2026-12-18 16:45",
        "version": "vobe",
        "tags": [
@@ -1299,6 +1663,17 @@
       },
       {
        "time": "2026-12-18 18:30",
+       "version": "vobe",
+       "tags": [
+        "DEFAULT",
+        "pmr",
+        "relaxseats"
+       ],
+       "status": "available",
+       "special": null
+      },
+      {
+       "time": "2026-12-18 19:00",
        "version": "vobe",
        "tags": [
         "DEFAULT",
@@ -1343,6 +1718,28 @@
        "special": null
       },
       {
+       "time": "2026-12-18 22:00",
+       "version": "vobe",
+       "tags": [
+        "DEFAULT",
+        "pmr",
+        "relaxseats"
+       ],
+       "status": "available",
+       "special": null
+      },
+      {
+       "time": "2026-12-19 10:30",
+       "version": "vobe",
+       "tags": [
+        "DEFAULT",
+        "pmr",
+        "relaxseats"
+       ],
+       "status": "available",
+       "special": null
+      },
+      {
        "time": "2026-12-19 13:15",
        "version": "vobe",
        "tags": [
@@ -1359,6 +1756,17 @@
        "version": "vobe",
        "tags": [
         "3d",
+        "DEFAULT",
+        "pmr",
+        "relaxseats"
+       ],
+       "status": "available",
+       "special": null
+      },
+      {
+       "time": "2026-12-19 16:15",
+       "version": "vobe",
+       "tags": [
         "DEFAULT",
         "pmr",
         "relaxseats"
@@ -1391,6 +1799,17 @@
        "special": null
       },
       {
+       "time": "2026-12-19 18:30",
+       "version": "vobe",
+       "tags": [
+        "DEFAULT",
+        "pmr",
+        "relaxseats"
+       ],
+       "status": "available",
+       "special": null
+      },
+      {
        "time": "2026-12-19 20:15",
        "version": "vobe",
        "tags": [
@@ -1404,6 +1823,39 @@
       },
       {
        "time": "2026-12-19 21:00",
+       "version": "vobe",
+       "tags": [
+        "DEFAULT",
+        "pmr",
+        "relaxseats"
+       ],
+       "status": "available",
+       "special": null
+      },
+      {
+       "time": "2026-12-19 21:45",
+       "version": "vobe",
+       "tags": [
+        "DEFAULT",
+        "pmr",
+        "relaxseats"
+       ],
+       "status": "available",
+       "special": null
+      },
+      {
+       "time": "2026-12-19 22:00",
+       "version": "vobe",
+       "tags": [
+        "DEFAULT",
+        "pmr",
+        "relaxseats"
+       ],
+       "status": "available",
+       "special": null
+      },
+      {
+       "time": "2026-12-20 10:30",
        "version": "vobe",
        "tags": [
         "DEFAULT",
@@ -1438,6 +1890,17 @@
        "special": null
       },
       {
+       "time": "2026-12-20 16:15",
+       "version": "vobe",
+       "tags": [
+        "DEFAULT",
+        "pmr",
+        "relaxseats"
+       ],
+       "status": "available",
+       "special": null
+      },
+      {
        "time": "2026-12-20 16:45",
        "version": "vobe",
        "tags": [
@@ -1462,6 +1925,17 @@
        "special": null
       },
       {
+       "time": "2026-12-20 18:30",
+       "version": "vobe",
+       "tags": [
+        "DEFAULT",
+        "pmr",
+        "relaxseats"
+       ],
+       "status": "available",
+       "special": null
+      },
+      {
        "time": "2026-12-20 20:15",
        "version": "vobe",
        "tags": [
@@ -1474,7 +1948,40 @@
        "special": null
       },
       {
+       "time": "2026-12-20 20:30",
+       "version": "vobe",
+       "tags": [
+        "DEFAULT",
+        "pmr",
+        "relaxseats"
+       ],
+       "status": "available",
+       "special": null
+      },
+      {
        "time": "2026-12-20 21:00",
+       "version": "vobe",
+       "tags": [
+        "DEFAULT",
+        "pmr",
+        "relaxseats"
+       ],
+       "status": "available",
+       "special": null
+      },
+      {
+       "time": "2026-12-20 21:45",
+       "version": "vobe",
+       "tags": [
+        "DEFAULT",
+        "pmr",
+        "relaxseats"
+       ],
+       "status": "available",
+       "special": null
+      },
+      {
+       "time": "2026-12-21 10:30",
        "version": "vobe",
        "tags": [
         "DEFAULT",
@@ -1509,6 +2016,17 @@
        "special": null
       },
       {
+       "time": "2026-12-21 16:15",
+       "version": "vobe",
+       "tags": [
+        "DEFAULT",
+        "pmr",
+        "relaxseats"
+       ],
+       "status": "available",
+       "special": null
+      },
+      {
        "time": "2026-12-21 16:45",
        "version": "vobe",
        "tags": [
@@ -1533,6 +2051,17 @@
        "special": null
       },
       {
+       "time": "2026-12-21 18:30",
+       "version": "vobe",
+       "tags": [
+        "DEFAULT",
+        "pmr",
+        "relaxseats"
+       ],
+       "status": "available",
+       "special": null
+      },
+      {
        "time": "2026-12-21 20:15",
        "version": "vobe",
        "tags": [
@@ -1546,6 +2075,39 @@
       },
       {
        "time": "2026-12-21 21:00",
+       "version": "vobe",
+       "tags": [
+        "DEFAULT",
+        "pmr",
+        "relaxseats"
+       ],
+       "status": "available",
+       "special": null
+      },
+      {
+       "time": "2026-12-21 21:45",
+       "version": "vobe",
+       "tags": [
+        "DEFAULT",
+        "pmr",
+        "relaxseats"
+       ],
+       "status": "available",
+       "special": null
+      },
+      {
+       "time": "2026-12-21 22:00",
+       "version": "vobe",
+       "tags": [
+        "DEFAULT",
+        "pmr",
+        "relaxseats"
+       ],
+       "status": "available",
+       "special": null
+      },
+      {
+       "time": "2026-12-22 10:30",
        "version": "vobe",
        "tags": [
         "DEFAULT",
@@ -1580,6 +2142,17 @@
        "special": null
       },
       {
+       "time": "2026-12-22 16:15",
+       "version": "vobe",
+       "tags": [
+        "DEFAULT",
+        "pmr",
+        "relaxseats"
+       ],
+       "status": "available",
+       "special": null
+      },
+      {
        "time": "2026-12-22 16:45",
        "version": "vobe",
        "tags": [
@@ -1604,6 +2177,17 @@
        "special": null
       },
       {
+       "time": "2026-12-22 18:30",
+       "version": "vobe",
+       "tags": [
+        "DEFAULT",
+        "pmr",
+        "relaxseats"
+       ],
+       "status": "available",
+       "special": null
+      },
+      {
        "time": "2026-12-22 20:15",
        "version": "vobe",
        "tags": [
@@ -1617,6 +2201,28 @@
       },
       {
        "time": "2026-12-22 21:00",
+       "version": "vobe",
+       "tags": [
+        "DEFAULT",
+        "pmr",
+        "relaxseats"
+       ],
+       "status": "available",
+       "special": null
+      },
+      {
+       "time": "2026-12-22 21:45",
+       "version": "vobe",
+       "tags": [
+        "DEFAULT",
+        "pmr",
+        "relaxseats"
+       ],
+       "status": "available",
+       "special": null
+      },
+      {
+       "time": "2026-12-22 22:00",
        "version": "vobe",
        "tags": [
         "DEFAULT",
@@ -1660,6 +2266,17 @@
      ],
      "showtimes": [
       {
+       "time": "2026-12-16 10:30",
+       "version": "vobe",
+       "tags": [
+        "DEFAULT",
+        "pmr",
+        "relaxseats"
+       ],
+       "status": "available",
+       "special": null
+      },
+      {
        "time": "2026-12-16 13:15",
        "version": "vobe",
        "tags": [
@@ -1683,6 +2300,17 @@
       },
       {
        "time": "2026-12-16 19:45",
+       "version": "vobe",
+       "tags": [
+        "DEFAULT",
+        "pmr",
+        "relaxseats"
+       ],
+       "status": "available",
+       "special": null
+      },
+      {
+       "time": "2026-12-16 22:05",
        "version": "vobe",
        "tags": [
         "DEFAULT",
@@ -1726,6 +2354,28 @@
        "special": null
       },
       {
+       "time": "2026-12-17 22:00",
+       "version": "vobe",
+       "tags": [
+        "DEFAULT",
+        "pmr",
+        "relaxseats"
+       ],
+       "status": "available",
+       "special": null
+      },
+      {
+       "time": "2026-12-18 10:30",
+       "version": "vobe",
+       "tags": [
+        "DEFAULT",
+        "pmr",
+        "relaxseats"
+       ],
+       "status": "available",
+       "special": null
+      },
+      {
        "time": "2026-12-18 13:15",
        "version": "vobe",
        "tags": [
@@ -1749,6 +2399,28 @@
       },
       {
        "time": "2026-12-18 19:45",
+       "version": "vobe",
+       "tags": [
+        "DEFAULT",
+        "pmr",
+        "relaxseats"
+       ],
+       "status": "available",
+       "special": null
+      },
+      {
+       "time": "2026-12-18 22:05",
+       "version": "vobe",
+       "tags": [
+        "DEFAULT",
+        "pmr",
+        "relaxseats"
+       ],
+       "status": "available",
+       "special": null
+      },
+      {
+       "time": "2026-12-19 10:30",
        "version": "vobe",
        "tags": [
         "DEFAULT",
@@ -1792,6 +2464,28 @@
        "special": null
       },
       {
+       "time": "2026-12-19 22:00",
+       "version": "vobe",
+       "tags": [
+        "DEFAULT",
+        "pmr",
+        "relaxseats"
+       ],
+       "status": "available",
+       "special": null
+      },
+      {
+       "time": "2026-12-20 10:30",
+       "version": "vobe",
+       "tags": [
+        "DEFAULT",
+        "pmr",
+        "relaxseats"
+       ],
+       "status": "available",
+       "special": null
+      },
+      {
        "time": "2026-12-20 13:15",
        "version": "vobe",
        "tags": [
@@ -1815,6 +2509,28 @@
       },
       {
        "time": "2026-12-20 19:45",
+       "version": "vobe",
+       "tags": [
+        "DEFAULT",
+        "pmr",
+        "relaxseats"
+       ],
+       "status": "available",
+       "special": null
+      },
+      {
+       "time": "2026-12-20 22:00",
+       "version": "vobe",
+       "tags": [
+        "DEFAULT",
+        "pmr",
+        "relaxseats"
+       ],
+       "status": "available",
+       "special": null
+      },
+      {
+       "time": "2026-12-21 10:30",
        "version": "vobe",
        "tags": [
         "DEFAULT",
@@ -1858,6 +2574,28 @@
        "special": null
       },
       {
+       "time": "2026-12-21 22:00",
+       "version": "vobe",
+       "tags": [
+        "DEFAULT",
+        "pmr",
+        "relaxseats"
+       ],
+       "status": "available",
+       "special": null
+      },
+      {
+       "time": "2026-12-22 10:30",
+       "version": "vobe",
+       "tags": [
+        "DEFAULT",
+        "pmr",
+        "relaxseats"
+       ],
+       "status": "available",
+       "special": null
+      },
+      {
        "time": "2026-12-22 13:15",
        "version": "vobe",
        "tags": [
@@ -1881,6 +2619,17 @@
       },
       {
        "time": "2026-12-22 19:45",
+       "version": "vobe",
+       "tags": [
+        "DEFAULT",
+        "pmr",
+        "relaxseats"
+       ],
+       "status": "available",
+       "special": null
+      },
+      {
+       "time": "2026-12-22 22:00",
        "version": "vobe",
        "tags": [
         "DEFAULT",
@@ -1951,10 +2700,38 @@
      "isComingSoon": true,
      "specialEvent": false,
      "allDays": [
+      "2026-12-16",
+      "2026-12-17",
       "2026-12-19",
-      "2026-12-20"
+      "2026-12-20",
+      "2026-12-21",
+      "2026-12-22"
      ],
      "showtimes": [
+      {
+       "time": "2026-12-16 10:45",
+       "version": "nlbe",
+       "tags": [
+        "ATMOS",
+        "DEFAULT",
+        "pmr",
+        "relaxseats"
+       ],
+       "status": "available",
+       "special": null
+      },
+      {
+       "time": "2026-12-17 10:45",
+       "version": "nlbe",
+       "tags": [
+        "ATMOS",
+        "DEFAULT",
+        "pmr",
+        "relaxseats"
+       ],
+       "status": "available",
+       "special": null
+      },
       {
        "time": "2026-12-19 11:00",
        "version": "nlbe",
@@ -1976,9 +2753,207 @@
        ],
        "status": "available",
        "special": null
+      },
+      {
+       "time": "2026-12-21 11:00",
+       "version": "nlbe",
+       "tags": [
+        "DEFAULT",
+        "pmr",
+        "relaxseats"
+       ],
+       "status": "available",
+       "special": null
+      },
+      {
+       "time": "2026-12-22 11:00",
+       "version": "nlbe",
+       "tags": [
+        "DEFAULT",
+        "pmr",
+        "relaxseats"
+       ],
+       "status": "available",
+       "special": null
       }
      ],
      "posterThumb": "data/posters/ce4ee7392d5670db.jpg"
+    },
+    {
+     "title": "Missie Muizenjacht",
+     "originalTitle": "Panique à Noël",
+     "year": 2026,
+     "duration": 80,
+     "directors": [
+      "Henrik Martin Dahlsbakken"
+     ],
+     "genres": [
+      "Animation",
+      "Comédie",
+      "Famille"
+     ],
+     "releaseAt": "2026-12-16",
+     "url": "https://www.pathe.be/nl/films/missie-muizenjacht-57017",
+     "poster": "https://media.pathe.be/movie/alex/HO00003847/poster/md/2/movie&uuid=283E22B8-AFC7-4DC5-81D8-3E3C0D78FC9F",
+     "slug": "missie-muizenjacht-57017",
+     "isNew": false,
+     "isComingSoon": true,
+     "specialEvent": false,
+     "allDays": [
+      "2026-12-16",
+      "2026-12-17",
+      "2026-12-18",
+      "2026-12-19",
+      "2026-12-20",
+      "2026-12-21",
+      "2026-12-22"
+     ],
+     "showtimes": [
+      {
+       "time": "2026-12-16 10:45",
+       "version": "nlbe",
+       "tags": [
+        "DEFAULT",
+        "pmr",
+        "relaxseats"
+       ],
+       "status": "available",
+       "special": null
+      },
+      {
+       "time": "2026-12-16 14:15",
+       "version": "nlbe",
+       "tags": [
+        "DEFAULT",
+        "pmr",
+        "relaxseats"
+       ],
+       "status": "available",
+       "special": null
+      },
+      {
+       "time": "2026-12-17 10:45",
+       "version": "nlbe",
+       "tags": [
+        "DEFAULT",
+        "pmr",
+        "relaxseats"
+       ],
+       "status": "available",
+       "special": null
+      },
+      {
+       "time": "2026-12-18 10:45",
+       "version": "nlbe",
+       "tags": [
+        "DEFAULT",
+        "pmr",
+        "relaxseats"
+       ],
+       "status": "available",
+       "special": null
+      },
+      {
+       "time": "2026-12-19 10:45",
+       "version": "nlbe",
+       "tags": [
+        "DEFAULT",
+        "pmr",
+        "relaxseats"
+       ],
+       "status": "available",
+       "special": null
+      },
+      {
+       "time": "2026-12-19 14:15",
+       "version": "nlbe",
+       "tags": [
+        "DEFAULT",
+        "pmr",
+        "relaxseats"
+       ],
+       "status": "available",
+       "special": null
+      },
+      {
+       "time": "2026-12-20 10:45",
+       "version": "nlbe",
+       "tags": [
+        "DEFAULT",
+        "pmr",
+        "relaxseats"
+       ],
+       "status": "available",
+       "special": null
+      },
+      {
+       "time": "2026-12-20 13:30",
+       "version": "nlbe",
+       "tags": [
+        "DEFAULT",
+        "pmr",
+        "relaxseats"
+       ],
+       "status": "available",
+       "special": null
+      },
+      {
+       "time": "2026-12-20 15:30",
+       "version": "nlbe",
+       "tags": [
+        "DEFAULT",
+        "pmr",
+        "relaxseats"
+       ],
+       "status": "available",
+       "special": null
+      },
+      {
+       "time": "2026-12-21 10:45",
+       "version": "nlbe",
+       "tags": [
+        "DEFAULT",
+        "pmr",
+        "relaxseats"
+       ],
+       "status": "available",
+       "special": null
+      },
+      {
+       "time": "2026-12-21 14:15",
+       "version": "nlbe",
+       "tags": [
+        "DEFAULT",
+        "pmr",
+        "relaxseats"
+       ],
+       "status": "available",
+       "special": null
+      },
+      {
+       "time": "2026-12-22 10:45",
+       "version": "nlbe",
+       "tags": [
+        "DEFAULT",
+        "pmr",
+        "relaxseats"
+       ],
+       "status": "available",
+       "special": null
+      },
+      {
+       "time": "2026-12-22 14:15",
+       "version": "nlbe",
+       "tags": [
+        "DEFAULT",
+        "pmr",
+        "relaxseats"
+       ],
+       "status": "available",
+       "special": null
+      }
+     ],
+     "posterThumb": "data/posters/d8d60b70884b5113.jpg"
     },
     {
      "title": "Fan Event : Avengers : Doomsday",
@@ -2091,21 +3066,9 @@
      "isComingSoon": false,
      "specialEvent": false,
      "allDays": [
-      "2026-12-14",
       "2026-12-15"
      ],
      "showtimes": [
-      {
-       "time": "2026-12-14 17:15",
-       "version": "vobe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
       {
        "time": "2026-12-15 14:15",
        "version": "vobe",
@@ -2164,7 +3127,13 @@
      "specialEvent": false,
      "allDays": [
       "2026-12-14",
-      "2026-12-15"
+      "2026-12-15",
+      "2026-12-16",
+      "2026-12-17",
+      "2026-12-18",
+      "2026-12-19",
+      "2026-12-21",
+      "2026-12-22"
      ],
      "showtimes": [
       {
@@ -2191,6 +3160,72 @@
       },
       {
        "time": "2026-12-15 20:00",
+       "version": "vobe",
+       "tags": [
+        "DEFAULT",
+        "pmr",
+        "relaxseats"
+       ],
+       "status": "available",
+       "special": null
+      },
+      {
+       "time": "2026-12-16 16:30",
+       "version": "vobe",
+       "tags": [
+        "DEFAULT",
+        "pmr",
+        "relaxseats"
+       ],
+       "status": "available",
+       "special": null
+      },
+      {
+       "time": "2026-12-17 16:30",
+       "version": "vobe",
+       "tags": [
+        "DEFAULT",
+        "pmr",
+        "relaxseats"
+       ],
+       "status": "available",
+       "special": null
+      },
+      {
+       "time": "2026-12-18 16:30",
+       "version": "vobe",
+       "tags": [
+        "DEFAULT",
+        "pmr",
+        "relaxseats"
+       ],
+       "status": "available",
+       "special": null
+      },
+      {
+       "time": "2026-12-19 16:30",
+       "version": "vobe",
+       "tags": [
+        "DEFAULT",
+        "pmr",
+        "relaxseats"
+       ],
+       "status": "available",
+       "special": null
+      },
+      {
+       "time": "2026-12-21 16:30",
+       "version": "vobe",
+       "tags": [
+        "DEFAULT",
+        "pmr",
+        "relaxseats"
+       ],
+       "status": "available",
+       "special": null
+      },
+      {
+       "time": "2026-12-22 16:30",
        "version": "vobe",
        "tags": [
         "DEFAULT",
@@ -2276,6 +3311,141 @@
      "posterThumb": "data/posters/007750e9e51956d3.jpg"
     },
     {
+     "title": "De Kat met de Hoed",
+     "originalTitle": "Le Chat chapeauté",
+     "year": 2026,
+     "duration": 107,
+     "directors": [
+      "Alessandro Carloni",
+      "Erica Rivinoja"
+     ],
+     "genres": [
+      "Animation",
+      "Aventure",
+      "Comédie"
+     ],
+     "releaseAt": "2026-12-09",
+     "url": "https://www.pathe.be/nl/films/de-kat-met-de-hoed-56378",
+     "poster": "https://media.pathe.be/movie/alex/HO00003773/poster/md/2/movie&uuid=8794B0D0-2922-4CBB-8D84-AA8CB0A92C57",
+     "slug": "de-kat-met-de-hoed-56378",
+     "isNew": true,
+     "isComingSoon": false,
+     "specialEvent": false,
+     "allDays": [
+      "2026-12-16",
+      "2026-12-19",
+      "2026-12-20",
+      "2026-12-21",
+      "2026-12-22"
+     ],
+     "showtimes": [
+      {
+       "time": "2026-12-16 13:15",
+       "version": "nlbe",
+       "tags": [
+        "DEFAULT",
+        "pmr",
+        "relaxseats"
+       ],
+       "status": "available",
+       "special": null
+      },
+      {
+       "time": "2026-12-19 10:30",
+       "version": "nlbe",
+       "tags": [
+        "ATMOS",
+        "DEFAULT",
+        "pmr",
+        "relaxseats"
+       ],
+       "status": "available",
+       "special": null
+      },
+      {
+       "time": "2026-12-19 13:15",
+       "version": "nlbe",
+       "tags": [
+        "DEFAULT",
+        "pmr",
+        "relaxseats"
+       ],
+       "status": "available",
+       "special": null
+      },
+      {
+       "time": "2026-12-20 10:30",
+       "version": "nlbe",
+       "tags": [
+        "ATMOS",
+        "DEFAULT",
+        "pmr",
+        "relaxseats"
+       ],
+       "status": "available",
+       "special": null
+      },
+      {
+       "time": "2026-12-20 13:15",
+       "version": "nlbe",
+       "tags": [
+        "DEFAULT",
+        "pmr",
+        "relaxseats"
+       ],
+       "status": "available",
+       "special": null
+      },
+      {
+       "time": "2026-12-21 10:30",
+       "version": "nlbe",
+       "tags": [
+        "ATMOS",
+        "DEFAULT",
+        "pmr",
+        "relaxseats"
+       ],
+       "status": "available",
+       "special": null
+      },
+      {
+       "time": "2026-12-21 13:15",
+       "version": "nlbe",
+       "tags": [
+        "DEFAULT",
+        "pmr",
+        "relaxseats"
+       ],
+       "status": "available",
+       "special": null
+      },
+      {
+       "time": "2026-12-22 10:30",
+       "version": "nlbe",
+       "tags": [
+        "ATMOS",
+        "DEFAULT",
+        "pmr",
+        "relaxseats"
+       ],
+       "status": "available",
+       "special": null
+      },
+      {
+       "time": "2026-12-22 13:15",
+       "version": "nlbe",
+       "tags": [
+        "DEFAULT",
+        "pmr",
+        "relaxseats"
+       ],
+       "status": "available",
+       "special": null
+      }
+     ],
+     "posterThumb": "data/posters/30eae661bef2da62.jpg"
+    },
+    {
      "title": "Violent Night 2",
      "originalTitle": "Violent Night 2",
      "year": 2026,
@@ -2296,20 +3466,13 @@
      "specialEvent": false,
      "allDays": [
       "2026-12-14",
-      "2026-12-15"
+      "2026-12-15",
+      "2026-12-16",
+      "2026-12-18",
+      "2026-12-20",
+      "2026-12-22"
      ],
      "showtimes": [
-      {
-       "time": "2026-12-14 16:45",
-       "version": "vobe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
       {
        "time": "2026-12-14 19:15",
        "version": "vobe",
@@ -2375,6 +3538,50 @@
        ],
        "status": "available",
        "special": null
+      },
+      {
+       "time": "2026-12-16 22:30",
+       "version": "vobe",
+       "tags": [
+        "DEFAULT",
+        "pmr",
+        "relaxseats"
+       ],
+       "status": "available",
+       "special": null
+      },
+      {
+       "time": "2026-12-18 22:30",
+       "version": "vobe",
+       "tags": [
+        "DEFAULT",
+        "pmr",
+        "relaxseats"
+       ],
+       "status": "available",
+       "special": null
+      },
+      {
+       "time": "2026-12-20 22:30",
+       "version": "vobe",
+       "tags": [
+        "DEFAULT",
+        "pmr",
+        "relaxseats"
+       ],
+       "status": "available",
+       "special": null
+      },
+      {
+       "time": "2026-12-22 22:30",
+       "version": "vobe",
+       "tags": [
+        "DEFAULT",
+        "pmr",
+        "relaxseats"
+       ],
+       "status": "available",
+       "special": null
       }
      ],
      "posterThumb": "data/posters/bf816545ac71f800.jpg"
@@ -2401,7 +3608,8 @@
      "specialEvent": false,
      "allDays": [
       "2026-12-14",
-      "2026-12-15"
+      "2026-12-15",
+      "2026-12-20"
      ],
      "showtimes": [
       {
@@ -2425,9 +3633,161 @@
        ],
        "status": "available",
        "special": null
+      },
+      {
+       "time": "2026-12-20 16:00",
+       "version": "vobe",
+       "tags": [
+        "DEFAULT",
+        "pmr",
+        "relaxseats"
+       ],
+       "status": "available",
+       "special": null
       }
      ],
      "posterThumb": "data/posters/1a55d75e3f5e6d67.jpg"
+    },
+    {
+     "title": "Asterix - Het Koninkrijk Nubië",
+     "originalTitle": "Astérix – Le Royaume de Nubie",
+     "year": 2026,
+     "duration": 86,
+     "directors": [
+      "Alexandre Heboyan"
+     ],
+     "genres": [
+      "Animation",
+      "Famille"
+     ],
+     "releaseAt": "2026-12-02",
+     "url": "https://www.pathe.be/nl/films/asterix-het-koninkrijk-nubie-56997",
+     "poster": "https://media.pathe.be/movie/alex/HO00003831/poster/md/2/movie&uuid=9F22ADDE-13C0-46AF-BDEA-6B2DDD3C64E6",
+     "slug": "asterix-het-koninkrijk-nubie-56997",
+     "isNew": false,
+     "isComingSoon": false,
+     "specialEvent": false,
+     "allDays": [
+      "2026-12-16",
+      "2026-12-17",
+      "2026-12-19",
+      "2026-12-20",
+      "2026-12-21",
+      "2026-12-22"
+     ],
+     "showtimes": [
+      {
+       "time": "2026-12-16 11:00",
+       "version": "nlbe",
+       "tags": [
+        "DEFAULT",
+        "pmr",
+        "relaxseats"
+       ],
+       "status": "available",
+       "special": null
+      },
+      {
+       "time": "2026-12-17 13:30",
+       "version": "nlbe",
+       "tags": [
+        "DEFAULT",
+        "pmr",
+        "relaxseats"
+       ],
+       "status": "available",
+       "special": null
+      },
+      {
+       "time": "2026-12-19 11:00",
+       "version": "nlbe",
+       "tags": [
+        "DEFAULT",
+        "pmr",
+        "relaxseats"
+       ],
+       "status": "available",
+       "special": null
+      },
+      {
+       "time": "2026-12-19 14:15",
+       "version": "nlbe",
+       "tags": [
+        "DEFAULT",
+        "pmr",
+        "relaxseats"
+       ],
+       "status": "available",
+       "special": null
+      },
+      {
+       "time": "2026-12-20 11:00",
+       "version": "nlbe",
+       "tags": [
+        "DEFAULT",
+        "pmr",
+        "relaxseats"
+       ],
+       "status": "available",
+       "special": null
+      },
+      {
+       "time": "2026-12-20 13:45",
+       "version": "nlbe",
+       "tags": [
+        "DEFAULT",
+        "pmr",
+        "relaxseats"
+       ],
+       "status": "available",
+       "special": null
+      },
+      {
+       "time": "2026-12-21 11:00",
+       "version": "nlbe",
+       "tags": [
+        "DEFAULT",
+        "pmr",
+        "relaxseats"
+       ],
+       "status": "available",
+       "special": null
+      },
+      {
+       "time": "2026-12-21 14:15",
+       "version": "nlbe",
+       "tags": [
+        "DEFAULT",
+        "pmr",
+        "relaxseats"
+       ],
+       "status": "available",
+       "special": null
+      },
+      {
+       "time": "2026-12-22 11:00",
+       "version": "nlbe",
+       "tags": [
+        "DEFAULT",
+        "pmr",
+        "relaxseats"
+       ],
+       "status": "available",
+       "special": null
+      },
+      {
+       "time": "2026-12-22 14:15",
+       "version": "nlbe",
+       "tags": [
+        "DEFAULT",
+        "pmr",
+        "relaxseats"
+       ],
+       "status": "available",
+       "special": null
+      }
+     ],
+     "posterThumb": "data/posters/689796e09772ff22.jpg"
     },
     {
      "title": "Focker-in-Law",
@@ -2449,20 +3809,10 @@
      "specialEvent": false,
      "allDays": [
       "2026-12-14",
-      "2026-12-15"
+      "2026-12-15",
+      "2026-12-21"
      ],
      "showtimes": [
-      {
-       "time": "2026-12-14 17:00",
-       "version": "vobe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
       {
        "time": "2026-12-14 19:20",
        "version": "vobe",
@@ -2517,6 +3867,17 @@
        ],
        "status": "available",
        "special": null
+      },
+      {
+       "time": "2026-12-21 19:30",
+       "version": "vobe",
+       "tags": [
+        "DEFAULT",
+        "pmr",
+        "relaxseats"
+       ],
+       "status": "available",
+       "special": null
       }
      ],
      "posterThumb": "data/posters/7ceb10eceee1e7ba.jpg"
@@ -2543,12 +3904,251 @@
      "isComingSoon": false,
      "specialEvent": false,
      "allDays": [
-      "2026-12-15"
+      "2026-12-15",
+      "2026-12-16",
+      "2026-12-17",
+      "2026-12-18",
+      "2026-12-19",
+      "2026-12-20",
+      "2026-12-21",
+      "2026-12-22"
      ],
      "showtimes": [
       {
        "time": "2026-12-15 17:00",
        "version": "nlbe",
+       "tags": [
+        "DEFAULT",
+        "pmr",
+        "relaxseats"
+       ],
+       "status": "available",
+       "special": null
+      },
+      {
+       "time": "2026-12-16 10:30",
+       "version": "nlbe",
+       "tags": [
+        "DEFAULT",
+        "pmr",
+        "relaxseats"
+       ],
+       "status": "available",
+       "special": null
+      },
+      {
+       "time": "2026-12-16 13:30",
+       "version": "nlbe",
+       "tags": [
+        "DEFAULT",
+        "pmr",
+        "relaxseats"
+       ],
+       "status": "available",
+       "special": null
+      },
+      {
+       "time": "2026-12-16 16:00",
+       "version": "nlbe",
+       "tags": [
+        "DEFAULT",
+        "pmr",
+        "relaxseats"
+       ],
+       "status": "available",
+       "special": null
+      },
+      {
+       "time": "2026-12-17 16:30",
+       "version": "nlbe",
+       "tags": [
+        "ATMOS",
+        "DEFAULT",
+        "pmr",
+        "relaxseats"
+       ],
+       "status": "available",
+       "special": null
+      },
+      {
+       "time": "2026-12-18 10:30",
+       "version": "nlbe",
+       "tags": [
+        "DEFAULT",
+        "pmr",
+        "relaxseats"
+       ],
+       "status": "available",
+       "special": null
+      },
+      {
+       "time": "2026-12-18 13:30",
+       "version": "nlbe",
+       "tags": [
+        "DEFAULT",
+        "pmr",
+        "relaxseats"
+       ],
+       "status": "available",
+       "special": null
+      },
+      {
+       "time": "2026-12-18 16:00",
+       "version": "nlbe",
+       "tags": [
+        "DEFAULT",
+        "pmr",
+        "relaxseats"
+       ],
+       "status": "available",
+       "special": null
+      },
+      {
+       "time": "2026-12-19 10:30",
+       "version": "nlbe",
+       "tags": [
+        "DEFAULT",
+        "pmr",
+        "relaxseats"
+       ],
+       "status": "available",
+       "special": null
+      },
+      {
+       "time": "2026-12-19 13:30",
+       "version": "nlbe",
+       "tags": [
+        "DEFAULT",
+        "pmr",
+        "relaxseats"
+       ],
+       "status": "available",
+       "special": null
+      },
+      {
+       "time": "2026-12-19 16:00",
+       "version": "nlbe",
+       "tags": [
+        "DEFAULT",
+        "pmr",
+        "relaxseats"
+       ],
+       "status": "available",
+       "special": null
+      },
+      {
+       "time": "2026-12-19 19:30",
+       "version": "vobe",
+       "tags": [
+        "DEFAULT",
+        "pmr",
+        "relaxseats"
+       ],
+       "status": "available",
+       "special": null
+      },
+      {
+       "time": "2026-12-20 10:30",
+       "version": "nlbe",
+       "tags": [
+        "DEFAULT",
+        "pmr",
+        "relaxseats"
+       ],
+       "status": "available",
+       "special": null
+      },
+      {
+       "time": "2026-12-20 13:30",
+       "version": "nlbe",
+       "tags": [
+        "DEFAULT",
+        "pmr",
+        "relaxseats"
+       ],
+       "status": "available",
+       "special": null
+      },
+      {
+       "time": "2026-12-20 16:00",
+       "version": "nlbe",
+       "tags": [
+        "DEFAULT",
+        "pmr",
+        "relaxseats"
+       ],
+       "status": "available",
+       "special": null
+      },
+      {
+       "time": "2026-12-21 10:30",
+       "version": "nlbe",
+       "tags": [
+        "DEFAULT",
+        "pmr",
+        "relaxseats"
+       ],
+       "status": "available",
+       "special": null
+      },
+      {
+       "time": "2026-12-21 13:30",
+       "version": "nlbe",
+       "tags": [
+        "DEFAULT",
+        "pmr",
+        "relaxseats"
+       ],
+       "status": "available",
+       "special": null
+      },
+      {
+       "time": "2026-12-21 16:00",
+       "version": "nlbe",
+       "tags": [
+        "DEFAULT",
+        "pmr",
+        "relaxseats"
+       ],
+       "status": "available",
+       "special": null
+      },
+      {
+       "time": "2026-12-22 10:30",
+       "version": "nlbe",
+       "tags": [
+        "DEFAULT",
+        "pmr",
+        "relaxseats"
+       ],
+       "status": "available",
+       "special": null
+      },
+      {
+       "time": "2026-12-22 13:30",
+       "version": "nlbe",
+       "tags": [
+        "DEFAULT",
+        "pmr",
+        "relaxseats"
+       ],
+       "status": "available",
+       "special": null
+      },
+      {
+       "time": "2026-12-22 16:00",
+       "version": "nlbe",
+       "tags": [
+        "DEFAULT",
+        "pmr",
+        "relaxseats"
+       ],
+       "status": "available",
+       "special": null
+      },
+      {
+       "time": "2026-12-22 19:30",
+       "version": "vobe",
        "tags": [
         "DEFAULT",
         "pmr",
@@ -2582,21 +4182,16 @@
      "specialEvent": false,
      "allDays": [
       "2026-12-14",
-      "2026-12-15"
+      "2026-12-15",
+      "2026-12-16",
+      "2026-12-17",
+      "2026-12-18",
+      "2026-12-19",
+      "2026-12-20",
+      "2026-12-21",
+      "2026-12-22"
      ],
      "showtimes": [
-      {
-       "time": "2026-12-14 17:00",
-       "version": "vobe",
-       "tags": [
-        "ATMOS",
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
       {
        "time": "2026-12-14 20:15",
        "version": "vobe",
@@ -2653,6 +4248,347 @@
        ],
        "status": "available",
        "special": null
+      },
+      {
+       "time": "2026-12-16 10:30",
+       "version": "vobe",
+       "tags": [
+        "ATMOS",
+        "DEFAULT",
+        "pmr",
+        "relaxseats"
+       ],
+       "status": "available",
+       "special": null
+      },
+      {
+       "time": "2026-12-16 13:30",
+       "version": "vobe",
+       "tags": [
+        "ATMOS",
+        "DEFAULT",
+        "pmr",
+        "relaxseats"
+       ],
+       "status": "available",
+       "special": null
+      },
+      {
+       "time": "2026-12-16 16:00",
+       "version": "vobe",
+       "tags": [
+        "ATMOS",
+        "DEFAULT",
+        "pmr",
+        "relaxseats"
+       ],
+       "status": "available",
+       "special": null
+      },
+      {
+       "time": "2026-12-16 19:15",
+       "version": "vobe",
+       "tags": [
+        "DEFAULT",
+        "pmr",
+        "relaxseats"
+       ],
+       "status": "available",
+       "special": null
+      },
+      {
+       "time": "2026-12-16 22:00",
+       "version": "vobe",
+       "tags": [
+        "ATMOS",
+        "DEFAULT",
+        "pmr",
+        "relaxseats"
+       ],
+       "status": "available",
+       "special": null
+      },
+      {
+       "time": "2026-12-17 10:30",
+       "version": "vobe",
+       "tags": [
+        "ATMOS",
+        "DEFAULT",
+        "pmr",
+        "relaxseats"
+       ],
+       "status": "available",
+       "special": null
+      },
+      {
+       "time": "2026-12-17 13:30",
+       "version": "vobe",
+       "tags": [
+        "ATMOS",
+        "DEFAULT",
+        "pmr",
+        "relaxseats"
+       ],
+       "status": "available",
+       "special": null
+      },
+      {
+       "time": "2026-12-17 15:30",
+       "version": "vobe",
+       "tags": [
+        "ATMOS",
+        "DEFAULT",
+        "pmr",
+        "relaxseats"
+       ],
+       "status": "available",
+       "special": null
+      },
+      {
+       "time": "2026-12-17 18:45",
+       "version": "vobe",
+       "tags": [
+        "DEFAULT",
+        "pmr",
+        "relaxseats"
+       ],
+       "status": "available",
+       "special": null
+      },
+      {
+       "time": "2026-12-18 13:15",
+       "version": "vobe",
+       "tags": [
+        "ATMOS",
+        "DEFAULT",
+        "pmr",
+        "relaxseats"
+       ],
+       "status": "available",
+       "special": null
+      },
+      {
+       "time": "2026-12-18 16:00",
+       "version": "vobe",
+       "tags": [
+        "ATMOS",
+        "DEFAULT",
+        "pmr",
+        "relaxseats"
+       ],
+       "status": "available",
+       "special": null
+      },
+      {
+       "time": "2026-12-18 19:15",
+       "version": "vobe",
+       "tags": [
+        "DEFAULT",
+        "pmr",
+        "relaxseats"
+       ],
+       "status": "available",
+       "special": null
+      },
+      {
+       "time": "2026-12-18 22:00",
+       "version": "vobe",
+       "tags": [
+        "ATMOS",
+        "DEFAULT",
+        "pmr",
+        "relaxseats"
+       ],
+       "status": "available",
+       "special": null
+      },
+      {
+       "time": "2026-12-19 10:30",
+       "version": "vobe",
+       "tags": [
+        "ATMOS",
+        "DEFAULT",
+        "pmr",
+        "relaxseats"
+       ],
+       "status": "available",
+       "special": null
+      },
+      {
+       "time": "2026-12-19 16:00",
+       "version": "vobe",
+       "tags": [
+        "ATMOS",
+        "DEFAULT",
+        "pmr",
+        "relaxseats"
+       ],
+       "status": "available",
+       "special": null
+      },
+      {
+       "time": "2026-12-19 19:15",
+       "version": "vobe",
+       "tags": [
+        "DEFAULT",
+        "pmr",
+        "relaxseats"
+       ],
+       "status": "available",
+       "special": null
+      },
+      {
+       "time": "2026-12-19 22:00",
+       "version": "vobe",
+       "tags": [
+        "ATMOS",
+        "DEFAULT",
+        "pmr",
+        "relaxseats"
+       ],
+       "status": "available",
+       "special": null
+      },
+      {
+       "time": "2026-12-20 10:30",
+       "version": "vobe",
+       "tags": [
+        "ATMOS",
+        "DEFAULT",
+        "pmr",
+        "relaxseats"
+       ],
+       "status": "available",
+       "special": null
+      },
+      {
+       "time": "2026-12-20 16:00",
+       "version": "vobe",
+       "tags": [
+        "ATMOS",
+        "DEFAULT",
+        "pmr",
+        "relaxseats"
+       ],
+       "status": "available",
+       "special": null
+      },
+      {
+       "time": "2026-12-20 19:15",
+       "version": "vobe",
+       "tags": [
+        "DEFAULT",
+        "pmr",
+        "relaxseats"
+       ],
+       "status": "available",
+       "special": null
+      },
+      {
+       "time": "2026-12-20 22:00",
+       "version": "vobe",
+       "tags": [
+        "ATMOS",
+        "DEFAULT",
+        "pmr",
+        "relaxseats"
+       ],
+       "status": "available",
+       "special": null
+      },
+      {
+       "time": "2026-12-21 10:30",
+       "version": "vobe",
+       "tags": [
+        "ATMOS",
+        "DEFAULT",
+        "pmr",
+        "relaxseats"
+       ],
+       "status": "available",
+       "special": null
+      },
+      {
+       "time": "2026-12-21 16:00",
+       "version": "vobe",
+       "tags": [
+        "ATMOS",
+        "DEFAULT",
+        "pmr",
+        "relaxseats"
+       ],
+       "status": "available",
+       "special": null
+      },
+      {
+       "time": "2026-12-21 19:15",
+       "version": "vobe",
+       "tags": [
+        "DEFAULT",
+        "pmr",
+        "relaxseats"
+       ],
+       "status": "available",
+       "special": null
+      },
+      {
+       "time": "2026-12-21 22:00",
+       "version": "vobe",
+       "tags": [
+        "ATMOS",
+        "DEFAULT",
+        "pmr",
+        "relaxseats"
+       ],
+       "status": "available",
+       "special": null
+      },
+      {
+       "time": "2026-12-22 10:30",
+       "version": "vobe",
+       "tags": [
+        "ATMOS",
+        "DEFAULT",
+        "pmr",
+        "relaxseats"
+       ],
+       "status": "available",
+       "special": null
+      },
+      {
+       "time": "2026-12-22 16:00",
+       "version": "vobe",
+       "tags": [
+        "ATMOS",
+        "DEFAULT",
+        "pmr",
+        "relaxseats"
+       ],
+       "status": "available",
+       "special": null
+      },
+      {
+       "time": "2026-12-22 19:15",
+       "version": "vobe",
+       "tags": [
+        "DEFAULT",
+        "pmr",
+        "relaxseats"
+       ],
+       "status": "available",
+       "special": null
+      },
+      {
+       "time": "2026-12-22 22:00",
+       "version": "vobe",
+       "tags": [
+        "ATMOS",
+        "DEFAULT",
+        "pmr",
+        "relaxseats"
+       ],
+       "status": "available",
+       "special": null
       }
      ],
      "posterThumb": "data/posters/319cc7c70e451585.jpg"
@@ -2679,20 +4615,15 @@
      "specialEvent": false,
      "allDays": [
       "2026-12-14",
-      "2026-12-15"
+      "2026-12-15",
+      "2026-12-16",
+      "2026-12-17",
+      "2026-12-18",
+      "2026-12-19",
+      "2026-12-21",
+      "2026-12-22"
      ],
      "showtimes": [
-      {
-       "time": "2026-12-14 17:00",
-       "version": "nlbe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
       {
        "time": "2026-12-14 19:00",
        "version": "nlbe",
@@ -2728,6 +4659,72 @@
       },
       {
        "time": "2026-12-15 20:00",
+       "version": "nlbe",
+       "tags": [
+        "DEFAULT",
+        "pmr",
+        "relaxseats"
+       ],
+       "status": "available",
+       "special": null
+      },
+      {
+       "time": "2026-12-16 17:00",
+       "version": "nlbe",
+       "tags": [
+        "DEFAULT",
+        "pmr",
+        "relaxseats"
+       ],
+       "status": "available",
+       "special": null
+      },
+      {
+       "time": "2026-12-17 16:10",
+       "version": "nlbe",
+       "tags": [
+        "DEFAULT",
+        "pmr",
+        "relaxseats"
+       ],
+       "status": "available",
+       "special": null
+      },
+      {
+       "time": "2026-12-18 16:45",
+       "version": "nlbe",
+       "tags": [
+        "DEFAULT",
+        "pmr",
+        "relaxseats"
+       ],
+       "status": "available",
+       "special": null
+      },
+      {
+       "time": "2026-12-19 16:45",
+       "version": "nlbe",
+       "tags": [
+        "DEFAULT",
+        "pmr",
+        "relaxseats"
+       ],
+       "status": "available",
+       "special": null
+      },
+      {
+       "time": "2026-12-21 16:30",
+       "version": "nlbe",
+       "tags": [
+        "DEFAULT",
+        "pmr",
+        "relaxseats"
+       ],
+       "status": "available",
+       "special": null
+      },
+      {
+       "time": "2026-12-22 16:30",
        "version": "nlbe",
        "tags": [
         "DEFAULT",
@@ -2797,20 +4794,15 @@
      "specialEvent": false,
      "allDays": [
       "2026-12-14",
-      "2026-12-15"
+      "2026-12-15",
+      "2026-12-16",
+      "2026-12-18",
+      "2026-12-19",
+      "2026-12-20",
+      "2026-12-21",
+      "2026-12-22"
      ],
      "showtimes": [
-      {
-       "time": "2026-12-14 14:45",
-       "version": "vobe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
       {
        "time": "2026-12-14 17:30",
        "version": "vobe",
@@ -2824,6 +4816,72 @@
       },
       {
        "time": "2026-12-15 14:15",
+       "version": "vobe",
+       "tags": [
+        "DEFAULT",
+        "pmr",
+        "relaxseats"
+       ],
+       "status": "available",
+       "special": null
+      },
+      {
+       "time": "2026-12-16 19:15",
+       "version": "vobe",
+       "tags": [
+        "DEFAULT",
+        "pmr",
+        "relaxseats"
+       ],
+       "status": "available",
+       "special": null
+      },
+      {
+       "time": "2026-12-18 19:15",
+       "version": "vobe",
+       "tags": [
+        "DEFAULT",
+        "pmr",
+        "relaxseats"
+       ],
+       "status": "available",
+       "special": null
+      },
+      {
+       "time": "2026-12-19 19:15",
+       "version": "vobe",
+       "tags": [
+        "DEFAULT",
+        "pmr",
+        "relaxseats"
+       ],
+       "status": "available",
+       "special": null
+      },
+      {
+       "time": "2026-12-20 19:15",
+       "version": "vobe",
+       "tags": [
+        "DEFAULT",
+        "pmr",
+        "relaxseats"
+       ],
+       "status": "available",
+       "special": null
+      },
+      {
+       "time": "2026-12-21 19:15",
+       "version": "vobe",
+       "tags": [
+        "DEFAULT",
+        "pmr",
+        "relaxseats"
+       ],
+       "status": "available",
+       "special": null
+      },
+      {
+       "time": "2026-12-22 19:15",
        "version": "vobe",
        "tags": [
         "DEFAULT",
@@ -2857,21 +4915,9 @@
      "isComingSoon": false,
      "specialEvent": false,
      "allDays": [
-      "2026-12-14",
       "2026-12-15"
      ],
      "showtimes": [
-      {
-       "time": "2026-12-14 17:15",
-       "version": "vobe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
       {
        "time": "2026-12-15 14:30",
        "version": "vobe",
@@ -2907,6 +4953,34 @@
    "source": "cinebel (next ~2 days only)",
    "films": [
     {
+     "title": "Astérix - Le Royaume de Nubie",
+     "originalTitle": null,
+     "year": 2026,
+     "duration": 86,
+     "directors": [
+      "Alexandre Heboyan"
+     ],
+     "poster": "https://static.cinebel.be/img/movie/poster/small/1026681_fr__1788937238252.jpg",
+     "cinebelId": 1026681,
+     "url": "https://cinebel.dhnet.be/film/1026681/Ast%C3%A9rix%20-%20Le%20Royaume%20de%20Nubie",
+     "cinebelUrl": "https://cinebel.dhnet.be/film/1026681/Ast%C3%A9rix%20-%20Le%20Royaume%20de%20Nubie",
+     "showtimes": [
+      {
+       "time": "2026-12-16 14:30",
+       "version": "NV",
+       "subtitles": null,
+       "special": null
+      },
+      {
+       "time": "2026-12-20 11:00",
+       "version": "NV",
+       "subtitles": null,
+       "special": null
+      }
+     ],
+     "posterThumb": "data/posters/c572a333fa103a96.jpg"
+    },
+    {
      "title": "Billie à la croisée des mondes",
      "originalTitle": "Hexed",
      "year": 2026,
@@ -2921,6 +4995,24 @@
      "showtimes": [
       {
        "time": "2026-12-14 17:30",
+       "version": "VO",
+       "subtitles": "S.t. fr/nl",
+       "special": null
+      },
+      {
+       "time": "2026-12-16 14:30",
+       "version": "NV",
+       "subtitles": null,
+       "special": null
+      },
+      {
+       "time": "2026-12-21 20:30",
+       "version": "VO",
+       "subtitles": "S.t. fr/nl",
+       "special": null
+      },
+      {
+       "time": "2026-12-22 17:30",
        "version": "VO",
        "subtitles": "S.t. fr/nl",
        "special": null
@@ -2952,9 +5044,91 @@
        "version": "VO",
        "subtitles": "S.t. nl",
        "special": null
+      },
+      {
+       "time": "2026-12-16 20:15",
+       "version": "VO",
+       "subtitles": "S.t. nl",
+       "special": null
+      },
+      {
+       "time": "2026-12-17 14:15",
+       "version": "VO",
+       "subtitles": "S.t. nl",
+       "special": null
+      },
+      {
+       "time": "2026-12-18 17:15",
+       "version": "VO",
+       "subtitles": "S.t. nl",
+       "special": null
+      },
+      {
+       "time": "2026-12-19 20:15",
+       "version": "VO",
+       "subtitles": "S.t. nl",
+       "special": null
+      },
+      {
+       "time": "2026-12-20 11:00",
+       "version": "VO",
+       "subtitles": "S.t. nl",
+       "special": null
+      },
+      {
+       "time": "2026-12-21 17:15",
+       "version": "VO",
+       "subtitles": "S.t. nl",
+       "special": null
+      },
+      {
+       "time": "2026-12-22 20:15",
+       "version": "VO",
+       "subtitles": "S.t. nl",
+       "special": null
       }
      ],
      "posterThumb": "data/posters/ea4bb437a6af03c0.jpg"
+    },
+    {
+     "title": "Club Kid",
+     "originalTitle": null,
+     "year": 2026,
+     "duration": 122,
+     "directors": [
+      "Jordan Firstman"
+     ],
+     "poster": "https://static.cinebel.be/img/movie/poster/small/1028017_fr__1790352481899.jpg",
+     "cinebelId": 1028017,
+     "url": "https://cinebel.dhnet.be/film/1028017/Club%20Kid",
+     "cinebelUrl": "https://cinebel.dhnet.be/film/1028017/Club%20Kid",
+     "showtimes": [
+      {
+       "time": "2026-12-17 20:30",
+       "version": "VO",
+       "subtitles": "S.t. fr/nl",
+       "special": null
+      },
+      {
+       "time": "2026-12-18 17:30",
+       "version": "VO",
+       "subtitles": "S.t. fr/nl",
+       "special": null
+      },
+      {
+       "time": "2026-12-21 20:30",
+       "version": "VO",
+       "subtitles": "S.t. fr/nl",
+       "special": null
+      },
+      {
+       "time": "2026-12-22 17:30",
+       "version": "VO",
+       "subtitles": "S.t. fr/nl",
+       "special": null
+      }
+     ],
+     "posterThumb": "data/posters/3684bb436c829601.jpg"
     },
     {
      "title": "Coward",
@@ -2977,6 +5151,30 @@
       },
       {
        "time": "2026-12-15 20:30",
+       "version": "VO",
+       "subtitles": "S.t. fr/nl",
+       "special": null
+      },
+      {
+       "time": "2026-12-17 20:30",
+       "version": "VO",
+       "subtitles": "S.t. fr/nl",
+       "special": null
+      },
+      {
+       "time": "2026-12-18 17:30",
+       "version": "VO",
+       "subtitles": "S.t. fr/nl",
+       "special": null
+      },
+      {
+       "time": "2026-12-20 11:00",
+       "version": "VO",
+       "subtitles": "S.t. fr/nl",
+       "special": null
+      },
+      {
+       "time": "2026-12-22 14:30",
        "version": "VO",
        "subtitles": "S.t. fr/nl",
        "special": null
@@ -3008,9 +5206,55 @@
        "version": "VO",
        "subtitles": "S.t. nl",
        "special": null
+      },
+      {
+       "time": "2026-12-20 20:30",
+       "version": "VO",
+       "subtitles": "S.t. nl",
+       "special": null
       }
      ],
      "posterThumb": "data/posters/49f2287f08986930.jpg"
+    },
+    {
+     "title": "Dikkie Dik krijgt bezoek",
+     "originalTitle": null,
+     "year": 2026,
+     "duration": 70,
+     "directors": [
+      "Joost Van den Bosch"
+     ],
+     "poster": "https://static.cinebel.be/img/movie/poster/small/1028247_fr__1797245365918.jpg",
+     "cinebelId": 1028247,
+     "url": "https://cinebel.dhnet.be/film/1028247/Dikkie%20Dik%20krijgt%20bezoek",
+     "cinebelUrl": "https://cinebel.dhnet.be/film/1028247/Dikkie%20Dik%20krijgt%20bezoek",
+     "showtimes": [
+      {
+       "time": "2026-12-16 14:30",
+       "version": "VO",
+       "subtitles": null,
+       "special": null
+      },
+      {
+       "time": "2026-12-19 14:30",
+       "version": "VO",
+       "subtitles": null,
+       "special": null
+      },
+      {
+       "time": "2026-12-20 11:00",
+       "version": "VO",
+       "subtitles": null,
+       "special": null
+      },
+      {
+       "time": "2026-12-22 14:30",
+       "version": "VO",
+       "subtitles": null,
+       "special": null
+      }
+     ],
+     "posterThumb": "data/posters/9b0eac91f34e7b56.jpg"
     },
     {
      "title": "Donnie Darko",
@@ -3052,6 +5296,84 @@
        "version": "VO",
        "subtitles": "S.t. fr/nl",
        "special": null
+      },
+      {
+       "time": "2026-12-16 14:15",
+       "version": "VO",
+       "subtitles": "S.t. fr/nl",
+       "special": null
+      },
+      {
+       "time": "2026-12-16 20:15",
+       "version": "VO",
+       "subtitles": "S.t. fr/nl",
+       "special": null
+      },
+      {
+       "time": "2026-12-17 09:30",
+       "version": "VO",
+       "subtitles": "S.t. fr/nl",
+       "special": null
+      },
+      {
+       "time": "2026-12-17 17:15",
+       "version": "VO",
+       "subtitles": "S.t. fr/nl",
+       "special": null
+      },
+      {
+       "time": "2026-12-18 20:15",
+       "version": "VO",
+       "subtitles": "S.t. fr/nl",
+       "special": null
+      },
+      {
+       "time": "2026-12-19 11:00",
+       "version": "VO",
+       "subtitles": "S.t. fr/nl",
+       "special": null
+      },
+      {
+       "time": "2026-12-19 17:15",
+       "version": "VO",
+       "subtitles": "S.t. fr/nl",
+       "special": null
+      },
+      {
+       "time": "2026-12-19 20:15",
+       "version": "VO",
+       "subtitles": "S.t. fr/nl",
+       "special": null
+      },
+      {
+       "time": "2026-12-20 14:15",
+       "version": "VO",
+       "subtitles": "S.t. fr/nl",
+       "special": null
+      },
+      {
+       "time": "2026-12-20 20:15",
+       "version": "VO",
+       "subtitles": "S.t. fr/nl",
+       "special": null
+      },
+      {
+       "time": "2026-12-21 11:00",
+       "version": "VO",
+       "subtitles": "S.t. fr/nl",
+       "special": null
+      },
+      {
+       "time": "2026-12-21 17:15",
+       "version": "VO",
+       "subtitles": "S.t. fr/nl",
+       "special": null
+      },
+      {
+       "time": "2026-12-22 20:15",
+       "version": "VO",
+       "subtitles": "S.t. fr/nl",
+       "special": null
       }
      ],
      "posterThumb": "data/posters/f6a3e2d4ab78b7f7.jpg"
@@ -3071,6 +5393,30 @@
      "showtimes": [
       {
        "time": "2026-12-14 17:30",
+       "version": "VO",
+       "subtitles": "S.t. fr/nl",
+       "special": null
+      },
+      {
+       "time": "2026-12-17 17:30",
+       "version": "VO",
+       "subtitles": "S.t. fr/nl",
+       "special": null
+      },
+      {
+       "time": "2026-12-18 20:30",
+       "version": "VO",
+       "subtitles": "S.t. fr/nl",
+       "special": null
+      },
+      {
+       "time": "2026-12-21 17:30",
+       "version": "VO",
+       "subtitles": "S.t. fr/nl",
+       "special": null
+      },
+      {
+       "time": "2026-12-22 20:30",
        "version": "VO",
        "subtitles": "S.t. fr/nl",
        "special": null
@@ -3099,6 +5445,60 @@
       },
       {
        "time": "2026-12-15 17:15",
+       "version": "VO",
+       "subtitles": "S.t. fr/nl",
+       "special": null
+      },
+      {
+       "time": "2026-12-16 17:15",
+       "version": "VO",
+       "subtitles": "S.t. fr/nl",
+       "special": null
+      },
+      {
+       "time": "2026-12-17 14:15",
+       "version": "VO",
+       "subtitles": "S.t. fr/nl",
+       "special": null
+      },
+      {
+       "time": "2026-12-18 20:15",
+       "version": "VO",
+       "subtitles": "S.t. fr/nl",
+       "special": null
+      },
+      {
+       "time": "2026-12-19 17:15",
+       "version": "VO",
+       "subtitles": "S.t. fr/nl",
+       "special": null
+      },
+      {
+       "time": "2026-12-20 14:15",
+       "version": "VO",
+       "subtitles": "S.t. fr/nl",
+       "special": null
+      },
+      {
+       "time": "2026-12-20 20:15",
+       "version": "VO",
+       "subtitles": "S.t. fr/nl",
+       "special": null
+      },
+      {
+       "time": "2026-12-21 11:00",
+       "version": "VO",
+       "subtitles": "S.t. fr/nl",
+       "special": null
+      },
+      {
+       "time": "2026-12-21 17:15",
+       "version": "VO",
+       "subtitles": "S.t. fr/nl",
+       "special": null
+      },
+      {
+       "time": "2026-12-22 20:15",
        "version": "VO",
        "subtitles": "S.t. fr/nl",
        "special": null
@@ -3135,6 +5535,128 @@
      "posterThumb": "data/posters/0488b9bce8f1e3df.jpg"
     },
     {
+     "title": "L'Invitation",
+     "originalTitle": "The Invite",
+     "year": 2026,
+     "duration": 107,
+     "directors": [
+      "Olivia Wilde"
+     ],
+     "poster": "https://static.cinebel.be/img/movie/poster/small/1027719_fr_l_invitation_1787823611554.jpg",
+     "cinebelId": 1027719,
+     "url": "https://cinebel.dhnet.be/film/1027719/The%20Invite",
+     "cinebelUrl": "https://cinebel.dhnet.be/film/1027719/The%20Invite",
+     "showtimes": [
+      {
+       "time": "2026-12-19 17:30",
+       "version": "VO",
+       "subtitles": "S.t. fr/nl",
+       "special": null
+      },
+      {
+       "time": "2026-12-20 20:30",
+       "version": "VO",
+       "subtitles": "S.t. fr/nl",
+       "special": null
+      }
+     ],
+     "posterThumb": "data/posters/7f3c156df3da8c26.jpg"
+    },
+    {
+     "title": "La bola negra",
+     "originalTitle": null,
+     "year": 2026,
+     "duration": 155,
+     "directors": [
+      "Javier Calvo"
+     ],
+     "poster": "https://static.cinebel.be/img/movie/poster/small/1027755_fr__1792658866063.jpg",
+     "cinebelId": 1027755,
+     "url": "https://cinebel.dhnet.be/film/1027755/La%20bola%20negra",
+     "cinebelUrl": "https://cinebel.dhnet.be/film/1027755/La%20bola%20negra",
+     "showtimes": [
+      {
+       "time": "2026-12-16 17:00",
+       "version": "VO",
+       "subtitles": "S.t. fr/nl",
+       "special": null
+      },
+      {
+       "time": "2026-12-16 20:15",
+       "version": "VO",
+       "subtitles": "S.t. fr/nl",
+       "special": null
+      },
+      {
+       "time": "2026-12-17 17:00",
+       "version": "VO",
+       "subtitles": "S.t. fr/nl",
+       "special": null
+      },
+      {
+       "time": "2026-12-17 20:15",
+       "version": "VO",
+       "subtitles": "S.t. fr/nl",
+       "special": null
+      },
+      {
+       "time": "2026-12-18 20:15",
+       "version": "VO",
+       "subtitles": "S.t. fr/nl",
+       "special": null
+      },
+      {
+       "time": "2026-12-19 14:00",
+       "version": "VO",
+       "subtitles": "S.t. fr/nl",
+       "special": null
+      },
+      {
+       "time": "2026-12-19 20:15",
+       "version": "VO",
+       "subtitles": "S.t. fr/nl",
+       "special": null
+      },
+      {
+       "time": "2026-12-20 11:00",
+       "version": "VO",
+       "subtitles": "S.t. fr/nl",
+       "special": null
+      },
+      {
+       "time": "2026-12-20 17:00",
+       "version": "VO",
+       "subtitles": "S.t. fr/nl",
+       "special": null
+      },
+      {
+       "time": "2026-12-21 14:00",
+       "version": "VO",
+       "subtitles": "S.t. fr/nl",
+       "special": null
+      },
+      {
+       "time": "2026-12-21 20:15",
+       "version": "VO",
+       "subtitles": "S.t. fr/nl",
+       "special": null
+      },
+      {
+       "time": "2026-12-22 11:00",
+       "version": "VO",
+       "subtitles": "S.t. fr/nl",
+       "special": null
+      },
+      {
+       "time": "2026-12-22 17:15",
+       "version": "VO",
+       "subtitles": "S.t. fr/nl",
+       "special": null
+      }
+     ],
+     "posterThumb": "data/posters/c16601b80ea9fd99.jpg"
+    },
+    {
      "title": "La Gradiva",
      "originalTitle": null,
      "year": 2026,
@@ -3152,9 +5674,89 @@
        "version": "VO",
        "subtitles": "S.t. nl",
        "special": null
+      },
+      {
+       "time": "2026-12-17 20:15",
+       "version": "VO",
+       "subtitles": "S.t. nl",
+       "special": null
+      },
+      {
+       "time": "2026-12-18 17:15",
+       "version": "VO",
+       "subtitles": "S.t. nl",
+       "special": null
+      },
+      {
+       "time": "2026-12-19 14:15",
+       "version": "VO",
+       "subtitles": "S.t. nl",
+       "special": null
       }
      ],
      "posterThumb": "data/posters/d2ba505675dcd990.jpg"
+    },
+    {
+     "title": "Le Chat chapeauté",
+     "originalTitle": "The Cat in the Hat",
+     "year": 2026,
+     "duration": 114,
+     "directors": [
+      "Alessandro Carloni"
+     ],
+     "poster": "https://static.cinebel.be/img/movie/poster/small/1026656_fr_le_chat_chapeaute_1781017407804.jpg",
+     "cinebelId": 1026656,
+     "url": "https://cinebel.dhnet.be/film/1026656/The%20Cat%20in%20the%20Hat",
+     "cinebelUrl": "https://cinebel.dhnet.be/film/1026656/The%20Cat%20in%20the%20Hat",
+     "showtimes": [
+      {
+       "time": "2026-12-21 11:00",
+       "version": "NV",
+       "subtitles": null,
+       "special": null
+      },
+      {
+       "time": "2026-12-22 14:30",
+       "version": "NV",
+       "subtitles": null,
+       "special": null
+      }
+     ],
+     "posterThumb": "data/posters/66648ff2c2ad7f9e.jpg"
+    },
+    {
+     "title": "Le Fabuleux Destin d'Amélie Poulain",
+     "originalTitle": null,
+     "year": 2001,
+     "duration": 120,
+     "directors": [
+      "Jean-Pierre Jeunet"
+     ],
+     "poster": "https://static.cinebel.be/img/movie/poster/small/4851_fr_le_fabuleux_destin_d_amelie_poulain_1310561052367.jpg",
+     "cinebelId": 4851,
+     "url": "https://cinebel.dhnet.be/film/4851/Le%20Fabuleux%20Destin%20d'Am%C3%A9lie%20Poulain",
+     "cinebelUrl": "https://cinebel.dhnet.be/film/4851/Le%20Fabuleux%20Destin%20d'Am%C3%A9lie%20Poulain",
+     "showtimes": [
+      {
+       "time": "2026-12-19 14:30",
+       "version": "VO",
+       "subtitles": "S.t. nl",
+       "special": null
+      },
+      {
+       "time": "2026-12-20 17:30",
+       "version": "VO",
+       "subtitles": "S.t. nl",
+       "special": null
+      },
+      {
+       "time": "2026-12-22 11:00",
+       "version": "VO",
+       "subtitles": "S.t. nl",
+       "special": null
+      }
+     ],
+     "posterThumb": "data/posters/a71accf6ca66fe86.jpg"
     },
     {
      "title": "Le Faux Soir",
@@ -3180,9 +5782,151 @@
        "version": "VO",
        "subtitles": "S.t. nl",
        "special": null
+      },
+      {
+       "time": "2026-12-16 20:15",
+       "version": "VO",
+       "subtitles": "S.t. nl",
+       "special": null
+      },
+      {
+       "time": "2026-12-17 17:15",
+       "version": "VO",
+       "subtitles": "S.t. nl",
+       "special": null
+      },
+      {
+       "time": "2026-12-18 14:15",
+       "version": "VO",
+       "subtitles": "S.t. nl",
+       "special": null
+      },
+      {
+       "time": "2026-12-19 11:00",
+       "version": "VO",
+       "subtitles": "S.t. nl",
+       "special": null
+      },
+      {
+       "time": "2026-12-19 20:15",
+       "version": "VO",
+       "subtitles": "S.t. nl",
+       "special": null
+      },
+      {
+       "time": "2026-12-20 17:15",
+       "version": "VO",
+       "subtitles": "S.t. nl",
+       "special": null
+      },
+      {
+       "time": "2026-12-21 14:15",
+       "version": "VO",
+       "subtitles": "S.t. nl",
+       "special": null
+      },
+      {
+       "time": "2026-12-21 20:15",
+       "version": "VO",
+       "subtitles": "S.t. nl",
+       "special": null
+      },
+      {
+       "time": "2026-12-22 11:00",
+       "version": "VO",
+       "subtitles": "S.t. nl",
+       "special": null
+      },
+      {
+       "time": "2026-12-22 17:15",
+       "version": "VO",
+       "subtitles": "S.t. nl",
+       "special": null
       }
      ],
      "posterThumb": "data/posters/2047db87a81361c7.jpg"
+    },
+    {
+     "title": "Le Jardin des Finzi-Contini",
+     "originalTitle": "Il giardino dei Finzi-Contini",
+     "year": 1970,
+     "duration": 95,
+     "directors": [
+      "Vittorio De Sica"
+     ],
+     "poster": "https://static.cinebel.be/img/movie/poster/small/6402_fr_le_jardin_des_finzi_contini_1617870465814.jpg",
+     "cinebelId": 6402,
+     "url": "https://cinebel.dhnet.be/film/6402/Il%20giardino%20dei%20Finzi-Contini",
+     "cinebelUrl": "https://cinebel.dhnet.be/film/6402/Il%20giardino%20dei%20Finzi-Contini",
+     "showtimes": [
+      {
+       "time": "2026-12-18 20:00",
+       "version": "VO",
+       "subtitles": "S.t. nl",
+       "special": null
+      }
+     ],
+     "posterThumb": "data/posters/258eca3c2ebc3d99.jpg"
+    },
+    {
+     "title": "Le Noël d'Ernest et Célestine",
+     "originalTitle": null,
+     "year": 2026,
+     "duration": 60,
+     "directors": [
+      "Aurélie Raphaël"
+     ],
+     "poster": "https://static.cinebel.be/img/movie/poster/small/1027858_fr__1793899511993.jpg",
+     "cinebelId": 1027858,
+     "url": "https://cinebel.dhnet.be/film/1027858/Le%20No%C3%ABl%20d'Ernest%20et%20C%C3%A9lestine",
+     "cinebelUrl": "https://cinebel.dhnet.be/film/1027858/Le%20No%C3%ABl%20d'Ernest%20et%20C%C3%A9lestine",
+     "showtimes": [
+      {
+       "time": "2026-12-19 11:00",
+       "version": "NV",
+       "subtitles": null,
+       "special": null
+      },
+      {
+       "time": "2026-12-21 14:30",
+       "version": "NV",
+       "subtitles": null,
+       "special": null
+      },
+      {
+       "time": "2026-12-22 11:00",
+       "version": "NV",
+       "subtitles": null,
+       "special": null
+      }
+     ],
+     "posterThumb": "data/posters/bb0dcd87fe06ac92.jpg"
+    },
+    {
+     "title": "Nijntje en vriendjes: winterpret",
+     "originalTitle": null,
+     "year": 2026,
+     "duration": 42,
+     "directors": [],
+     "poster": "https://static.cinebel.be/img/movie/poster/small/1028225_fr__1796652432704.jpg",
+     "cinebelId": 1028225,
+     "url": "https://cinebel.dhnet.be/film/1028225/Nijntje%20en%20vriendjes:%20winterpret",
+     "cinebelUrl": "https://cinebel.dhnet.be/film/1028225/Nijntje%20en%20vriendjes:%20winterpret",
+     "showtimes": [
+      {
+       "time": "2026-12-19 14:30",
+       "version": "VO",
+       "subtitles": null,
+       "special": null
+      },
+      {
+       "time": "2026-12-21 11:00",
+       "version": "VO",
+       "subtitles": null,
+       "special": null
+      }
+     ],
+     "posterThumb": "data/posters/7ee525121423e128.jpg"
     },
     {
      "title": "No Good Men",
@@ -3211,6 +5955,40 @@
       }
      ],
      "posterThumb": "data/posters/fca790770949cbf9.jpg"
+    },
+    {
+     "title": "Panique à Noël",
+     "originalTitle": "Hvis ingen går i fella",
+     "year": 2025,
+     "duration": 80,
+     "directors": [
+      "Henrik Martin Dahlsbakken"
+     ],
+     "poster": "https://static.cinebel.be/img/movie/poster/small/1027852_fr_panique_a_noel_1791981304392.jpg",
+     "cinebelId": 1027852,
+     "url": "https://cinebel.dhnet.be/film/1027852/Hvis%20ingen%20g%C3%A5r%20i%20fella",
+     "cinebelUrl": "https://cinebel.dhnet.be/film/1027852/Hvis%20ingen%20g%C3%A5r%20i%20fella",
+     "showtimes": [
+      {
+       "time": "2026-12-19 11:00",
+       "version": "NV",
+       "subtitles": null,
+       "special": null
+      },
+      {
+       "time": "2026-12-20 14:30",
+       "version": "NV",
+       "subtitles": null,
+       "special": null
+      },
+      {
+       "time": "2026-12-21 17:30",
+       "version": "NV",
+       "subtitles": null,
+       "special": null
+      }
+     ],
+     "posterThumb": "data/posters/ba1d81c60a0a8985.jpg"
     },
     {
      "title": "Paper Tiger",
@@ -3242,9 +6020,85 @@
        "version": "VO",
        "subtitles": "S.t. fr/nl",
        "special": null
+      },
+      {
+       "time": "2026-12-18 14:30",
+       "version": "VO",
+       "subtitles": "S.t. fr/nl",
+       "special": null
+      },
+      {
+       "time": "2026-12-19 17:30",
+       "version": "VO",
+       "subtitles": "S.t. fr/nl",
+       "special": null
+      },
+      {
+       "time": "2026-12-20 20:30",
+       "version": "VO",
+       "subtitles": "S.t. fr/nl",
+       "special": null
+      },
+      {
+       "time": "2026-12-21 11:00",
+       "version": "VO",
+       "subtitles": "S.t. fr/nl",
+       "special": null
+      },
+      {
+       "time": "2026-12-22 14:30",
+       "version": "VO",
+       "subtitles": "S.t. fr/nl",
+       "special": null
       }
      ],
      "posterThumb": "data/posters/e1a5afe62798b725.jpg"
+    },
+    {
+     "title": "Soudain",
+     "originalTitle": "All of a Sudden",
+     "year": 2026,
+     "duration": 196,
+     "directors": [
+      "Ryusuke Hamaguchi"
+     ],
+     "poster": "https://static.cinebel.be/img/movie/poster/small/1027595_fr_soudain_1791984985241.jpg",
+     "cinebelId": 1027595,
+     "url": "https://cinebel.dhnet.be/film/1027595/All%20of%20a%20Sudden",
+     "cinebelUrl": "https://cinebel.dhnet.be/film/1027595/All%20of%20a%20Sudden",
+     "showtimes": [
+      {
+       "time": "2026-12-16 16:30",
+       "version": "VO",
+       "subtitles": "S.t. fr/nl",
+       "special": null
+      },
+      {
+       "time": "2026-12-19 16:30",
+       "version": "VO",
+       "subtitles": "S.t. fr/nl",
+       "special": null
+      },
+      {
+       "time": "2026-12-20 13:30",
+       "version": "VO",
+       "subtitles": "S.t. fr/nl",
+       "special": null
+      },
+      {
+       "time": "2026-12-21 20:15",
+       "version": "VO",
+       "subtitles": "S.t. fr/nl",
+       "special": null
+      },
+      {
+       "time": "2026-12-22 16:30",
+       "version": "VO",
+       "subtitles": "S.t. fr/nl",
+       "special": null
+      }
+     ],
+     "posterThumb": "data/posters/b82ef191903e65ab.jpg"
     },
     {
      "title": "Vous avez un message",
@@ -3286,6 +6140,30 @@
        "version": "VO",
        "subtitles": "S.t. fr/nl",
        "special": null
+      },
+      {
+       "time": "2026-12-16 17:30",
+       "version": "VO",
+       "subtitles": "S.t. fr/nl",
+       "special": null
+      },
+      {
+       "time": "2026-12-17 14:30",
+       "version": "VO",
+       "subtitles": "S.t. fr/nl",
+       "special": null
+      },
+      {
+       "time": "2026-12-17 20:30",
+       "version": "VO",
+       "subtitles": "S.t. fr/nl",
+       "special": null
+      },
+      {
+       "time": "2026-12-18 17:30",
+       "version": "VO",
+       "subtitles": "S.t. fr/nl",
+       "special": null
       }
      ],
      "posterThumb": "data/posters/cadb982379536bef.jpg"
@@ -3308,6 +6186,60 @@
        "version": "VO",
        "subtitles": "S.t. fr/nl",
        "special": null
+      },
+      {
+       "time": "2026-12-16 20:30",
+       "version": "VO",
+       "subtitles": "S.t. fr/nl",
+       "special": null
+      },
+      {
+       "time": "2026-12-17 17:30",
+       "version": "VO",
+       "subtitles": "S.t. fr/nl",
+       "special": null
+      },
+      {
+       "time": "2026-12-18 14:30",
+       "version": "VO",
+       "subtitles": "S.t. fr/nl",
+       "special": null
+      },
+      {
+       "time": "2026-12-19 11:00",
+       "version": "VO",
+       "subtitles": "S.t. fr/nl",
+       "special": null
+      },
+      {
+       "time": "2026-12-19 20:30",
+       "version": "VO",
+       "subtitles": "S.t. fr/nl",
+       "special": null
+      },
+      {
+       "time": "2026-12-20 17:30",
+       "version": "VO",
+       "subtitles": "S.t. fr/nl",
+       "special": null
+      },
+      {
+       "time": "2026-12-21 14:30",
+       "version": "VO",
+       "subtitles": "S.t. fr/nl",
+       "special": null
+      },
+      {
+       "time": "2026-12-22 11:00",
+       "version": "VO",
+       "subtitles": "S.t. fr/nl",
+       "special": null
+      },
+      {
+       "time": "2026-12-22 20:30",
+       "version": "VO",
+       "subtitles": "S.t. fr/nl",
+       "special": null
       }
      ],
      "posterThumb": "data/posters/748259b7d06bc0b1.jpg"
@@ -3321,6 +6253,34 @@
    "name": "Studio Skoop Gent",
    "source": "cinebel (next ~2 days only)",
    "films": [
+    {
+     "title": "Billie à la croisée des mondes",
+     "originalTitle": "Hexed",
+     "year": 2026,
+     "duration": 93,
+     "directors": [
+      "Josie Trinidad"
+     ],
+     "poster": "https://static.cinebel.be/img/movie/poster/small/1027637_fr_billie_a_la_croisee_des_mondes_1791969342933.jpg",
+     "cinebelId": 1027637,
+     "url": "https://cinebel.dhnet.be/film/1027637/Hexed",
+     "cinebelUrl": "https://cinebel.dhnet.be/film/1027637/Hexed",
+     "showtimes": [
+      {
+       "time": "2026-12-21 14:30",
+       "version": "NV",
+       "subtitles": null,
+       "special": null
+      },
+      {
+       "time": "2026-12-22 14:15",
+       "version": "NV",
+       "subtitles": null,
+       "special": null
+      }
+     ],
+     "posterThumb": "data/posters/5664586a4ec94221.jpg"
+    },
     {
      "title": "Changer l'eau des fleurs",
      "originalTitle": null,
@@ -3345,9 +6305,103 @@
        "version": "VO",
        "subtitles": "S.t. nl",
        "special": null
+      },
+      {
+       "time": "2026-12-16 14:15",
+       "version": "VO",
+       "subtitles": "S.t. nl",
+       "special": null
+      },
+      {
+       "time": "2026-12-17 17:00",
+       "version": "VO",
+       "subtitles": "S.t. nl",
+       "special": null
+      },
+      {
+       "time": "2026-12-18 14:15",
+       "version": "VO",
+       "subtitles": "S.t. nl",
+       "special": null
+      },
+      {
+       "time": "2026-12-18 19:45",
+       "version": "VO",
+       "subtitles": "S.t. nl",
+       "special": null
+      },
+      {
+       "time": "2026-12-19 16:45",
+       "version": "VO",
+       "subtitles": "S.t. nl",
+       "special": null
+      },
+      {
+       "time": "2026-12-20 17:00",
+       "version": "VO",
+       "subtitles": "S.t. nl",
+       "special": null
+      },
+      {
+       "time": "2026-12-21 20:00",
+       "version": "VO",
+       "subtitles": "S.t. nl",
+       "special": null
+      },
+      {
+       "time": "2026-12-22 11:00",
+       "version": "VO",
+       "subtitles": "S.t. nl",
+       "special": null
+      },
+      {
+       "time": "2026-12-22 14:15",
+       "version": "VO",
+       "subtitles": "S.t. nl",
+       "special": null
       }
      ],
      "posterThumb": "data/posters/ea4bb437a6af03c0.jpg"
+    },
+    {
+     "title": "Club Kid",
+     "originalTitle": null,
+     "year": 2026,
+     "duration": 122,
+     "directors": [
+      "Jordan Firstman"
+     ],
+     "poster": "https://static.cinebel.be/img/movie/poster/small/1028017_fr__1790352481899.jpg",
+     "cinebelId": 1028017,
+     "url": "https://cinebel.dhnet.be/film/1028017/Club%20Kid",
+     "cinebelUrl": "https://cinebel.dhnet.be/film/1028017/Club%20Kid",
+     "showtimes": [
+      {
+       "time": "2026-12-16 22:30",
+       "version": "VO",
+       "subtitles": "S.t. fr/nl",
+       "special": null
+      },
+      {
+       "time": "2026-12-17 22:30",
+       "version": "VO",
+       "subtitles": "S.t. fr/nl",
+       "special": null
+      },
+      {
+       "time": "2026-12-19 22:30",
+       "version": "VO",
+       "subtitles": "S.t. fr/nl",
+       "special": null
+      },
+      {
+       "time": "2026-12-21 17:30",
+       "version": "VO",
+       "subtitles": "S.t. fr/nl",
+       "special": null
+      }
+     ],
+     "posterThumb": "data/posters/3684bb436c829601.jpg"
     },
     {
      "title": "Coward",
@@ -3379,9 +6433,113 @@
        "version": "VO",
        "subtitles": "S.t. nl",
        "special": null
+      },
+      {
+       "time": "2026-12-16 17:15",
+       "version": "VO",
+       "subtitles": "S.t. nl",
+       "special": null
+      },
+      {
+       "time": "2026-12-16 22:15",
+       "version": "VO",
+       "subtitles": "S.t. nl",
+       "special": null
+      },
+      {
+       "time": "2026-12-17 17:15",
+       "version": "VO",
+       "subtitles": "S.t. nl",
+       "special": null
+      },
+      {
+       "time": "2026-12-18 14:30",
+       "version": "VO",
+       "subtitles": "S.t. nl",
+       "special": null
+      },
+      {
+       "time": "2026-12-18 19:45",
+       "version": "VO",
+       "subtitles": "S.t. nl",
+       "special": null
+      },
+      {
+       "time": "2026-12-19 14:15",
+       "version": "VO",
+       "subtitles": "S.t. nl",
+       "special": null
+      },
+      {
+       "time": "2026-12-20 17:00",
+       "version": "VO",
+       "subtitles": "S.t. nl",
+       "special": null
+      },
+      {
+       "time": "2026-12-21 17:15",
+       "version": "VO",
+       "subtitles": "S.t. nl",
+       "special": null
+      },
+      {
+       "time": "2026-12-22 17:15",
+       "version": "VO",
+       "subtitles": "S.t. nl",
+       "special": null
       }
      ],
      "posterThumb": "data/posters/02728bda7d3329e1.jpg"
+    },
+    {
+     "title": "Dikkie Dik krijgt bezoek",
+     "originalTitle": null,
+     "year": 2026,
+     "duration": 70,
+     "directors": [
+      "Joost Van den Bosch"
+     ],
+     "poster": "https://static.cinebel.be/img/movie/poster/small/1028247_fr__1797245365918.jpg",
+     "cinebelId": 1028247,
+     "url": "https://cinebel.dhnet.be/film/1028247/Dikkie%20Dik%20krijgt%20bezoek",
+     "cinebelUrl": "https://cinebel.dhnet.be/film/1028247/Dikkie%20Dik%20krijgt%20bezoek",
+     "showtimes": [
+      {
+       "time": "2026-12-21 11:00",
+       "version": "VO",
+       "subtitles": null,
+       "special": null
+      }
+     ],
+     "posterThumb": "data/posters/9b0eac91f34e7b56.jpg"
+    },
+    {
+     "title": "Donnie Darko",
+     "originalTitle": null,
+     "year": 2001,
+     "duration": 107,
+     "directors": [
+      "Richard Kelly"
+     ],
+     "poster": "https://static.cinebel.be/img/movie/poster/small/7640_fr_donnie_darko_1312293735340.jpg",
+     "cinebelId": 7640,
+     "url": "https://cinebel.dhnet.be/film/7640/Donnie%20Darko",
+     "cinebelUrl": "https://cinebel.dhnet.be/film/7640/Donnie%20Darko",
+     "showtimes": [
+      {
+       "time": "2026-12-16 22:30",
+       "version": "VO",
+       "subtitles": "S.t. nl",
+       "special": null
+      },
+      {
+       "time": "2026-12-18 17:30",
+       "version": "VO",
+       "subtitles": "S.t. nl",
+       "special": null
+      }
+     ],
+     "posterThumb": "data/posters/87c70a9c63e895cd.jpg"
     },
     {
      "title": "Dune: Troisième partie",
@@ -3398,6 +6556,108 @@
      "showtimes": [
       {
        "time": "2026-12-15 20:00",
+       "version": "VO",
+       "subtitles": "S.t. fr/nl",
+       "special": null
+      },
+      {
+       "time": "2026-12-16 14:15",
+       "version": "VO",
+       "subtitles": "S.t. fr/nl",
+       "special": null
+      },
+      {
+       "time": "2026-12-16 19:45",
+       "version": "VO",
+       "subtitles": "S.t. fr/nl",
+       "special": null
+      },
+      {
+       "time": "2026-12-16 22:15",
+       "version": "VO",
+       "subtitles": "S.t. fr/nl",
+       "special": null
+      },
+      {
+       "time": "2026-12-17 19:45",
+       "version": "VO",
+       "subtitles": "S.t. fr/nl",
+       "special": null
+      },
+      {
+       "time": "2026-12-17 22:15",
+       "version": "VO",
+       "subtitles": "S.t. fr/nl",
+       "special": null
+      },
+      {
+       "time": "2026-12-18 19:45",
+       "version": "VO",
+       "subtitles": "S.t. fr/nl",
+       "special": null
+      },
+      {
+       "time": "2026-12-18 22:15",
+       "version": "VO",
+       "subtitles": "S.t. fr/nl",
+       "special": null
+      },
+      {
+       "time": "2026-12-19 14:00",
+       "version": "VO",
+       "subtitles": "S.t. fr/nl",
+       "special": null
+      },
+      {
+       "time": "2026-12-19 19:45",
+       "version": "VO",
+       "subtitles": "S.t. fr/nl",
+       "special": null
+      },
+      {
+       "time": "2026-12-19 22:00",
+       "version": "VO",
+       "subtitles": "S.t. fr/nl",
+       "special": null
+      },
+      {
+       "time": "2026-12-20 11:00",
+       "version": "VO",
+       "subtitles": "S.t. fr/nl",
+       "special": null
+      },
+      {
+       "time": "2026-12-20 14:00",
+       "version": "VO",
+       "subtitles": "S.t. fr/nl",
+       "special": null
+      },
+      {
+       "time": "2026-12-20 20:15",
+       "version": "VO",
+       "subtitles": "S.t. fr/nl",
+       "special": null
+      },
+      {
+       "time": "2026-12-21 14:15",
+       "version": "VO",
+       "subtitles": "S.t. fr/nl",
+       "special": null
+      },
+      {
+       "time": "2026-12-21 19:45",
+       "version": "VO",
+       "subtitles": "S.t. fr/nl",
+       "special": null
+      },
+      {
+       "time": "2026-12-22 14:30",
+       "version": "VO",
+       "subtitles": "S.t. fr/nl",
+       "special": null
+      },
+      {
+       "time": "2026-12-22 19:45",
        "version": "VO",
        "subtitles": "S.t. fr/nl",
        "special": null
@@ -3441,6 +6701,72 @@
        "version": "VO",
        "subtitles": "S.t. fr/nl",
        "special": null
+      },
+      {
+       "time": "2026-12-16 14:15",
+       "version": "VO",
+       "subtitles": "S.t. fr/nl",
+       "special": null
+      },
+      {
+       "time": "2026-12-16 17:00",
+       "version": "VO",
+       "subtitles": "S.t. fr/nl",
+       "special": null
+      },
+      {
+       "time": "2026-12-17 14:00",
+       "version": "VO",
+       "subtitles": "S.t. fr/nl",
+       "special": null
+      },
+      {
+       "time": "2026-12-17 19:45",
+       "version": "VO",
+       "subtitles": "S.t. fr/nl",
+       "special": null
+      },
+      {
+       "time": "2026-12-18 17:00",
+       "version": "VO",
+       "subtitles": "S.t. fr/nl",
+       "special": null
+      },
+      {
+       "time": "2026-12-19 19:30",
+       "version": "VO",
+       "subtitles": "S.t. fr/nl",
+       "special": null
+      },
+      {
+       "time": "2026-12-20 14:00",
+       "version": "VO",
+       "subtitles": "S.t. fr/nl",
+       "special": null
+      },
+      {
+       "time": "2026-12-20 19:45",
+       "version": "VO",
+       "subtitles": "S.t. fr/nl",
+       "special": null
+      },
+      {
+       "time": "2026-12-21 17:00",
+       "version": "VO",
+       "subtitles": "S.t. fr/nl",
+       "special": null
+      },
+      {
+       "time": "2026-12-22 14:15",
+       "version": "VO",
+       "subtitles": "S.t. fr/nl",
+       "special": null
+      },
+      {
+       "time": "2026-12-22 20:00",
+       "version": "VO",
+       "subtitles": "S.t. fr/nl",
+       "special": null
       }
      ],
      "posterThumb": "data/posters/e527bacce434fe86.jpg"
@@ -3463,9 +6789,49 @@
        "version": "VO",
        "subtitles": "S.t. fr/nl",
        "special": null
+      },
+      {
+       "time": "2026-12-17 17:30",
+       "version": "VO",
+       "subtitles": "S.t. fr/nl",
+       "special": null
       }
      ],
      "posterThumb": "data/posters/0488b9bce8f1e3df.jpg"
+    },
+    {
+     "title": "L'Invitation",
+     "originalTitle": "The Invite",
+     "year": 2026,
+     "duration": 107,
+     "directors": [
+      "Olivia Wilde"
+     ],
+     "poster": "https://static.cinebel.be/img/movie/poster/small/1027719_fr_l_invitation_1787823611554.jpg",
+     "cinebelId": 1027719,
+     "url": "https://cinebel.dhnet.be/film/1027719/The%20Invite",
+     "cinebelUrl": "https://cinebel.dhnet.be/film/1027719/The%20Invite",
+     "showtimes": [
+      {
+       "time": "2026-12-18 22:30",
+       "version": "VO",
+       "subtitles": "S.t. fr/nl",
+       "special": null
+      },
+      {
+       "time": "2026-12-19 22:30",
+       "version": "VO",
+       "subtitles": "S.t. fr/nl",
+       "special": null
+      },
+      {
+       "time": "2026-12-22 17:30",
+       "version": "VO",
+       "subtitles": "S.t. fr/nl",
+       "special": null
+      }
+     ],
+     "posterThumb": "data/posters/7f3c156df3da8c26.jpg"
     },
     {
      "title": "La bola negra",
@@ -3482,6 +6848,102 @@
      "showtimes": [
       {
        "time": "2026-12-14 19:45",
+       "version": "VO",
+       "subtitles": "S.t. fr/nl",
+       "special": null
+      },
+      {
+       "time": "2026-12-16 14:15",
+       "version": "VO",
+       "subtitles": "S.t. fr/nl",
+       "special": null
+      },
+      {
+       "time": "2026-12-16 20:00",
+       "version": "VO",
+       "subtitles": "S.t. fr/nl",
+       "special": null
+      },
+      {
+       "time": "2026-12-17 14:15",
+       "version": "VO",
+       "subtitles": "S.t. fr/nl",
+       "special": null
+      },
+      {
+       "time": "2026-12-17 20:00",
+       "version": "VO",
+       "subtitles": "S.t. fr/nl",
+       "special": null
+      },
+      {
+       "time": "2026-12-18 14:15",
+       "version": "VO",
+       "subtitles": "S.t. fr/nl",
+       "special": null
+      },
+      {
+       "time": "2026-12-18 20:00",
+       "version": "VO",
+       "subtitles": "S.t. fr/nl",
+       "special": null
+      },
+      {
+       "time": "2026-12-19 16:45",
+       "version": "VO",
+       "subtitles": "S.t. fr/nl",
+       "special": null
+      },
+      {
+       "time": "2026-12-19 20:00",
+       "version": "VO",
+       "subtitles": "S.t. fr/nl",
+       "special": null
+      },
+      {
+       "time": "2026-12-20 11:00",
+       "version": "VO",
+       "subtitles": "S.t. fr/nl",
+       "special": null
+      },
+      {
+       "time": "2026-12-20 13:45",
+       "version": "VO",
+       "subtitles": "S.t. fr/nl",
+       "special": null
+      },
+      {
+       "time": "2026-12-20 17:00",
+       "version": "VO",
+       "subtitles": "S.t. fr/nl",
+       "special": null
+      },
+      {
+       "time": "2026-12-20 19:45",
+       "version": "VO",
+       "subtitles": "S.t. fr/nl",
+       "special": null
+      },
+      {
+       "time": "2026-12-21 14:15",
+       "version": "VO",
+       "subtitles": "S.t. fr/nl",
+       "special": null
+      },
+      {
+       "time": "2026-12-21 20:00",
+       "version": "VO",
+       "subtitles": "S.t. fr/nl",
+       "special": null
+      },
+      {
+       "time": "2026-12-22 14:15",
+       "version": "VO",
+       "subtitles": "S.t. fr/nl",
+       "special": null
+      },
+      {
+       "time": "2026-12-22 20:00",
        "version": "VO",
        "subtitles": "S.t. fr/nl",
        "special": null
@@ -3513,6 +6975,24 @@
        "version": "VO",
        "subtitles": "S.t. nl",
        "special": null
+      },
+      {
+       "time": "2026-12-17 17:00",
+       "version": "VO",
+       "subtitles": "S.t. nl",
+       "special": null
+      },
+      {
+       "time": "2026-12-19 17:00",
+       "version": "VO",
+       "subtitles": "S.t. nl",
+       "special": null
+      },
+      {
+       "time": "2026-12-21 17:00",
+       "version": "VO",
+       "subtitles": "S.t. nl",
+       "special": null
       }
      ],
      "posterThumb": "data/posters/d2ba505675dcd990.jpg"
@@ -3532,6 +7012,18 @@
      "showtimes": [
       {
        "time": "2026-12-15 17:30",
+       "version": "VO",
+       "subtitles": "S.t. nl",
+       "special": null
+      },
+      {
+       "time": "2026-12-16 17:15",
+       "version": "VO",
+       "subtitles": "S.t. nl",
+       "special": null
+      },
+      {
+       "time": "2026-12-18 22:15",
        "version": "VO",
        "subtitles": "S.t. nl",
        "special": null
@@ -3575,9 +7067,109 @@
        "version": "VO",
        "subtitles": "S.t. nl",
        "special": null
+      },
+      {
+       "time": "2026-12-16 19:45",
+       "version": "VO",
+       "subtitles": "S.t. nl",
+       "special": null
+      },
+      {
+       "time": "2026-12-17 14:15",
+       "version": "VO",
+       "subtitles": "S.t. nl",
+       "special": null
+      },
+      {
+       "time": "2026-12-17 19:30",
+       "version": "VO",
+       "subtitles": "S.t. nl",
+       "special": null
+      },
+      {
+       "time": "2026-12-18 17:00",
+       "version": "VO",
+       "subtitles": "S.t. nl",
+       "special": null
+      },
+      {
+       "time": "2026-12-19 14:15",
+       "version": "VO",
+       "subtitles": "S.t. nl",
+       "special": null
+      },
+      {
+       "time": "2026-12-19 20:00",
+       "version": "VO",
+       "subtitles": "S.t. nl",
+       "special": null
+      },
+      {
+       "time": "2026-12-20 11:00",
+       "version": "VO",
+       "subtitles": "S.t. nl",
+       "special": null
+      },
+      {
+       "time": "2026-12-20 20:30",
+       "version": "VO",
+       "subtitles": "S.t. nl",
+       "special": null
+      },
+      {
+       "time": "2026-12-21 11:00",
+       "version": "VO",
+       "subtitles": "S.t. nl",
+       "special": null
+      },
+      {
+       "time": "2026-12-21 17:15",
+       "version": "VO",
+       "subtitles": "S.t. nl",
+       "special": null
+      },
+      {
+       "time": "2026-12-22 11:00",
+       "version": "VO",
+       "subtitles": "S.t. nl",
+       "special": null
+      },
+      {
+       "time": "2026-12-22 20:15",
+       "version": "VO",
+       "subtitles": "S.t. nl",
+       "special": null
       }
      ],
      "posterThumb": "data/posters/2047db87a81361c7.jpg"
+    },
+    {
+     "title": "Le Noël d'Ernest et Célestine",
+     "originalTitle": null,
+     "year": 2026,
+     "duration": 60,
+     "directors": [
+      "Aurélie Raphaël"
+     ],
+     "poster": "https://static.cinebel.be/img/movie/poster/small/1027858_fr__1793899511993.jpg",
+     "cinebelId": 1027858,
+     "url": "https://cinebel.dhnet.be/film/1027858/Le%20No%C3%ABl%20d'Ernest%20et%20C%C3%A9lestine",
+     "cinebelUrl": "https://cinebel.dhnet.be/film/1027858/Le%20No%C3%ABl%20d'Ernest%20et%20C%C3%A9lestine",
+     "showtimes": [
+      {
+       "time": "2026-12-20 11:00",
+       "version": "NV",
+       "subtitles": null,
+       "special": null
+      },
+      {
+       "time": "2026-12-22 11:00",
+       "version": "NV",
+       "subtitles": null,
+       "special": null
+      }
+     ],
+     "posterThumb": "data/posters/bb0dcd87fe06ac92.jpg"
     },
     {
      "title": "Minotaure",
@@ -3609,9 +7201,77 @@
        "version": "VO",
        "subtitles": "S.t. fr/nl",
        "special": null
+      },
+      {
+       "time": "2026-12-16 17:00",
+       "version": "VO",
+       "subtitles": "S.t. fr/nl",
+       "special": null
+      },
+      {
+       "time": "2026-12-17 14:15",
+       "version": "VO",
+       "subtitles": "S.t. fr/nl",
+       "special": null
+      },
+      {
+       "time": "2026-12-18 17:00",
+       "version": "VO",
+       "subtitles": "S.t. fr/nl",
+       "special": null
+      },
+      {
+       "time": "2026-12-19 17:00",
+       "version": "VO",
+       "subtitles": "S.t. fr/nl",
+       "special": null
+      },
+      {
+       "time": "2026-12-20 19:45",
+       "version": "VO",
+       "subtitles": "S.t. fr/nl",
+       "special": null
+      },
+      {
+       "time": "2026-12-21 14:30",
+       "version": "VO",
+       "subtitles": "S.t. fr/nl",
+       "special": null
+      },
+      {
+       "time": "2026-12-22 20:00",
+       "version": "VO",
+       "subtitles": "S.t. fr/nl",
+       "special": null
       }
      ],
      "posterThumb": "data/posters/c2c152df6d64a95f.jpg"
+    },
+    {
+     "title": "Nijntje en vriendjes: winterpret",
+     "originalTitle": null,
+     "year": 2026,
+     "duration": 42,
+     "directors": [],
+     "poster": "https://static.cinebel.be/img/movie/poster/small/1028225_fr__1796652432704.jpg",
+     "cinebelId": 1028225,
+     "url": "https://cinebel.dhnet.be/film/1028225/Nijntje%20en%20vriendjes:%20winterpret",
+     "cinebelUrl": "https://cinebel.dhnet.be/film/1028225/Nijntje%20en%20vriendjes:%20winterpret",
+     "showtimes": [
+      {
+       "time": "2026-12-21 11:00",
+       "version": "VO",
+       "subtitles": null,
+       "special": null
+      },
+      {
+       "time": "2026-12-22 11:00",
+       "version": "VO",
+       "subtitles": null,
+       "special": null
+      }
+     ],
+     "posterThumb": "data/posters/7ee525121423e128.jpg"
     },
     {
      "title": "Nosferatu",
@@ -3628,6 +7288,12 @@
      "showtimes": [
       {
        "time": "2026-12-14 17:15",
+       "version": "VO",
+       "subtitles": null,
+       "special": null
+      },
+      {
+       "time": "2026-12-16 17:15",
        "version": "VO",
        "subtitles": null,
        "special": null
@@ -3656,6 +7322,36 @@
       },
       {
        "time": "2026-12-15 14:00",
+       "version": "VO",
+       "subtitles": "S.t. fr/nl",
+       "special": null
+      },
+      {
+       "time": "2026-12-17 14:00",
+       "version": "VO",
+       "subtitles": "S.t. fr/nl",
+       "special": null
+      },
+      {
+       "time": "2026-12-18 14:00",
+       "version": "VO",
+       "subtitles": "S.t. fr/nl",
+       "special": null
+      },
+      {
+       "time": "2026-12-19 13:30",
+       "version": "VO",
+       "subtitles": "S.t. fr/nl",
+       "special": null
+      },
+      {
+       "time": "2026-12-20 16:45",
+       "version": "VO",
+       "subtitles": "S.t. fr/nl",
+       "special": null
+      },
+      {
+       "time": "2026-12-22 16:30",
        "version": "VO",
        "subtitles": "S.t. fr/nl",
        "special": null
@@ -3709,6 +7405,60 @@
        "version": "VO",
        "subtitles": "S.t. fr/nl",
        "special": null
+      },
+      {
+       "time": "2026-12-16 19:45",
+       "version": "VO",
+       "subtitles": "S.t. fr/nl",
+       "special": null
+      },
+      {
+       "time": "2026-12-17 22:30",
+       "version": "VO",
+       "subtitles": "S.t. fr/nl",
+       "special": null
+      },
+      {
+       "time": "2026-12-18 17:30",
+       "version": "VO",
+       "subtitles": "S.t. fr/nl",
+       "special": null
+      },
+      {
+       "time": "2026-12-18 22:30",
+       "version": "VO",
+       "subtitles": "S.t. fr/nl",
+       "special": null
+      },
+      {
+       "time": "2026-12-19 19:45",
+       "version": "VO",
+       "subtitles": "S.t. fr/nl",
+       "special": null
+      },
+      {
+       "time": "2026-12-20 14:15",
+       "version": "VO",
+       "subtitles": "S.t. fr/nl",
+       "special": null
+      },
+      {
+       "time": "2026-12-21 11:00",
+       "version": "VO",
+       "subtitles": "S.t. fr/nl",
+       "special": null
+      },
+      {
+       "time": "2026-12-21 20:00",
+       "version": "VO",
+       "subtitles": "S.t. fr/nl",
+       "special": null
+      },
+      {
+       "time": "2026-12-22 17:30",
+       "version": "VO",
+       "subtitles": "S.t. fr/nl",
+       "special": null
       }
      ],
      "posterThumb": "data/posters/cadb982379536bef.jpg"
@@ -3734,6 +7484,108 @@
       },
       {
        "time": "2026-12-15 17:15",
+       "version": "VO",
+       "subtitles": "S.t. fr/nl",
+       "special": null
+      },
+      {
+       "time": "2026-12-16 14:15",
+       "version": "VO",
+       "subtitles": "S.t. fr/nl",
+       "special": null
+      },
+      {
+       "time": "2026-12-16 19:45",
+       "version": "VO",
+       "subtitles": "S.t. fr/nl",
+       "special": null
+      },
+      {
+       "time": "2026-12-17 17:00",
+       "version": "VO",
+       "subtitles": "S.t. fr/nl",
+       "special": null
+      },
+      {
+       "time": "2026-12-17 22:00",
+       "version": "VO",
+       "subtitles": "S.t. fr/nl",
+       "special": null
+      },
+      {
+       "time": "2026-12-18 14:30",
+       "version": "VO",
+       "subtitles": "S.t. fr/nl",
+       "special": null
+      },
+      {
+       "time": "2026-12-18 19:45",
+       "version": "VO",
+       "subtitles": "S.t. fr/nl",
+       "special": null
+      },
+      {
+       "time": "2026-12-19 14:00",
+       "version": "VO",
+       "subtitles": "S.t. fr/nl",
+       "special": null
+      },
+      {
+       "time": "2026-12-19 17:15",
+       "version": "VO",
+       "subtitles": "S.t. fr/nl",
+       "special": null
+      },
+      {
+       "time": "2026-12-19 22:15",
+       "version": "VO",
+       "subtitles": "S.t. fr/nl",
+       "special": null
+      },
+      {
+       "time": "2026-12-20 11:00",
+       "version": "VO",
+       "subtitles": "S.t. fr/nl",
+       "special": null
+      },
+      {
+       "time": "2026-12-20 14:15",
+       "version": "VO",
+       "subtitles": "S.t. fr/nl",
+       "special": null
+      },
+      {
+       "time": "2026-12-20 17:00",
+       "version": "VO",
+       "subtitles": "S.t. fr/nl",
+       "special": null
+      },
+      {
+       "time": "2026-12-21 11:00",
+       "version": "VO",
+       "subtitles": "S.t. fr/nl",
+       "special": null
+      },
+      {
+       "time": "2026-12-21 14:15",
+       "version": "VO",
+       "subtitles": "S.t. fr/nl",
+       "special": null
+      },
+      {
+       "time": "2026-12-21 20:00",
+       "version": "VO",
+       "subtitles": "S.t. fr/nl",
+       "special": null
+      },
+      {
+       "time": "2026-12-22 11:00",
+       "version": "VO",
+       "subtitles": "S.t. fr/nl",
+       "special": null
+      },
+      {
+       "time": "2026-12-22 17:15",
        "version": "VO",
        "subtitles": "S.t. fr/nl",
        "special": null
