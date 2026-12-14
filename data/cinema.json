@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-14T10:55:10.762Z",
+ "generatedAt": "2026-12-14T14:00:30.867Z",
  "status": {
   "cinemas": {
-   "pathe-sint-niklaas": "fresh: 38 films",
+   "pathe-sint-niklaas": "fresh: 37 films",
    "sphinx-gent": "fresh: 16 films",
    "studio-skoop-gent": "fresh: 15 films"
   },
@@ -1019,97 +1019,6 @@
       }
      ],
      "posterThumb": "data/posters/be879986afe95027.jpg"
-    },
-    {
-     "title": "The Angry Birds Movie 3",
-     "originalTitle": "Angry Birds : La grande envolée",
-     "year": 2026,
-     "duration": 98,
-     "directors": [
-      "John Rice"
-     ],
-     "genres": [
-      "Action",
-      "Animation",
-      "Comédie"
-     ],
-     "releaseAt": "2026-12-23",
-     "url": "https://www.pathe.be/nl/films/the-angry-birds-movie-3-57166",
-     "poster": "https://media.pathe.be/movie/alex/HO00003869/poster/md/2/movie&uuid=F7AD55CB-2BBD-4EDC-9B98-3D783805542D",
-     "slug": "the-angry-birds-movie-3-57166",
-     "isNew": false,
-     "isComingSoon": true,
-     "specialEvent": false,
-     "allDays": [
-      "2026-12-18",
-      "2026-12-19",
-      "2026-12-20",
-      "2026-12-21",
-      "2026-12-22"
-     ],
-     "showtimes": [
-      {
-       "time": "2026-12-18 13:45",
-       "version": "nlbe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats",
-        "AVP"
-       ],
-       "status": "available",
-       "special": "Voorpremière"
-      },
-      {
-       "time": "2026-12-19 13:45",
-       "version": "nlbe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats",
-        "AVP"
-       ],
-       "status": "available",
-       "special": "Voorpremière"
-      },
-      {
-       "time": "2026-12-20 13:45",
-       "version": "nlbe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats",
-        "AVP"
-       ],
-       "status": "available",
-       "special": "Voorpremière"
-      },
-      {
-       "time": "2026-12-21 13:45",
-       "version": "nlbe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats",
-        "AVP"
-       ],
-       "status": "available",
-       "special": "Voorpremière"
-      },
-      {
-       "time": "2026-12-22 13:45",
-       "version": "nlbe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats",
-        "AVP"
-       ],
-       "status": "available",
-       "special": "Voorpremière"
-      }
-     ],
-     "posterThumb": "data/posters/f0a5261b7ee2e031.jpg"
     },
     {
      "title": "Cine Seniors: Heysel 85",
@@ -2187,17 +2096,6 @@
      ],
      "showtimes": [
       {
-       "time": "2026-12-14 14:15",
-       "version": "vobe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
-      {
        "time": "2026-12-14 17:15",
        "version": "vobe",
        "tags": [
@@ -2402,17 +2300,6 @@
      ],
      "showtimes": [
       {
-       "time": "2026-12-14 14:15",
-       "version": "vobe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
-      {
        "time": "2026-12-14 16:45",
        "version": "vobe",
        "tags": [
@@ -2566,17 +2453,6 @@
      ],
      "showtimes": [
       {
-       "time": "2026-12-14 14:30",
-       "version": "vobe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
-      {
        "time": "2026-12-14 17:00",
        "version": "vobe",
        "tags": [
@@ -2710,18 +2586,6 @@
      ],
      "showtimes": [
       {
-       "time": "2026-12-14 13:45",
-       "version": "vobe",
-       "tags": [
-        "ATMOS",
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
-      {
        "time": "2026-12-14 17:00",
        "version": "vobe",
        "tags": [
@@ -2818,17 +2682,6 @@
       "2026-12-15"
      ],
      "showtimes": [
-      {
-       "time": "2026-12-14 14:30",
-       "version": "nlbe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
       {
        "time": "2026-12-14 17:00",
        "version": "nlbe",
@@ -3008,17 +2861,6 @@
       "2026-12-15"
      ],
      "showtimes": [
-      {
-       "time": "2026-12-14 14:30",
-       "version": "vobe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
       {
        "time": "2026-12-14 17:15",
        "version": "vobe",
