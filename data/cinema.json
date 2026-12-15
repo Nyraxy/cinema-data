@@ -1,13 +1,13 @@
 {
- "generatedAt": "2026-12-15T16:40:52.425Z",
+ "generatedAt": "2026-12-15T19:23:51.024Z",
  "status": {
   "cinemas": {
-   "pathe-sint-niklaas": "fresh: 40 films",
+   "pathe-sint-niklaas": "fresh: 39 films",
    "sphinx-gent": "fresh: 28 films",
    "studio-skoop-gent": "fresh: 22 films"
   },
-  "watchlist": "letterboxd: 1349",
-  "watched": "2081 films (1861 rated, 1212 liked); history from export + new watches added automatically",
+  "watchlist": "letterboxd: 1348",
+  "watched": "2082 films (1862 rated, 1212 liked); history from export + new watches added automatically",
   "errors": [
    "letterboxd films page 1: https://letterboxd.com/Nyrax/films/: gave up after 4 tries"
   ]
@@ -3003,50 +3003,11 @@
         "pmr",
         "relaxseats"
        ],
-       "status": "available",
+       "status": "soldout",
        "special": null
       }
      ],
      "posterThumb": "data/posters/6ea76779573b638a.jpg"
-    },
-    {
-     "title": "Dune : Part Three Exclusieve Avant-première",
-     "originalTitle": "Avant-première exceptionnelle Dune : Troisième partie",
-     "year": 2026,
-     "duration": 150,
-     "directors": [
-      "Denis Villeneuve"
-     ],
-     "genres": [
-      "Action",
-      "Aventure",
-      "Science-Fiction"
-     ],
-     "releaseAt": "2026-12-15",
-     "url": "https://www.pathe.be/nl/films/dune-part-three-exclusieve-avant-premiere-55266",
-     "poster": "https://media.pathe.be/movie/alex/HO00003652/poster/md/4/movie&uuid=ECE4CE76-6E31-4DAA-B4D0-60341673F73E",
-     "slug": "dune-part-three-exclusieve-avant-premiere-55266",
-     "isNew": true,
-     "isComingSoon": false,
-     "specialEvent": false,
-     "allDays": [
-      "2026-12-15"
-     ],
-     "showtimes": [
-      {
-       "time": "2026-12-15 19:30",
-       "version": "vobe",
-       "tags": [
-        "ATMOS",
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      }
-     ],
-     "posterThumb": "data/posters/8443f1ffb89eedbe.jpg"
     },
     {
      "title": "Siniclub: Fjord",
@@ -3394,17 +3355,6 @@
      ],
      "showtimes": [
       {
-       "time": "2026-12-15 19:15",
-       "version": "vobe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
-      {
        "time": "2026-12-15 21:45",
        "version": "vobe",
        "tags": [
@@ -3664,17 +3614,6 @@
       "2026-12-21"
      ],
      "showtimes": [
-      {
-       "time": "2026-12-15 19:30",
-       "version": "vobe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
       {
        "time": "2026-12-15 21:50",
        "version": "vobe",
@@ -3996,17 +3935,6 @@
       "2026-12-22"
      ],
      "showtimes": [
-      {
-       "time": "2026-12-15 17:45",
-       "version": "nlbe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
       {
        "time": "2026-12-15 20:00",
        "version": "nlbe",
@@ -7120,8 +7048,8 @@
     "name": "Miss Minoes (2001)"
    },
    {
-    "slug": "relative-2",
-    "name": "Relative"
+    "slug": "relative-2027",
+    "name": "Relative (2027)"
    },
    {
     "slug": "not-alone-2027",
@@ -9352,8 +9280,8 @@
     "name": "Stick It (2006)"
    },
    {
-    "slug": "the-catch-2027",
-    "name": "The Catch (2027)"
+    "slug": "the-catch-6",
+    "name": "The Catch"
    },
    {
     "slug": "star-80",
@@ -10130,10 +10058,6 @@
    {
     "slug": "omaha",
     "name": "Omaha (2025)"
-   },
-   {
-    "slug": "wildwood-2026",
-    "name": "Wildwood (2026)"
    },
    {
     "slug": "a-house-of-dynamite",
@@ -24978,6 +24902,12 @@
     "slug": "the-incomer",
     "rating": 4,
     "liked": true
+   },
+   {
+    "name": "Wildwood (2026)",
+    "slug": "wildwood-2026",
+    "rating": 3.5,
+    "liked": false
    }
   ]
  }
