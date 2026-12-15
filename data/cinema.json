@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-15T04:40:23.115Z",
+ "generatedAt": "2026-12-15T07:54:14.178Z",
  "status": {
   "cinemas": {
    "pathe-sint-niklaas": "fresh: 41 films",
@@ -7305,8 +7305,8 @@
     "name": "Miss Minoes (2001)"
    },
    {
-    "slug": "relative-2",
-    "name": "Relative"
+    "slug": "relative-2027",
+    "name": "Relative (2027)"
    },
    {
     "slug": "not-alone-2027",
@@ -9537,8 +9537,8 @@
     "name": "Stick It (2006)"
    },
    {
-    "slug": "the-catch-2027",
-    "name": "The Catch (2027)"
+    "slug": "the-catch-6",
+    "name": "The Catch"
    },
    {
     "slug": "star-80",
