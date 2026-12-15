@@ -1,13 +1,13 @@
 {
- "generatedAt": "2026-12-15T19:23:51.024Z",
+ "generatedAt": "2026-12-15T22:16:05.344Z",
  "status": {
   "cinemas": {
-   "pathe-sint-niklaas": "fresh: 39 films",
+   "pathe-sint-niklaas": "fresh: 37 films",
    "sphinx-gent": "fresh: 28 films",
    "studio-skoop-gent": "fresh: 22 films"
   },
-  "watchlist": "letterboxd: 1348",
-  "watched": "2082 films (1862 rated, 1212 liked); history from export + new watches added automatically",
+  "watchlist": "letterboxd: 1347",
+  "watched": "2083 films (1863 rated, 1213 liked); history from export + new watches added automatically",
   "errors": [
    "letterboxd films page 1: https://letterboxd.com/Nyrax/films/: gave up after 4 tries"
   ]
@@ -3010,189 +3010,6 @@
      "posterThumb": "data/posters/6ea76779573b638a.jpg"
     },
     {
-     "title": "Siniclub: Fjord",
-     "originalTitle": "Siniclub: Fjord",
-     "year": 2026,
-     "duration": 146,
-     "directors": [
-      "Cristian Mungiu"
-     ],
-     "genres": [
-      "Drame"
-     ],
-     "releaseAt": "2026-12-09",
-     "url": "https://www.pathe.be/nl/films/siniclub-fjord-56372",
-     "poster": "https://media.pathe.be/movie/alex/HO00003771/poster/md/2/movie&uuid=57E95C25-E696-4EFD-8D8C-76DC032F7A14",
-     "slug": "siniclub-fjord-56372",
-     "isNew": true,
-     "isComingSoon": false,
-     "specialEvent": false,
-     "allDays": [
-      "2026-12-15"
-     ],
-     "showtimes": [
-      {
-       "time": "2026-12-15 20:00",
-       "version": "vobe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      }
-     ],
-     "posterThumb": "data/posters/007750e9e51956d3.jpg"
-    },
-    {
-     "title": "Violette",
-     "originalTitle": "Changer l'eau des fleurs",
-     "year": 2026,
-     "duration": 138,
-     "directors": [
-      "Jean Pierre Jeunet"
-     ],
-     "genres": [
-      "Drame",
-      "Romance"
-     ],
-     "releaseAt": "2026-12-09",
-     "url": "https://www.pathe.be/nl/films/violette-55487",
-     "poster": "https://media.pathe.be/movie/alex/HO00003687/poster/md/1/movie&uuid=848EA4DC-94A2-4ECA-BCAD-560C15B2F055",
-     "slug": "violette-55487",
-     "isNew": true,
-     "isComingSoon": false,
-     "specialEvent": false,
-     "allDays": [
-      "2026-12-15"
-     ],
-     "showtimes": [
-      {
-       "time": "2026-12-15 20:15",
-       "version": "vobe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      }
-     ],
-     "posterThumb": "data/posters/762d8749eb843c6c.jpg"
-    },
-    {
-     "title": "Wildwood",
-     "originalTitle": "Wildwood : La Prophétie de la forêt",
-     "year": 2026,
-     "duration": 132,
-     "directors": [
-      "Travis Knight"
-     ],
-     "genres": [
-      "Animation",
-      "Aventure",
-      "Drame"
-     ],
-     "releaseAt": "2026-12-09",
-     "url": "https://www.pathe.be/nl/films/wildwood-57009",
-     "poster": "https://media.pathe.be/movie/alex/HO00003843/poster/md/2/movie&uuid=9403FD7E-5421-415E-B6A0-1A2402930163",
-     "slug": "wildwood-57009",
-     "isNew": true,
-     "isComingSoon": false,
-     "specialEvent": false,
-     "allDays": [
-      "2026-12-15",
-      "2026-12-16",
-      "2026-12-17",
-      "2026-12-18",
-      "2026-12-19",
-      "2026-12-21",
-      "2026-12-22"
-     ],
-     "showtimes": [
-      {
-       "time": "2026-12-15 20:00",
-       "version": "vobe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
-      {
-       "time": "2026-12-16 16:30",
-       "version": "vobe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
-      {
-       "time": "2026-12-17 16:30",
-       "version": "vobe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
-      {
-       "time": "2026-12-18 16:30",
-       "version": "vobe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
-      {
-       "time": "2026-12-19 16:30",
-       "version": "vobe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
-      {
-       "time": "2026-12-21 16:30",
-       "version": "vobe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
-      {
-       "time": "2026-12-22 16:30",
-       "version": "vobe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      }
-     ],
-     "posterThumb": "data/posters/2cf01fb8f62ba238.jpg"
-    },
-    {
      "title": "De Kat met de Hoed",
      "originalTitle": "Le Chat chapeauté",
      "year": 2026,
@@ -3328,34 +3145,36 @@
      "posterThumb": "data/posters/30eae661bef2da62.jpg"
     },
     {
-     "title": "Violent Night 2",
-     "originalTitle": "Violent Night 2",
+     "title": "Wildwood",
+     "originalTitle": "Wildwood : La Prophétie de la forêt",
      "year": 2026,
-     "duration": 110,
+     "duration": 132,
      "directors": [
-      "Tommy Wirkola"
+      "Travis Knight"
      ],
      "genres": [
-      "Action",
-      "Comédie"
+      "Animation",
+      "Aventure",
+      "Drame"
      ],
-     "releaseAt": "2026-12-02",
-     "url": "https://www.pathe.be/nl/films/violent-night-2-57004",
-     "poster": "https://media.pathe.be/movie/alex/HO00003838/poster/md/2/movie&uuid=FA011C15-CE3A-4E91-99FF-4DEC709ED869",
-     "slug": "violent-night-2-57004",
-     "isNew": false,
+     "releaseAt": "2026-12-09",
+     "url": "https://www.pathe.be/nl/films/wildwood-57009",
+     "poster": "https://media.pathe.be/movie/alex/HO00003843/poster/md/2/movie&uuid=9403FD7E-5421-415E-B6A0-1A2402930163",
+     "slug": "wildwood-57009",
+     "isNew": true,
      "isComingSoon": false,
      "specialEvent": false,
      "allDays": [
-      "2026-12-15",
       "2026-12-16",
+      "2026-12-17",
       "2026-12-18",
-      "2026-12-20",
+      "2026-12-19",
+      "2026-12-21",
       "2026-12-22"
      ],
      "showtimes": [
       {
-       "time": "2026-12-15 21:45",
+       "time": "2026-12-16 16:30",
        "version": "vobe",
        "tags": [
         "DEFAULT",
@@ -3366,7 +3185,7 @@
        "special": null
       },
       {
-       "time": "2026-12-16 22:30",
+       "time": "2026-12-17 16:30",
        "version": "vobe",
        "tags": [
         "DEFAULT",
@@ -3377,7 +3196,7 @@
        "special": null
       },
       {
-       "time": "2026-12-18 22:30",
+       "time": "2026-12-18 16:30",
        "version": "vobe",
        "tags": [
         "DEFAULT",
@@ -3388,7 +3207,7 @@
        "special": null
       },
       {
-       "time": "2026-12-20 22:30",
+       "time": "2026-12-19 16:30",
        "version": "vobe",
        "tags": [
         "DEFAULT",
@@ -3399,7 +3218,18 @@
        "special": null
       },
       {
-       "time": "2026-12-22 22:30",
+       "time": "2026-12-21 16:30",
+       "version": "vobe",
+       "tags": [
+        "DEFAULT",
+        "pmr",
+        "relaxseats"
+       ],
+       "status": "available",
+       "special": null
+      },
+      {
+       "time": "2026-12-22 16:30",
        "version": "vobe",
        "tags": [
         "DEFAULT",
@@ -3410,7 +3240,7 @@
        "special": null
       }
      ],
-     "posterThumb": "data/posters/bf816545ac71f800.jpg"
+     "posterThumb": "data/posters/2cf01fb8f62ba238.jpg"
     },
     {
      "title": "Asterix - Het Koninkrijk Nubië",
@@ -3592,30 +3422,33 @@
      "posterThumb": "data/posters/1a55d75e3f5e6d67.jpg"
     },
     {
-     "title": "Focker-in-Law",
-     "originalTitle": "Mon beau-père, ma belle-fille et moi",
+     "title": "Violent Night 2",
+     "originalTitle": "Violent Night 2",
      "year": 2026,
-     "duration": 105,
+     "duration": 110,
      "directors": [
-      "John Hamburg"
+      "Tommy Wirkola"
      ],
      "genres": [
+      "Action",
       "Comédie"
      ],
-     "releaseAt": "2026-11-25",
-     "url": "https://www.pathe.be/nl/films/focker-in-law-56078",
-     "poster": "https://media.pathe.be/movie/alex/HO00003739/poster/md/4/movie&uuid=F61219FC-66F5-4D2B-B78C-2754BCF908ED",
-     "slug": "focker-in-law-56078",
+     "releaseAt": "2026-12-02",
+     "url": "https://www.pathe.be/nl/films/violent-night-2-57004",
+     "poster": "https://media.pathe.be/movie/alex/HO00003838/poster/md/2/movie&uuid=FA011C15-CE3A-4E91-99FF-4DEC709ED869",
+     "slug": "violent-night-2-57004",
      "isNew": false,
      "isComingSoon": false,
      "specialEvent": false,
      "allDays": [
-      "2026-12-15",
-      "2026-12-21"
+      "2026-12-16",
+      "2026-12-18",
+      "2026-12-20",
+      "2026-12-22"
      ],
      "showtimes": [
       {
-       "time": "2026-12-15 21:50",
+       "time": "2026-12-16 22:30",
        "version": "vobe",
        "tags": [
         "DEFAULT",
@@ -3626,7 +3459,29 @@
        "special": null
       },
       {
-       "time": "2026-12-21 19:30",
+       "time": "2026-12-18 22:30",
+       "version": "vobe",
+       "tags": [
+        "DEFAULT",
+        "pmr",
+        "relaxseats"
+       ],
+       "status": "available",
+       "special": null
+      },
+      {
+       "time": "2026-12-20 22:30",
+       "version": "vobe",
+       "tags": [
+        "DEFAULT",
+        "pmr",
+        "relaxseats"
+       ],
+       "status": "available",
+       "special": null
+      },
+      {
+       "time": "2026-12-22 22:30",
        "version": "vobe",
        "tags": [
         "DEFAULT",
@@ -3637,7 +3492,7 @@
        "special": null
       }
      ],
-     "posterThumb": "data/posters/7ceb10eceee1e7ba.jpg"
+     "posterThumb": "data/posters/bf816545ac71f800.jpg"
     },
     {
      "title": "Disney's Hexed",
@@ -3906,6 +3761,42 @@
      "posterThumb": "data/posters/3b4288ee2b00c9d5.jpg"
     },
     {
+     "title": "Focker-in-Law",
+     "originalTitle": "Mon beau-père, ma belle-fille et moi",
+     "year": 2026,
+     "duration": 105,
+     "directors": [
+      "John Hamburg"
+     ],
+     "genres": [
+      "Comédie"
+     ],
+     "releaseAt": "2026-11-25",
+     "url": "https://www.pathe.be/nl/films/focker-in-law-56078",
+     "poster": "https://media.pathe.be/movie/alex/HO00003739/poster/md/4/movie&uuid=F61219FC-66F5-4D2B-B78C-2754BCF908ED",
+     "slug": "focker-in-law-56078",
+     "isNew": false,
+     "isComingSoon": false,
+     "specialEvent": false,
+     "allDays": [
+      "2026-12-21"
+     ],
+     "showtimes": [
+      {
+       "time": "2026-12-21 19:30",
+       "version": "vobe",
+       "tags": [
+        "DEFAULT",
+        "pmr",
+        "relaxseats"
+       ],
+       "status": "available",
+       "special": null
+      }
+     ],
+     "posterThumb": "data/posters/7ceb10eceee1e7ba.jpg"
+    },
+    {
      "title": "Heysel 85",
      "originalTitle": "Heysel 85",
      "year": 2026,
@@ -3926,7 +3817,6 @@
      "isComingSoon": false,
      "specialEvent": false,
      "allDays": [
-      "2026-12-15",
       "2026-12-16",
       "2026-12-17",
       "2026-12-18",
@@ -3935,17 +3825,6 @@
       "2026-12-22"
      ],
      "showtimes": [
-      {
-       "time": "2026-12-15 20:00",
-       "version": "nlbe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
       {
        "time": "2026-12-16 17:00",
        "version": "nlbe",
@@ -4036,7 +3915,6 @@
      "isComingSoon": false,
      "specialEvent": false,
      "allDays": [
-      "2026-12-15",
       "2026-12-16",
       "2026-12-17",
       "2026-12-18",
@@ -4046,17 +3924,6 @@
       "2026-12-22"
      ],
      "showtimes": [
-      {
-       "time": "2026-12-15 20:15",
-       "version": "vobe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
       {
        "time": "2026-12-16 10:30",
        "version": "vobe",
@@ -10378,10 +10245,6 @@
    {
     "slug": "full-phil",
     "name": "Full Phil (2026)"
-   },
-   {
-    "slug": "dune-part-three",
-    "name": "Dune: Part Three (2026)"
    },
    {
     "slug": "the-young-girls-of-rochefort",
@@ -24908,6 +24771,12 @@
     "slug": "wildwood-2026",
     "rating": 3.5,
     "liked": false
+   },
+   {
+    "name": "Dune: Part Three (2026)",
+    "slug": "dune-part-three",
+    "rating": 3.5,
+    "liked": true
    }
   ]
  }
