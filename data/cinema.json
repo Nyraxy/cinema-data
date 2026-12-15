@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-15T13:37:33.075Z",
+ "generatedAt": "2026-12-15T16:40:52.425Z",
  "status": {
   "cinemas": {
-   "pathe-sint-niklaas": "fresh: 41 films",
+   "pathe-sint-niklaas": "fresh: 40 films",
    "sphinx-gent": "fresh: 28 films",
    "studio-skoop-gent": "fresh: 22 films"
   },
@@ -339,7 +339,7 @@
      ],
      "releaseAt": "2027-01-13",
      "url": "https://www.pathe.be/nl/films/avant-premiere-jonah-was-here-57296",
-     "poster": "https://media.pathe.be/movie/alex/HO00003882/poster/md/1/movie&uuid=B9F075A6-FFC3-40D6-A55D-03D576C0BF93",
+     "poster": "https://media.pathe.be/movie/alex/HO00003882/poster/md/2/movie&uuid=AB3FA8C8-595A-4C3D-8168-1B51DE1B255E",
      "slug": "avant-premiere-jonah-was-here-57296",
      "isNew": false,
      "isComingSoon": true,
@@ -360,7 +360,7 @@
        "special": null
       }
      ],
-     "posterThumb": "data/posters/218116b168dab221.jpg"
+     "posterThumb": "data/posters/fa3b4240bb771bf9.jpg"
     },
     {
      "title": "Siniclub: Fatherland",
@@ -514,7 +514,7 @@
      ],
      "releaseAt": "2027-01-07",
      "url": "https://www.pathe.be/nl/films/pervaneler-57310",
-     "poster": "https://media.pathe.be/movie/alex/HO00003887/poster/md/1/movie&uuid=01256A15-EF13-4A8F-90E3-261DBB0F08E9",
+     "poster": "https://media.pathe.be/movie/alex/HO00003887/poster/md/2/movie&uuid=9C28AFDA-6CD7-4FA0-B300-DC71CC1681EF",
      "slug": "pervaneler-57310",
      "isNew": false,
      "isComingSoon": true,
@@ -535,7 +535,7 @@
        "special": null
       }
      ],
-     "posterThumb": "data/posters/16831624d419382e.jpg"
+     "posterThumb": "data/posters/180e9944314a2ceb.jpg"
     },
     {
      "title": "Siniclub: La Bola Negra",
@@ -2990,7 +2990,7 @@
         "pmr",
         "relaxseats"
        ],
-       "status": "available",
+       "status": "soldout",
        "special": null
       },
       {
@@ -3003,7 +3003,7 @@
         "pmr",
         "relaxseats"
        ],
-       "status": "soldout",
+       "status": "available",
        "special": null
       }
      ],
@@ -3049,6 +3049,42 @@
      "posterThumb": "data/posters/8443f1ffb89eedbe.jpg"
     },
     {
+     "title": "Siniclub: Fjord",
+     "originalTitle": "Siniclub: Fjord",
+     "year": 2026,
+     "duration": 146,
+     "directors": [
+      "Cristian Mungiu"
+     ],
+     "genres": [
+      "Drame"
+     ],
+     "releaseAt": "2026-12-09",
+     "url": "https://www.pathe.be/nl/films/siniclub-fjord-56372",
+     "poster": "https://media.pathe.be/movie/alex/HO00003771/poster/md/2/movie&uuid=57E95C25-E696-4EFD-8D8C-76DC032F7A14",
+     "slug": "siniclub-fjord-56372",
+     "isNew": true,
+     "isComingSoon": false,
+     "specialEvent": false,
+     "allDays": [
+      "2026-12-15"
+     ],
+     "showtimes": [
+      {
+       "time": "2026-12-15 20:00",
+       "version": "vobe",
+       "tags": [
+        "DEFAULT",
+        "pmr",
+        "relaxseats"
+       ],
+       "status": "available",
+       "special": null
+      }
+     ],
+     "posterThumb": "data/posters/007750e9e51956d3.jpg"
+    },
+    {
      "title": "Violette",
      "originalTitle": "Changer l'eau des fleurs",
      "year": 2026,
@@ -3071,28 +3107,6 @@
       "2026-12-15"
      ],
      "showtimes": [
-      {
-       "time": "2026-12-15 14:15",
-       "version": "vobe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
-      {
-       "time": "2026-12-15 17:15",
-       "version": "vobe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
       {
        "time": "2026-12-15 20:15",
        "version": "vobe",
@@ -3137,17 +3151,6 @@
       "2026-12-22"
      ],
      "showtimes": [
-      {
-       "time": "2026-12-15 17:00",
-       "version": "vobe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
       {
        "time": "2026-12-15 20:00",
        "version": "vobe",
@@ -3227,42 +3230,6 @@
       }
      ],
      "posterThumb": "data/posters/2cf01fb8f62ba238.jpg"
-    },
-    {
-     "title": "Siniclub: Fjord",
-     "originalTitle": "Siniclub: Fjord",
-     "year": 2026,
-     "duration": 146,
-     "directors": [
-      "Cristian Mungiu"
-     ],
-     "genres": [
-      "Drame"
-     ],
-     "releaseAt": "2026-12-09",
-     "url": "https://www.pathe.be/nl/films/siniclub-fjord-56372",
-     "poster": "https://media.pathe.be/movie/alex/HO00003771/poster/md/2/movie&uuid=57E95C25-E696-4EFD-8D8C-76DC032F7A14",
-     "slug": "siniclub-fjord-56372",
-     "isNew": true,
-     "isComingSoon": false,
-     "specialEvent": false,
-     "allDays": [
-      "2026-12-15"
-     ],
-     "showtimes": [
-      {
-       "time": "2026-12-15 20:00",
-       "version": "vobe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      }
-     ],
-     "posterThumb": "data/posters/007750e9e51956d3.jpg"
     },
     {
      "title": "De Kat met de Hoed",
@@ -3426,28 +3393,6 @@
       "2026-12-22"
      ],
      "showtimes": [
-      {
-       "time": "2026-12-15 14:15",
-       "version": "vobe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
-      {
-       "time": "2026-12-15 16:45",
-       "version": "vobe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
       {
        "time": "2026-12-15 19:15",
        "version": "vobe",
@@ -3720,17 +3665,6 @@
      ],
      "showtimes": [
       {
-       "time": "2026-12-15 14:15",
-       "version": "vobe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
-      {
        "time": "2026-12-15 19:30",
        "version": "vobe",
        "tags": [
@@ -3788,7 +3722,6 @@
      "isComingSoon": false,
      "specialEvent": false,
      "allDays": [
-      "2026-12-15",
       "2026-12-16",
       "2026-12-17",
       "2026-12-18",
@@ -3798,17 +3731,6 @@
       "2026-12-22"
      ],
      "showtimes": [
-      {
-       "time": "2026-12-15 17:00",
-       "version": "nlbe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
       {
        "time": "2026-12-16 10:30",
        "version": "nlbe",
@@ -4075,17 +3997,6 @@
      ],
      "showtimes": [
       {
-       "time": "2026-12-15 14:30",
-       "version": "nlbe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
-      {
        "time": "2026-12-15 17:45",
        "version": "nlbe",
        "tags": [
@@ -4207,29 +4118,6 @@
       "2026-12-22"
      ],
      "showtimes": [
-      {
-       "time": "2026-12-15 14:30",
-       "version": "vobe",
-       "tags": [
-        "ATMOS",
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
-      {
-       "time": "2026-12-15 17:00",
-       "version": "vobe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
       {
        "time": "2026-12-15 20:15",
        "version": "vobe",
@@ -4641,7 +4529,6 @@
      "isComingSoon": false,
      "specialEvent": false,
      "allDays": [
-      "2026-12-15",
       "2026-12-16",
       "2026-12-18",
       "2026-12-19",
@@ -4650,17 +4537,6 @@
       "2026-12-22"
      ],
      "showtimes": [
-      {
-       "time": "2026-12-15 14:15",
-       "version": "vobe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
       {
        "time": "2026-12-16 19:15",
        "version": "vobe",
@@ -4729,55 +4605,6 @@
       }
      ],
      "posterThumb": "data/posters/279d5ecfe5c1f86c.jpg"
-    },
-    {
-     "title": "Heart of the Beast",
-     "originalTitle": "Heart of the Beast",
-     "year": 2026,
-     "duration": 101,
-     "directors": [
-      "David Ayer"
-     ],
-     "genres": [
-      "Aventure",
-      "Drame",
-      "Thriller"
-     ],
-     "releaseAt": "2026-09-23",
-     "url": "https://www.pathe.be/nl/films/heart-of-the-beast-55219",
-     "poster": "https://media.pathe.be/movie/alex/HO00003642/poster/md/4/movie&uuid=38572D3A-18D4-4AC9-A78A-EA04B4A377F2",
-     "slug": "heart-of-the-beast-55219",
-     "isNew": false,
-     "isComingSoon": false,
-     "specialEvent": false,
-     "allDays": [
-      "2026-12-15"
-     ],
-     "showtimes": [
-      {
-       "time": "2026-12-15 14:30",
-       "version": "vobe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
-      {
-       "time": "2026-12-15 17:15",
-       "version": "vobe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      }
-     ],
-     "posterThumb": "data/posters/020fb9097c9b3d3d.jpg"
     }
    ],
    "state": "fresh"
