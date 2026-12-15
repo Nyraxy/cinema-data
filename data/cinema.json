@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-15T10:47:07.469Z",
+ "generatedAt": "2026-12-15T13:37:33.075Z",
  "status": {
   "cinemas": {
    "pathe-sint-niklaas": "fresh: 41 films",
@@ -303,7 +303,7 @@
      ],
      "releaseAt": "2027-01-20",
      "url": "https://www.pathe.be/nl/films/terror-night-river-57270",
-     "poster": "https://media.pathe.be/movie/alex/HO00003879/poster/md/3/movie&uuid=E642F98E-FF15-48DD-979B-DC9CD87EB229",
+     "poster": "https://media.pathe.be/movie/alex/HO00003879/poster/md/4/movie&uuid=708BB554-8672-4065-A3CD-2D2A652C71DC",
      "slug": "terror-night-river-57270",
      "isNew": false,
      "isComingSoon": true,
@@ -324,7 +324,7 @@
        "special": null
       }
      ],
-     "posterThumb": "data/posters/8b277ebff6236641.jpg"
+     "posterThumb": "data/posters/2d26c534ed111c4e.jpg"
     },
     {
      "title": "Avant-première: Jonah Was Here",
@@ -3518,56 +3518,6 @@
      "posterThumb": "data/posters/bf816545ac71f800.jpg"
     },
     {
-     "title": "Le Faux Soir",
-     "originalTitle": "Le Faux Soir",
-     "year": 2026,
-     "duration": 134,
-     "directors": [
-      "Michaël R. Roskam"
-     ],
-     "genres": [
-      "Drame",
-      "Guerre",
-      "Historique"
-     ],
-     "releaseAt": "2026-12-02",
-     "url": "https://www.pathe.be/nl/films/le-faux-soir-56233",
-     "poster": "https://media.pathe.be/movie/alex/HO00003755/poster/md/1/movie&uuid=B32D4E9C-9CB5-4CD8-A5BD-35F0AD477D65",
-     "slug": "le-faux-soir-56233",
-     "isNew": false,
-     "isComingSoon": false,
-     "specialEvent": false,
-     "allDays": [
-      "2026-12-15",
-      "2026-12-20"
-     ],
-     "showtimes": [
-      {
-       "time": "2026-12-15 14:00",
-       "version": "vobe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
-      {
-       "time": "2026-12-20 16:00",
-       "version": "vobe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      }
-     ],
-     "posterThumb": "data/posters/1a55d75e3f5e6d67.jpg"
-    },
-    {
      "title": "Asterix - Het Koninkrijk Nubië",
      "originalTitle": "Astérix – Le Royaume de Nubie",
      "year": 2026,
@@ -3707,6 +3657,44 @@
       }
      ],
      "posterThumb": "data/posters/689796e09772ff22.jpg"
+    },
+    {
+     "title": "Le Faux Soir",
+     "originalTitle": "Le Faux Soir",
+     "year": 2026,
+     "duration": 134,
+     "directors": [
+      "Michaël R. Roskam"
+     ],
+     "genres": [
+      "Drame",
+      "Guerre",
+      "Historique"
+     ],
+     "releaseAt": "2026-12-02",
+     "url": "https://www.pathe.be/nl/films/le-faux-soir-56233",
+     "poster": "https://media.pathe.be/movie/alex/HO00003755/poster/md/1/movie&uuid=B32D4E9C-9CB5-4CD8-A5BD-35F0AD477D65",
+     "slug": "le-faux-soir-56233",
+     "isNew": false,
+     "isComingSoon": false,
+     "specialEvent": false,
+     "allDays": [
+      "2026-12-20"
+     ],
+     "showtimes": [
+      {
+       "time": "2026-12-20 16:00",
+       "version": "vobe",
+       "tags": [
+        "DEFAULT",
+        "pmr",
+        "relaxseats"
+       ],
+       "status": "available",
+       "special": null
+      }
+     ],
+     "posterThumb": "data/posters/1a55d75e3f5e6d67.jpg"
     },
     {
      "title": "Focker-in-Law",
@@ -7305,8 +7293,8 @@
     "name": "Miss Minoes (2001)"
    },
    {
-    "slug": "relative-2027",
-    "name": "Relative (2027)"
+    "slug": "relative-2",
+    "name": "Relative"
    },
    {
     "slug": "not-alone-2027",
@@ -9537,8 +9525,8 @@
     "name": "Stick It (2006)"
    },
    {
-    "slug": "the-catch-6",
-    "name": "The Catch"
+    "slug": "the-catch-2027",
+    "name": "The Catch (2027)"
    },
    {
     "slug": "star-80",
