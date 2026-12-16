@@ -1,13 +1,13 @@
 {
- "generatedAt": "2026-12-16T09:54:07.629Z",
+ "generatedAt": "2026-12-16T12:53:41.750Z",
  "status": {
   "cinemas": {
    "pathe-sint-niklaas": "fresh: 36 films",
    "sphinx-gent": "fresh: 24 films",
    "studio-skoop-gent": "fresh: 21 films"
   },
-  "watchlist": "letterboxd: 1347",
-  "watched": "2084 films (1864 rated, 1214 liked); history from export + new watches added automatically",
+  "watchlist": "letterboxd: 1346",
+  "watched": "2085 films (1865 rated, 1215 liked); history from export + new watches added automatically",
   "errors": [
    "letterboxd films page 1: https://letterboxd.com/Nyrax/films/: gave up after 4 tries"
   ]
@@ -624,7 +624,7 @@
      ],
      "releaseAt": "2027-01-03",
      "url": "https://www.pathe.be/nl/films/violetta-villas-57208",
-     "poster": "https://media.pathe.be/movie/alex/HO00003876/poster/md/2/movie&uuid=EDC70972-4FC8-4B3F-B92F-8EAEA536819D",
+     "poster": "https://media.pathe.be/movie/alex/HO00003876/poster/md/3/movie&uuid=C0EA4CE3-D938-42DE-BAA8-DF222775BC14",
      "slug": "violetta-villas-57208",
      "isNew": false,
      "isComingSoon": true,
@@ -657,7 +657,7 @@
        "special": null
       }
      ],
-     "posterThumb": "data/posters/497e374a00a7b3fd.jpg"
+     "posterThumb": "data/posters/3111012814c1b659.jpg"
     },
     {
      "title": "The Greatest Showman",
@@ -1191,29 +1191,6 @@
       "2026-12-22"
      ],
      "showtimes": [
-      {
-       "time": "2026-12-16 10:30",
-       "version": "vobe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
-      {
-       "time": "2026-12-16 13:15",
-       "version": "vobe",
-       "tags": [
-        "ATMOS",
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
       {
        "time": "2026-12-16 14:00",
        "version": "vobe",
@@ -2127,28 +2104,6 @@
      ],
      "showtimes": [
       {
-       "time": "2026-12-16 10:30",
-       "version": "vobe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
-      {
-       "time": "2026-12-16 13:15",
-       "version": "vobe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
-      {
        "time": "2026-12-16 16:30",
        "version": "vobe",
        "tags": [
@@ -2534,17 +2489,6 @@
      ],
      "showtimes": [
       {
-       "time": "2026-12-16 10:45",
-       "version": "nlbe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
-      {
        "time": "2026-12-16 14:15",
        "version": "nlbe",
        "tags": [
@@ -2708,17 +2652,6 @@
      ],
      "showtimes": [
       {
-       "time": "2026-12-16 10:30",
-       "version": "nlbe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
-      {
        "time": "2026-12-16 13:40",
        "version": "nlbe",
        "tags": [
@@ -2863,7 +2796,6 @@
      "isComingSoon": false,
      "specialEvent": false,
      "allDays": [
-      "2026-12-16",
       "2026-12-17",
       "2026-12-19",
       "2026-12-20",
@@ -2871,18 +2803,6 @@
       "2026-12-22"
      ],
      "showtimes": [
-      {
-       "time": "2026-12-16 10:45",
-       "version": "nlbe",
-       "tags": [
-        "ATMOS",
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
       {
        "time": "2026-12-17 10:45",
        "version": "nlbe",
@@ -3001,24 +2921,12 @@
      "isComingSoon": false,
      "specialEvent": false,
      "allDays": [
-      "2026-12-16",
       "2026-12-19",
       "2026-12-20",
       "2026-12-21",
       "2026-12-22"
      ],
      "showtimes": [
-      {
-       "time": "2026-12-16 13:15",
-       "version": "nlbe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
       {
        "time": "2026-12-19 10:30",
        "version": "nlbe",
@@ -3232,7 +3140,6 @@
      "isComingSoon": false,
      "specialEvent": false,
      "allDays": [
-      "2026-12-16",
       "2026-12-17",
       "2026-12-19",
       "2026-12-20",
@@ -3240,17 +3147,6 @@
       "2026-12-22"
      ],
      "showtimes": [
-      {
-       "time": "2026-12-16 11:00",
-       "version": "nlbe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
       {
        "time": "2026-12-17 13:30",
        "version": "nlbe",
@@ -3495,17 +3391,6 @@
       "2026-12-22"
      ],
      "showtimes": [
-      {
-       "time": "2026-12-16 10:30",
-       "version": "nlbe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
       {
        "time": "2026-12-16 13:30",
        "version": "nlbe",
@@ -3796,18 +3681,6 @@
       "2026-12-22"
      ],
      "showtimes": [
-      {
-       "time": "2026-12-16 10:30",
-       "version": "vobe",
-       "tags": [
-        "ATMOS",
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
       {
        "time": "2026-12-16 13:30",
        "version": "vobe",
@@ -8221,10 +8094,6 @@
    {
     "slug": "dinner-in-america",
     "name": "Dinner in America (2020)"
-   },
-   {
-    "slug": "the-only-living-pickpocket-in-new-york",
-    "name": "The Only Living Pickpocket in New York (2026)"
    },
    {
     "slug": "vintage-violence",
@@ -24510,6 +24379,12 @@
     "name": "Avengers: Doomsday (2026)",
     "slug": "avengers-doomsday",
     "rating": 3.5,
+    "liked": true
+   },
+   {
+    "name": "The Only Living Pickpocket in New York (2026)",
+    "slug": "the-only-living-pickpocket-in-new-york",
+    "rating": 4,
     "liked": true
    }
   ]
