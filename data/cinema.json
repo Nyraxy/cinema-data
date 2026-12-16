@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-16T01:09:55.169Z",
+ "generatedAt": "2026-12-16T03:44:31.357Z",
  "status": {
   "cinemas": {
    "pathe-sint-niklaas": "fresh: 36 films",
@@ -7,7 +7,7 @@
    "studio-skoop-gent": "fresh: 21 films"
   },
   "watchlist": "letterboxd: 1347",
-  "watched": "2083 films (1863 rated, 1213 liked); history from export + new watches added automatically",
+  "watched": "2084 films (1864 rated, 1214 liked); history from export + new watches added automatically",
   "errors": [
    "letterboxd films page 1: https://letterboxd.com/Nyrax/films/: gave up after 4 tries"
   ]
@@ -24492,6 +24492,12 @@
    {
     "name": "Dune: Part Three (2026)",
     "slug": "dune-part-three",
+    "rating": 3.5,
+    "liked": true
+   },
+   {
+    "name": "Avengers: Doomsday (2026)",
+    "slug": "avengers-doomsday",
     "rating": 3.5,
     "liked": true
    }
