@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-16T06:56:25.662Z",
+ "generatedAt": "2026-12-16T09:54:07.629Z",
  "status": {
   "cinemas": {
    "pathe-sint-niklaas": "fresh: 36 films",
@@ -1356,6 +1356,17 @@
        "version": "vobe",
        "tags": [
         "3d",
+        "DEFAULT",
+        "pmr",
+        "relaxseats"
+       ],
+       "status": "available",
+       "special": null
+      },
+      {
+       "time": "2026-12-17 16:00",
+       "version": "vobe",
+       "tags": [
         "DEFAULT",
         "pmr",
         "relaxseats"
