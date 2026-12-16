@@ -1,14 +1,15 @@
 {
- "generatedAt": "2026-12-16T12:53:41.750Z",
+ "generatedAt": "2026-12-16T15:43:43.817Z",
  "status": {
   "cinemas": {
-   "pathe-sint-niklaas": "fresh: 36 films",
+   "pathe-sint-niklaas": "stale: 36 films",
    "sphinx-gent": "fresh: 24 films",
    "studio-skoop-gent": "fresh: 21 films"
   },
-  "watchlist": "letterboxd: 1346",
+  "watchlist": "letterboxd: 1347",
   "watched": "2085 films (1865 rated, 1215 liked); history from export + new watches added automatically",
   "errors": [
+   "cinema Pathé Sint-Niklaas: pathe /api/cinema/cinema-pathe-sint-niklaas/shows?language=nl: gave up",
    "letterboxd films page 1: https://letterboxd.com/Nyrax/films/: gave up after 4 tries"
   ]
  },
@@ -4245,7 +4246,7 @@
      "posterThumb": "data/posters/279d5ecfe5c1f86c.jpg"
     }
    ],
-   "state": "fresh"
+   "state": "stale"
   },
   {
    "id": 994,
@@ -6491,6 +6492,10 @@
  "letterboxd": {
   "user": "Nyrax",
   "watchlist": [
+   {
+    "slug": "rocky",
+    "name": "Rocky (1976)"
+   },
    {
     "slug": "bunker-2026-1",
     "name": "Bunker (2026)"
