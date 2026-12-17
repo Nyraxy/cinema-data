@@ -22,7 +22,7 @@
 const REPO_RAW = 'https://raw.githubusercontent.com/Nyraxy/cinema-data/main/';
 const TZ = 'Europe/Brussels';
 const RUN_AT = 18;     // email at exactly 18:00 (one-off trigger, re-booked every run)
-const RETRY_UNTIL = 23;  // Mon/Tue: wait (retry every 30 min) until Pathé's new week is published, at most until 23:00
+const RETRY_UNTIL = 23;  // wait (retry every 30 min, at most until 23:00) for stale cinema data, and on Mon/Tue for Pathé's new week
 const BACKUP_HOUR = 19; // daily backup run between 19:00 and 20:00, only sends if the 18:00 run didn't
 const GENT = ['sphinx-gent', 'studio-skoop-gent', 'kinepolis-gent'];
 const SHORT = { 'pathe-sint-niklaas': 'Pathé', 'sphinx-gent': 'Sphinx Gent', 'studio-skoop-gent': 'Skoop Gent' };
@@ -468,6 +468,13 @@ function main(test) {
 
   // Pathé publishes the next week (Wed-Tue) on Monday evening, sometimes late: on Mon/Tue wait for it
   const wd = dow(now);
+  // a cinema failed in the latest scrape (data kept from an earlier run): wait for the next scrape
+  const bad = data.cinemas.filter(c => c.state === 'stale' || c.state === 'missing');
+  if (bad.length && !test && Number(fmt(now, 'HH')) < RETRY_UNTIL) {
+    ScriptApp.newTrigger('run').timeBased().after(30 * MIN).create();
+    Logger.log(`${bad.map(c => c.name || c.key).join(', ')} data is stale: retrying in 30 min.`);
+    return;
+  }
   if (wd === 1 || wd === 2) {
     const wed = dayKey(now + (wd === 1 ? 2 : 1) * 864e5);
     const pathe = data.cinemas.find(c => c.key === 'pathe-sint-niklaas') || { films: [] };
