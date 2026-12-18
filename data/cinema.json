@@ -1,14 +1,15 @@
 {
- "generatedAt": "2026-12-18T12:27:57.309Z",
+ "generatedAt": "2026-12-18T19:43:32.213Z",
  "status": {
   "cinemas": {
-   "pathe-sint-niklaas": "fresh: 36 films",
+   "pathe-sint-niklaas": "stale: 36 films",
    "sphinx-gent": "fresh: 24 films",
    "studio-skoop-gent": "fresh: 19 films"
   },
   "watchlist": "letterboxd: 1347",
   "watched": "2086 films (1866 rated, 1216 liked); history from export + new watches added automatically",
   "errors": [
+   "cinema Pathé Sint-Niklaas: pathe /api/cinema/cinema-pathe-sint-niklaas/shows?language=nl: gave up",
    "letterboxd films page 1: https://letterboxd.com/Nyrax/films/: gave up after 4 tries"
   ]
  },
@@ -3577,7 +3578,7 @@
      "posterThumb": "data/posters/279d5ecfe5c1f86c.jpg"
     }
    ],
-   "state": "fresh"
+   "state": "stale"
   },
   {
    "id": 994,
