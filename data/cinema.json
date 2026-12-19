@@ -1,12 +1,12 @@
 {
- "generatedAt": "2026-12-19T09:05:32.261Z",
+ "generatedAt": "2026-12-19T15:02:20.201Z",
  "status": {
   "cinemas": {
    "pathe-sint-niklaas": "fresh: 37 films",
    "sphinx-gent": "fresh: 22 films",
    "studio-skoop-gent": "fresh: 17 films"
   },
-  "watchlist": "letterboxd: 1347",
+  "watchlist": "letterboxd: 1348",
   "watched": "2086 films (1866 rated, 1216 liked); history from export + new watches added automatically",
   "errors": [
    "letterboxd films page 1: https://letterboxd.com/Nyrax/films/: gave up after 4 tries"
@@ -754,7 +754,6 @@
      "isComingSoon": true,
      "specialEvent": false,
      "allDays": [
-      "2026-12-19",
       "2026-12-20",
       "2026-12-21",
       "2026-12-22",
@@ -772,18 +771,6 @@
       "2027-01-03"
      ],
      "showtimes": [
-      {
-       "time": "2026-12-19 13:45",
-       "version": "nlbe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats",
-        "AVP"
-       ],
-       "status": "available",
-       "special": "Voorpremière"
-      },
       {
        "time": "2026-12-20 13:45",
        "version": "nlbe",
@@ -1840,41 +1827,6 @@
       "2027-01-03"
      ],
      "showtimes": [
-      {
-       "time": "2026-12-19 10:30",
-       "version": "vobe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
-      {
-       "time": "2026-12-19 13:15",
-       "version": "vobe",
-       "tags": [
-        "ATMOS",
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
-      {
-       "time": "2026-12-19 14:00",
-       "version": "vobe",
-       "tags": [
-        "3d",
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
       {
        "time": "2026-12-19 16:15",
        "version": "vobe",
@@ -3682,28 +3634,6 @@
      ],
      "showtimes": [
       {
-       "time": "2026-12-19 10:30",
-       "version": "vobe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
-      {
-       "time": "2026-12-19 13:15",
-       "version": "vobe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
-      {
        "time": "2026-12-19 16:30",
        "version": "vobe",
        "tags": [
@@ -4200,7 +4130,6 @@
      "isComingSoon": false,
      "specialEvent": false,
      "allDays": [
-      "2026-12-19",
       "2026-12-20",
       "2026-12-21",
       "2026-12-22",
@@ -4218,28 +4147,6 @@
       "2027-01-03"
      ],
      "showtimes": [
-      {
-       "time": "2026-12-19 10:45",
-       "version": "nlbe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
-      {
-       "time": "2026-12-19 14:15",
-       "version": "nlbe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
       {
        "time": "2026-12-20 10:45",
        "version": "nlbe",
@@ -4805,7 +4712,6 @@
      "isComingSoon": false,
      "specialEvent": false,
      "allDays": [
-      "2026-12-19",
       "2026-12-20",
       "2026-12-21",
       "2026-12-22",
@@ -4821,17 +4727,6 @@
       "2027-01-03"
      ],
      "showtimes": [
-      {
-       "time": "2026-12-19 11:00",
-       "version": "nlbe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
       {
        "time": "2026-12-20 11:00",
        "version": "nlbe",
@@ -5047,7 +4942,6 @@
      "isComingSoon": false,
      "specialEvent": false,
      "allDays": [
-      "2026-12-19",
       "2026-12-20",
       "2026-12-21",
       "2026-12-22",
@@ -5065,29 +4959,6 @@
       "2027-01-03"
      ],
      "showtimes": [
-      {
-       "time": "2026-12-19 10:30",
-       "version": "nlbe",
-       "tags": [
-        "ATMOS",
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
-      {
-       "time": "2026-12-19 13:15",
-       "version": "nlbe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
       {
        "time": "2026-12-20 10:30",
        "version": "nlbe",
@@ -5484,7 +5355,6 @@
      "isComingSoon": false,
      "specialEvent": false,
      "allDays": [
-      "2026-12-19",
       "2026-12-20",
       "2026-12-21",
       "2026-12-22",
@@ -5497,28 +5367,6 @@
       "2026-12-29"
      ],
      "showtimes": [
-      {
-       "time": "2026-12-19 11:00",
-       "version": "nlbe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
-      {
-       "time": "2026-12-19 14:15",
-       "version": "nlbe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
       {
        "time": "2026-12-20 11:00",
        "version": "nlbe",
@@ -5894,28 +5742,6 @@
       "2027-01-03"
      ],
      "showtimes": [
-      {
-       "time": "2026-12-19 10:30",
-       "version": "nlbe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
-      {
-       "time": "2026-12-19 13:30",
-       "version": "nlbe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
       {
        "time": "2026-12-19 16:00",
        "version": "nlbe",
@@ -6531,18 +6357,6 @@
       "2026-12-29"
      ],
      "showtimes": [
-      {
-       "time": "2026-12-19 10:30",
-       "version": "vobe",
-       "tags": [
-        "ATMOS",
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
       {
        "time": "2026-12-19 16:00",
        "version": "vobe",
@@ -8624,6 +8438,10 @@
  "letterboxd": {
   "user": "Nyrax",
   "watchlist": [
+   {
+    "slug": "the-third-parent",
+    "name": "The Third Parent (2027)"
+   },
    {
     "slug": "5-centimeters-per-second",
     "name": "5 Centimeters per Second (2007)"
