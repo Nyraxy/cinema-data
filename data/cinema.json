@@ -1,13 +1,13 @@
 {
- "generatedAt": "2026-12-19T19:08:49.763Z",
+ "generatedAt": "2026-12-19T20:02:50.305Z",
  "status": {
   "cinemas": {
    "pathe-sint-niklaas": "fresh: 37 films",
    "sphinx-gent": "fresh: 22 films",
    "studio-skoop-gent": "fresh: 17 films"
   },
-  "watchlist": "letterboxd: 1348",
-  "watched": "2086 films (1866 rated, 1216 liked); history from export + new watches added automatically",
+  "watchlist": "letterboxd: 1347",
+  "watched": "2087 films (1867 rated, 1217 liked); history from export + new watches added automatically",
   "errors": [
    "letterboxd films page 1: https://letterboxd.com/Nyrax/films/: gave up after 4 tries"
   ]
@@ -1828,18 +1828,6 @@
      ],
      "showtimes": [
       {
-       "time": "2026-12-19 20:15",
-       "version": "vobe",
-       "tags": [
-        "ATMOS",
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
-      {
        "time": "2026-12-19 21:00",
        "version": "vobe",
        "tags": [
@@ -3587,17 +3575,6 @@
       "2027-01-03"
      ],
      "showtimes": [
-      {
-       "time": "2026-12-19 19:45",
-       "version": "vobe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
       {
        "time": "2026-12-19 22:00",
        "version": "vobe",
@@ -10648,10 +10625,6 @@
     "name": "28 Days (2000)"
    },
    {
-    "slug": "ray-gunn",
-    "name": "Ray Gunn (2026)"
-   },
-   {
     "slug": "mother-mary-2026",
     "name": "Mother Mary (2026)"
    },
@@ -10862,6 +10835,10 @@
    {
     "slug": "pearl-harbor",
     "name": "Pearl Harbor (2001)"
+   },
+   {
+    "slug": "argo",
+    "name": "Argo (2012)"
    },
    {
     "slug": "argo",
@@ -11088,10 +11065,6 @@
     "name": "The Ugly Stepsister (2025)"
    },
    {
-    "slug": "the-hero-2017",
-    "name": "The Hero (2017)"
-   },
-   {
     "slug": "all-the-bright-places",
     "name": "All the Bright Places (2020)"
    },
@@ -11204,6 +11177,10 @@
     "name": "The Red Shoes (1948)"
    },
    {
+    "slug": "the-red-shoes",
+    "name": "The Red Shoes (1948)"
+   },
+   {
     "slug": "the-broken-hearts-gallery",
     "name": "The Broken Hearts Gallery (2020)"
    },
@@ -11310,10 +11287,6 @@
    {
     "slug": "shame-2011",
     "name": "Shame (2011)"
-   },
-   {
-    "slug": "titus",
-    "name": "Titus (1999)"
    },
    {
     "slug": "fatal-attraction",
@@ -11876,6 +11849,10 @@
     "name": "The Heat (2013)"
    },
    {
+    "slug": "the-heat",
+    "name": "The Heat (2013)"
+   },
+   {
     "slug": "loving-2016",
     "name": "Loving (2016)"
    },
@@ -12094,10 +12071,6 @@
    {
     "slug": "dogville",
     "name": "Dogville (2003)"
-   },
-   {
-    "slug": "the-square-2017",
-    "name": "The Square (2017)"
    },
    {
     "slug": "slither",
@@ -12324,6 +12297,10 @@
     "name": "Labyrinth (1986)"
    },
    {
+    "slug": "labyrinth",
+    "name": "Labyrinth (1986)"
+   },
+   {
     "slug": "kikis-delivery-service",
     "name": "Kiki's Delivery Service (1989)"
    },
@@ -12542,10 +12519,6 @@
    {
     "slug": "natural-born-killers",
     "name": "Natural Born Killers (1994)"
-   },
-   {
-    "slug": "parallel-mothers",
-    "name": "Parallel Mothers (2021)"
    },
    {
     "slug": "fear-and-loathing-in-las-vegas",
@@ -12772,6 +12745,10 @@
     "name": "The Great Dictator (1940)"
    },
    {
+    "slug": "the-great-dictator",
+    "name": "The Great Dictator (1940)"
+   },
+   {
     "slug": "modern-times",
     "name": "Modern Times (1936)"
    },
@@ -12878,10 +12855,6 @@
    {
     "slug": "memento",
     "name": "Memento (2000)"
-   },
-   {
-    "slug": "no-country-for-old-men",
-    "name": "No Country for Old Men (2007)"
    },
    {
     "slug": "hereditary",
@@ -13108,6 +13081,10 @@
     "name": "Eden (2024)"
    },
    {
+    "slug": "eden-2024",
+    "name": "Eden (2024)"
+   },
+   {
     "slug": "mysterious-skin",
     "name": "Mysterious Skin (2004)"
    },
@@ -13214,10 +13191,6 @@
    {
     "slug": "ran",
     "name": "Ran (1985)"
-   },
-   {
-    "slug": "aquamarine",
-    "name": "Aquamarine (2006)"
    },
    {
     "slug": "deep-cover-2025",
@@ -13444,6 +13417,10 @@
     "name": "The Fire Inside (2024)"
    },
    {
+    "slug": "the-fire-inside",
+    "name": "The Fire Inside (2024)"
+   },
+   {
     "slug": "the-remarkable-life-of-ibelin",
     "name": "The Remarkable Life of Ibelin (2024)"
    },
@@ -13550,10 +13527,6 @@
    {
     "slug": "y2k-2024",
     "name": "Y2K (2024)"
-   },
-   {
-    "slug": "charlie-wilsons-war",
-    "name": "Charlie Wilson's War (2007)"
    },
    {
     "slug": "lisa-frankenstein",
@@ -26195,6 +26168,12 @@
     "name": "I Play Rocky (2026)",
     "slug": "i-play-rocky",
     "rating": 4,
+    "liked": true
+   },
+   {
+    "name": "Ray Gunn (2026)",
+    "slug": "ray-gunn",
+    "rating": 4.5,
     "liked": true
    }
   ]
