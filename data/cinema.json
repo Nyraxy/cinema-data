@@ -1,12 +1,12 @@
 {
- "generatedAt": "2026-12-20T04:37:32.008Z",
+ "generatedAt": "2026-12-20T11:59:09.635Z",
  "status": {
   "cinemas": {
    "pathe-sint-niklaas": "fresh: 37 films",
    "sphinx-gent": "fresh: 21 films",
    "studio-skoop-gent": "fresh: 17 films"
   },
-  "watchlist": "letterboxd: 1349",
+  "watchlist": "letterboxd: 1348",
   "watched": "2088 films (1868 rated, 1217 liked); history from export + new watches added automatically",
   "errors": [
    "letterboxd films page 1: https://letterboxd.com/Nyrax/films/: gave up after 4 tries"
@@ -1839,17 +1839,6 @@
      ],
      "showtimes": [
       {
-       "time": "2026-12-20 10:30",
-       "version": "vobe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
-      {
        "time": "2026-12-20 13:15",
        "version": "vobe",
        "tags": [
@@ -3542,17 +3531,6 @@
      ],
      "showtimes": [
       {
-       "time": "2026-12-20 10:30",
-       "version": "vobe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
-      {
        "time": "2026-12-20 13:15",
        "version": "vobe",
        "tags": [
@@ -4022,17 +4000,6 @@
       "2027-01-03"
      ],
      "showtimes": [
-      {
-       "time": "2026-12-20 10:45",
-       "version": "nlbe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
       {
        "time": "2026-12-20 13:30",
        "version": "nlbe",
@@ -4564,7 +4531,6 @@
      "isComingSoon": false,
      "specialEvent": false,
      "allDays": [
-      "2026-12-20",
       "2026-12-21",
       "2026-12-22",
       "2026-12-23",
@@ -4579,17 +4545,6 @@
       "2027-01-03"
      ],
      "showtimes": [
-      {
-       "time": "2026-12-20 11:00",
-       "version": "nlbe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
       {
        "time": "2026-12-21 11:00",
        "version": "nlbe",
@@ -4811,18 +4766,6 @@
       "2027-01-03"
      ],
      "showtimes": [
-      {
-       "time": "2026-12-20 10:30",
-       "version": "nlbe",
-       "tags": [
-        "ATMOS",
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
       {
        "time": "2026-12-20 13:15",
        "version": "nlbe",
@@ -5208,17 +5151,6 @@
      ],
      "showtimes": [
       {
-       "time": "2026-12-20 11:00",
-       "version": "nlbe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
-      {
        "time": "2026-12-20 13:45",
        "version": "nlbe",
        "tags": [
@@ -5581,17 +5513,6 @@
       "2027-01-03"
      ],
      "showtimes": [
-      {
-       "time": "2026-12-20 10:30",
-       "version": "nlbe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
       {
        "time": "2026-12-20 13:30",
        "version": "nlbe",
@@ -6173,18 +6094,6 @@
       "2026-12-29"
      ],
      "showtimes": [
-      {
-       "time": "2026-12-20 10:30",
-       "version": "vobe",
-       "tags": [
-        "ATMOS",
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
       {
        "time": "2026-12-20 16:00",
        "version": "vobe",
@@ -9060,10 +8969,6 @@
    {
     "slug": "the-weight-2026",
     "name": "The Weight (2026)"
-   },
-   {
-    "slug": "the-marvels",
-    "name": "The Marvels (2023)"
    },
    {
     "slug": "allen-2026",
@@ -22459,7 +22364,7 @@
    },
    {
     "name": "The Marvels (2023)",
-    "slug": null,
+    "slug": "the-marvels",
     "rating": 4,
     "liked": true
    },
