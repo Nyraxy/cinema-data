@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-19T23:53:35.177Z",
+ "generatedAt": "2026-12-20T04:37:32.008Z",
  "status": {
   "cinemas": {
    "pathe-sint-niklaas": "fresh: 37 films",
@@ -468,7 +468,19 @@
       "2027-02-21",
       "2027-02-23"
      ],
-     "showtimes": [],
+     "showtimes": [
+      {
+       "time": "2027-02-18 14:30",
+       "version": "vobe",
+       "tags": [
+        "DEFAULT",
+        "pmr",
+        "relaxseats"
+       ],
+       "status": "available",
+       "special": null
+      }
+     ],
      "posterThumb": "data/posters/fd4ff597ed8ddba6.jpg"
     },
     {
@@ -7946,16 +7958,16 @@
   "user": "Nyrax",
   "watchlist": [
    {
+    "slug": "miracle-on-34th-street-1994",
+    "name": "Miracle on 34th Street (1994)"
+   },
+   {
     "slug": "sing-3",
     "name": "Sing 3"
    },
    {
     "slug": "the-nanny-diaries",
     "name": "The Nanny Diaries (2007)"
-   },
-   {
-    "slug": "send-help",
-    "name": "Send Help (2026)"
    },
    {
     "slug": "the-third-parent",
