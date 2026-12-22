@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-22T16:41:20.471Z",
+ "generatedAt": "2026-12-22T21:45:02.081Z",
  "status": {
   "cinemas": {
    "pathe-sint-niklaas": "fresh: 33 films",
@@ -1762,6 +1762,147 @@
      "posterThumb": "data/posters/f0a5261b7ee2e031.jpg"
     },
     {
+     "title": "AUWCH de film",
+     "originalTitle": "AUWCH de film",
+     "year": 2026,
+     "duration": 97,
+     "directors": [
+      "Geoffrey Enthoven"
+     ],
+     "genres": [
+      "Comédie"
+     ],
+     "releaseAt": "2026-12-16",
+     "url": "https://www.pathe.be/nl/films/auwch-de-film-57190",
+     "poster": "https://media.pathe.be/movie/alex/HO00003873/poster/md/4/movie&uuid=144E29D0-EF03-4272-864E-79718854D172",
+     "slug": "auwch-de-film-57190",
+     "isNew": true,
+     "isComingSoon": false,
+     "specialEvent": false,
+     "allDays": [
+      "2026-12-23",
+      "2026-12-24",
+      "2026-12-25",
+      "2026-12-26",
+      "2026-12-27",
+      "2026-12-28",
+      "2026-12-29"
+     ],
+     "showtimes": [
+      {
+       "time": "2026-12-23 19:30",
+       "version": "nlbe",
+       "tags": [
+        "DEFAULT",
+        "pmr",
+        "relaxseats"
+       ],
+       "status": "available",
+       "special": null
+      },
+      {
+       "time": "2026-12-24 17:15",
+       "version": "nlbe",
+       "tags": [
+        "DEFAULT",
+        "pmr",
+        "relaxseats"
+       ],
+       "status": "available",
+       "special": null
+      },
+      {
+       "time": "2026-12-24 19:30",
+       "version": "nlbe",
+       "tags": [
+        "DEFAULT",
+        "pmr",
+        "relaxseats"
+       ],
+       "status": "available",
+       "special": null
+      },
+      {
+       "time": "2026-12-25 19:45",
+       "version": "nlbe",
+       "tags": [
+        "DEFAULT",
+        "pmr",
+        "relaxseats"
+       ],
+       "status": "available",
+       "special": null
+      },
+      {
+       "time": "2026-12-26 18:00",
+       "version": "nlbe",
+       "tags": [
+        "DEFAULT",
+        "pmr",
+        "relaxseats"
+       ],
+       "status": "available",
+       "special": null
+      },
+      {
+       "time": "2026-12-26 19:30",
+       "version": "nlbe",
+       "tags": [
+        "DEFAULT",
+        "pmr",
+        "relaxseats"
+       ],
+       "status": "available",
+       "special": null
+      },
+      {
+       "time": "2026-12-27 19:30",
+       "version": "nlbe",
+       "tags": [
+        "DEFAULT",
+        "pmr",
+        "relaxseats"
+       ],
+       "status": "available",
+       "special": null
+      },
+      {
+       "time": "2026-12-28 18:00",
+       "version": "nlbe",
+       "tags": [
+        "DEFAULT",
+        "pmr",
+        "relaxseats"
+       ],
+       "status": "available",
+       "special": null
+      },
+      {
+       "time": "2026-12-28 19:30",
+       "version": "nlbe",
+       "tags": [
+        "DEFAULT",
+        "pmr",
+        "relaxseats"
+       ],
+       "status": "available",
+       "special": null
+      },
+      {
+       "time": "2026-12-29 19:30",
+       "version": "nlbe",
+       "tags": [
+        "DEFAULT",
+        "pmr",
+        "relaxseats"
+       ],
+       "status": "available",
+       "special": null
+      }
+     ],
+     "posterThumb": "data/posters/a0878c2725a24005.jpg"
+    },
+    {
      "title": "Avengers : Doomsday",
      "originalTitle": "Avengers : Doomsday",
      "year": 2026,
@@ -1782,7 +1923,6 @@
      "isComingSoon": false,
      "specialEvent": false,
      "allDays": [
-      "2026-12-22",
       "2026-12-23",
       "2026-12-24",
       "2026-12-25",
@@ -1797,85 +1937,6 @@
       "2027-01-03"
      ],
      "showtimes": [
-      {
-       "time": "2026-12-22 17:30",
-       "version": "vobe",
-       "tags": [
-        "3d",
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
-      {
-       "time": "2026-12-22 18:30",
-       "version": "vobe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
-      {
-       "time": "2026-12-22 20:15",
-       "version": "vobe",
-       "tags": [
-        "ATMOS",
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
-      {
-       "time": "2026-12-22 21:00",
-       "version": "vobe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
-      {
-       "time": "2026-12-22 21:45",
-       "version": "vobe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
-      {
-       "time": "2026-12-22 22:00",
-       "version": "vobe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
-      {
-       "time": "2026-12-22 22:00",
-       "version": "vobe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
       {
        "time": "2026-12-23 10:30",
        "version": "vobe",
@@ -2752,6 +2813,17 @@
        "special": null
       },
       {
+       "time": "2026-12-30 14:15",
+       "version": "vobe",
+       "tags": [
+        "DEFAULT",
+        "pmr",
+        "relaxseats"
+       ],
+       "status": "available",
+       "special": null
+      },
+      {
        "time": "2026-12-30 16:45",
        "version": "vobe",
        "tags": [
@@ -3151,7 +3223,6 @@
      "isComingSoon": false,
      "specialEvent": false,
      "allDays": [
-      "2026-12-22",
       "2026-12-23",
       "2026-12-24",
       "2026-12-25",
@@ -3166,28 +3237,6 @@
       "2027-01-03"
      ],
      "showtimes": [
-      {
-       "time": "2026-12-22 19:45",
-       "version": "vobe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
-      {
-       "time": "2026-12-22 22:00",
-       "version": "vobe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
       {
        "time": "2026-12-23 16:00",
        "version": "vobe",
@@ -3465,159 +3514,6 @@
       }
      ],
      "posterThumb": "data/posters/e44a476c762b0300.jpg"
-    },
-    {
-     "title": "AUWCH de film",
-     "originalTitle": "AUWCH de film",
-     "year": 2026,
-     "duration": 97,
-     "directors": [
-      "Geoffrey Enthoven"
-     ],
-     "genres": [
-      "Comédie"
-     ],
-     "releaseAt": "2026-12-16",
-     "url": "https://www.pathe.be/nl/films/auwch-de-film-57190",
-     "poster": "https://media.pathe.be/movie/alex/HO00003873/poster/md/4/movie&uuid=144E29D0-EF03-4272-864E-79718854D172",
-     "slug": "auwch-de-film-57190",
-     "isNew": true,
-     "isComingSoon": false,
-     "specialEvent": false,
-     "allDays": [
-      "2026-12-22",
-      "2026-12-23",
-      "2026-12-24",
-      "2026-12-25",
-      "2026-12-26",
-      "2026-12-27",
-      "2026-12-28",
-      "2026-12-29"
-     ],
-     "showtimes": [
-      {
-       "time": "2026-12-22 19:30",
-       "version": "nlbe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
-      {
-       "time": "2026-12-23 19:30",
-       "version": "nlbe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
-      {
-       "time": "2026-12-24 17:15",
-       "version": "nlbe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
-      {
-       "time": "2026-12-24 19:30",
-       "version": "nlbe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
-      {
-       "time": "2026-12-25 19:45",
-       "version": "nlbe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
-      {
-       "time": "2026-12-26 18:00",
-       "version": "nlbe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
-      {
-       "time": "2026-12-26 19:30",
-       "version": "nlbe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
-      {
-       "time": "2026-12-27 19:30",
-       "version": "nlbe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
-      {
-       "time": "2026-12-28 18:00",
-       "version": "nlbe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
-      {
-       "time": "2026-12-28 19:30",
-       "version": "nlbe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
-      {
-       "time": "2026-12-29 19:30",
-       "version": "nlbe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      }
-     ],
-     "posterThumb": "data/posters/a0878c2725a24005.jpg"
     },
     {
      "title": "Mini Movie Club: Dikkie Dik krijgt bezoek",
@@ -4617,7 +4513,6 @@
      "isComingSoon": false,
      "specialEvent": false,
      "allDays": [
-      "2026-12-22",
       "2026-12-23",
       "2026-12-24",
       "2026-12-25",
@@ -4632,17 +4527,6 @@
       "2027-01-03"
      ],
      "showtimes": [
-      {
-       "time": "2026-12-22 19:30",
-       "version": "vobe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
       {
        "time": "2026-12-23 10:30",
        "version": "nlbe",
@@ -5101,7 +4985,6 @@
      "isComingSoon": false,
      "specialEvent": false,
      "allDays": [
-      "2026-12-22",
       "2026-12-23",
       "2026-12-24",
       "2026-12-25",
@@ -5111,17 +4994,6 @@
       "2026-12-29"
      ],
      "showtimes": [
-      {
-       "time": "2026-12-22 19:15",
-       "version": "vobe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
       {
        "time": "2026-12-23 16:30",
        "version": "vobe",
@@ -5337,24 +5209,12 @@
      "isComingSoon": false,
      "specialEvent": false,
      "allDays": [
-      "2026-12-22",
       "2026-12-23",
       "2026-12-24",
       "2026-12-26",
       "2026-12-28"
      ],
      "showtimes": [
-      {
-       "time": "2026-12-22 19:15",
-       "version": "vobe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
       {
        "time": "2026-12-23 19:15",
        "version": "vobe",
