@@ -1,12 +1,12 @@
 {
- "generatedAt": "2026-12-22T21:45:02.081Z",
+ "generatedAt": "2026-12-22T22:58:53.616Z",
  "status": {
   "cinemas": {
    "pathe-sint-niklaas": "fresh: 33 films",
    "sphinx-gent": "fresh: 24 films",
    "studio-skoop-gent": "fresh: 20 films"
   },
-  "watchlist": "letterboxd: 1347",
+  "watchlist": "letterboxd: 1346",
   "watched": "2090 films (1871 rated, 1219 liked); history from export + new watches added automatically",
   "errors": [
    "letterboxd films page 1: https://letterboxd.com/Nyrax/films/: gave up after 4 tries"
@@ -4244,79 +4244,6 @@
      "posterThumb": "data/posters/30eae661bef2da62.jpg"
     },
     {
-     "title": "Violent Night 2",
-     "originalTitle": "Violent Night 2",
-     "year": 2026,
-     "duration": 110,
-     "directors": [
-      "Tommy Wirkola"
-     ],
-     "genres": [
-      "Action",
-      "Comédie"
-     ],
-     "releaseAt": "2026-12-02",
-     "url": "https://www.pathe.be/nl/films/violent-night-2-57004",
-     "poster": "https://media.pathe.be/movie/alex/HO00003838/poster/md/2/movie&uuid=FA011C15-CE3A-4E91-99FF-4DEC709ED869",
-     "slug": "violent-night-2-57004",
-     "isNew": false,
-     "isComingSoon": false,
-     "specialEvent": false,
-     "allDays": [
-      "2026-12-22",
-      "2026-12-23",
-      "2026-12-26",
-      "2026-12-28"
-     ],
-     "showtimes": [
-      {
-       "time": "2026-12-22 22:30",
-       "version": "vobe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
-      {
-       "time": "2026-12-23 22:30",
-       "version": "vobe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
-      {
-       "time": "2026-12-26 22:30",
-       "version": "vobe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
-      {
-       "time": "2026-12-28 22:30",
-       "version": "vobe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      }
-     ],
-     "posterThumb": "data/posters/bf816545ac71f800.jpg"
-    },
-    {
      "title": "Asterix - Het Koninkrijk Nubië",
      "originalTitle": "Astérix – Le Royaume de Nubie",
      "year": 2026,
@@ -4490,6 +4417,67 @@
       }
      ],
      "posterThumb": "data/posters/689796e09772ff22.jpg"
+    },
+    {
+     "title": "Violent Night 2",
+     "originalTitle": "Violent Night 2",
+     "year": 2026,
+     "duration": 110,
+     "directors": [
+      "Tommy Wirkola"
+     ],
+     "genres": [
+      "Action",
+      "Comédie"
+     ],
+     "releaseAt": "2026-12-02",
+     "url": "https://www.pathe.be/nl/films/violent-night-2-57004",
+     "poster": "https://media.pathe.be/movie/alex/HO00003838/poster/md/2/movie&uuid=FA011C15-CE3A-4E91-99FF-4DEC709ED869",
+     "slug": "violent-night-2-57004",
+     "isNew": false,
+     "isComingSoon": false,
+     "specialEvent": false,
+     "allDays": [
+      "2026-12-23",
+      "2026-12-26",
+      "2026-12-28"
+     ],
+     "showtimes": [
+      {
+       "time": "2026-12-23 22:30",
+       "version": "vobe",
+       "tags": [
+        "DEFAULT",
+        "pmr",
+        "relaxseats"
+       ],
+       "status": "available",
+       "special": null
+      },
+      {
+       "time": "2026-12-26 22:30",
+       "version": "vobe",
+       "tags": [
+        "DEFAULT",
+        "pmr",
+        "relaxseats"
+       ],
+       "status": "available",
+       "special": null
+      },
+      {
+       "time": "2026-12-28 22:30",
+       "version": "vobe",
+       "tags": [
+        "DEFAULT",
+        "pmr",
+        "relaxseats"
+       ],
+       "status": "available",
+       "special": null
+      }
+     ],
+     "posterThumb": "data/posters/bf816545ac71f800.jpg"
     },
     {
      "title": "Disney's Hexed",
@@ -12486,10 +12474,6 @@
     "name": "Step Brothers (2008)"
    },
    {
-    "slug": "the-notebook",
-    "name": "The Notebook (2004)"
-   },
-   {
     "slug": "casino",
     "name": "Casino (1995)"
    },
@@ -15495,8 +15479,8 @@
    },
    {
     "name": "The Notebook (2004)",
-    "slug": null,
-    "rating": 4,
+    "slug": "the-notebook",
+    "rating": 3.5,
     "liked": true
    },
    {
