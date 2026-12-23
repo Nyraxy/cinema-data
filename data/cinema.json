@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-23T20:35:52.218Z",
+ "generatedAt": "2026-12-23T21:36:08.020Z",
  "status": {
   "cinemas": {
    "pathe-sint-niklaas": "fresh: 33 films",
@@ -1718,28 +1718,6 @@
      ],
      "showtimes": [
       {
-       "time": "2026-12-23 21:45",
-       "version": "vobe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
-      {
-       "time": "2026-12-23 22:00",
-       "version": "vobe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
-      {
        "time": "2026-12-24 10:30",
        "version": "vobe",
        "tags": [
@@ -2914,17 +2892,6 @@
       "2027-01-03"
      ],
      "showtimes": [
-      {
-       "time": "2026-12-23 22:00",
-       "version": "vobe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
       {
        "time": "2026-12-24 16:15",
        "version": "vobe",
