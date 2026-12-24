@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-24T18:39:27.910Z",
+ "generatedAt": "2026-12-24T21:33:33.354Z",
  "status": {
   "cinemas": {
    "pathe-sint-niklaas": "fresh: 35 films",
@@ -889,7 +889,6 @@
      "isComingSoon": false,
      "specialEvent": false,
      "allDays": [
-      "2026-12-24",
       "2026-12-25",
       "2026-12-26",
       "2026-12-27",
@@ -902,17 +901,6 @@
       "2027-01-03"
      ],
      "showtimes": [
-      {
-       "time": "2026-12-24 19:30",
-       "version": "vobe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
       {
        "time": "2026-12-25 13:45",
        "version": "nlbe",
@@ -3673,7 +3661,6 @@
      "isComingSoon": false,
      "specialEvent": false,
      "allDays": [
-      "2026-12-24",
       "2026-12-25",
       "2026-12-26",
       "2026-12-27",
@@ -3686,17 +3673,6 @@
       "2027-01-03"
      ],
      "showtimes": [
-      {
-       "time": "2026-12-24 19:30",
-       "version": "nlbe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
       {
        "time": "2026-12-25 19:45",
        "version": "nlbe",
@@ -5318,24 +5294,12 @@
      "isComingSoon": false,
      "specialEvent": false,
      "allDays": [
-      "2026-12-24",
       "2026-12-26",
       "2026-12-28",
       "2026-12-31",
       "2027-01-03"
      ],
      "showtimes": [
-      {
-       "time": "2026-12-24 19:30",
-       "version": "vobe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
       {
        "time": "2026-12-26 19:15",
        "version": "vobe",
