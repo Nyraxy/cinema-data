@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-26T17:39:20.963Z",
+ "generatedAt": "2026-12-26T20:27:47.884Z",
  "status": {
   "cinemas": {
    "pathe-sint-niklaas": "fresh: 34 films",
@@ -874,17 +874,6 @@
      ],
      "showtimes": [
       {
-       "time": "2026-12-26 19:15",
-       "version": "vobe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
-      {
        "time": "2026-12-26 22:00",
        "version": "vobe",
        "tags": [
@@ -1734,40 +1723,6 @@
       "2027-01-03"
      ],
      "showtimes": [
-      {
-       "time": "2026-12-26 18:45",
-       "version": "vobe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
-      {
-       "time": "2026-12-26 20:00",
-       "version": "vobe",
-       "tags": [
-        "ATMOS",
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
-      {
-       "time": "2026-12-26 20:45",
-       "version": "vobe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
       {
        "time": "2026-12-26 21:45",
        "version": "vobe",
@@ -2715,17 +2670,6 @@
      ],
      "showtimes": [
       {
-       "time": "2026-12-26 20:30",
-       "version": "vobe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
-      {
        "time": "2026-12-26 22:00",
        "version": "vobe",
        "tags": [
@@ -3210,7 +3154,6 @@
      "isComingSoon": false,
      "specialEvent": false,
      "allDays": [
-      "2026-12-26",
       "2026-12-27",
       "2026-12-28",
       "2026-12-29",
@@ -3221,17 +3164,6 @@
       "2027-01-03"
      ],
      "showtimes": [
-      {
-       "time": "2026-12-26 19:30",
-       "version": "nlbe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
       {
        "time": "2026-12-27 19:30",
        "version": "nlbe",
@@ -4358,7 +4290,6 @@
      "isComingSoon": false,
      "specialEvent": false,
      "allDays": [
-      "2026-12-26",
       "2026-12-27",
       "2026-12-28",
       "2026-12-29",
@@ -4369,18 +4300,6 @@
       "2027-01-03"
      ],
      "showtimes": [
-      {
-       "time": "2026-12-26 19:15",
-       "version": "vobe",
-       "tags": [
-        "ATMOS",
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
       {
        "time": "2026-12-27 16:00",
        "version": "vobe",
@@ -4632,23 +4551,11 @@
      "isComingSoon": false,
      "specialEvent": false,
      "allDays": [
-      "2026-12-26",
       "2026-12-28",
       "2026-12-31",
       "2027-01-03"
      ],
      "showtimes": [
-      {
-       "time": "2026-12-26 19:15",
-       "version": "vobe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
       {
        "time": "2026-12-28 19:15",
        "version": "vobe",
