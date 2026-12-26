@@ -1,12 +1,12 @@
 {
- "generatedAt": "2026-12-26T01:06:26.033Z",
+ "generatedAt": "2026-12-26T09:43:43.382Z",
  "status": {
   "cinemas": {
    "pathe-sint-niklaas": "fresh: 34 films",
    "sphinx-gent": "fresh: 23 films",
    "studio-skoop-gent": "fresh: 19 films"
   },
-  "watchlist": "letterboxd: 1347",
+  "watchlist": "letterboxd: 1348",
   "watched": "2090 films (1871 rated, 1219 liked); history from export + new watches added automatically",
   "errors": [
    "letterboxd films page 1: https://letterboxd.com/Nyrax/films/: gave up after 4 tries"
@@ -6631,6 +6631,10 @@
  "letterboxd": {
   "user": "Nyrax",
   "watchlist": [
+   {
+    "slug": "bright-star",
+    "name": "Bright Star (2009)"
+   },
    {
     "slug": "big-hero-6",
     "name": "Big Hero 6 (2014)"
