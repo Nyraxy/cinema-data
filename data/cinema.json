@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-27T13:01:59.050Z",
+ "generatedAt": "2026-12-27T19:37:32.058Z",
  "status": {
   "cinemas": {
    "pathe-sint-niklaas": "fresh: 34 films",
@@ -7,7 +7,7 @@
    "studio-skoop-gent": "fresh: 16 films"
   },
   "watchlist": "letterboxd: 1349",
-  "watched": "2090 films (1871 rated, 1219 liked); history from export + new watches added automatically",
+  "watched": "2090 films (1871 rated, 1220 liked); history from export + new watches added automatically",
   "errors": [
    "letterboxd films page 1: https://letterboxd.com/Nyrax/films/: gave up after 4 tries"
   ]
@@ -885,51 +885,6 @@
      ],
      "showtimes": [
       {
-       "time": "2026-12-27 13:45",
-       "version": "nlbe",
-       "tags": [
-        "3d",
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
-      {
-       "time": "2026-12-27 16:30",
-       "version": "nlbe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
-      {
-       "time": "2026-12-27 17:50",
-       "version": "vobe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
-      {
-       "time": "2026-12-27 19:15",
-       "version": "vobe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
-      {
        "time": "2026-12-27 22:00",
        "version": "vobe",
        "tags": [
@@ -1341,7 +1296,6 @@
      "isComingSoon": false,
      "specialEvent": false,
      "allDays": [
-      "2026-12-27",
       "2026-12-28",
       "2026-12-29",
       "2026-12-30",
@@ -1351,17 +1305,6 @@
       "2027-01-03"
      ],
      "showtimes": [
-      {
-       "time": "2026-12-27 15:30",
-       "version": "nlbe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
       {
        "time": "2026-12-28 10:30",
        "version": "nlbe",
@@ -1605,23 +1548,11 @@
      "isComingSoon": false,
      "specialEvent": false,
      "allDays": [
-      "2026-12-27",
       "2026-12-29",
       "2026-12-31",
       "2027-01-02"
      ],
      "showtimes": [
-      {
-       "time": "2026-12-27 19:15",
-       "version": "vobe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
       {
        "time": "2026-12-29 19:15",
        "version": "vobe",
@@ -1689,75 +1620,6 @@
       "2027-01-03"
      ],
      "showtimes": [
-      {
-       "time": "2026-12-27 14:15",
-       "version": "vobe",
-       "tags": [
-        "3d",
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
-      {
-       "time": "2026-12-27 16:15",
-       "version": "vobe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
-      {
-       "time": "2026-12-27 16:45",
-       "version": "vobe",
-       "tags": [
-        "ATMOS",
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
-      {
-       "time": "2026-12-27 17:30",
-       "version": "vobe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
-      {
-       "time": "2026-12-27 18:45",
-       "version": "vobe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
-      {
-       "time": "2026-12-27 20:00",
-       "version": "vobe",
-       "tags": [
-        "ATMOS",
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
       {
        "time": "2026-12-27 20:45",
        "version": "vobe",
@@ -2590,17 +2452,6 @@
      ],
      "showtimes": [
       {
-       "time": "2026-12-27 16:00",
-       "version": "vobe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
-      {
        "time": "2026-12-27 20:30",
        "version": "vobe",
        "tags": [
@@ -2866,7 +2717,6 @@
      "isComingSoon": false,
      "specialEvent": false,
      "allDays": [
-      "2026-12-27",
       "2026-12-28",
       "2026-12-29",
       "2026-12-30",
@@ -2876,17 +2726,6 @@
       "2027-01-03"
      ],
      "showtimes": [
-      {
-       "time": "2026-12-27 14:00",
-       "version": "nlbe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
       {
        "time": "2026-12-28 11:00",
        "version": "nlbe",
@@ -3052,7 +2891,6 @@
      "isComingSoon": false,
      "specialEvent": false,
      "allDays": [
-      "2026-12-27",
       "2026-12-28",
       "2026-12-29",
       "2026-12-30",
@@ -3062,17 +2900,6 @@
       "2027-01-03"
      ],
      "showtimes": [
-      {
-       "time": "2026-12-27 19:30",
-       "version": "nlbe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
       {
        "time": "2026-12-28 18:00",
        "version": "nlbe",
@@ -3520,7 +3347,6 @@
      "isComingSoon": false,
      "specialEvent": false,
      "allDays": [
-      "2026-12-27",
       "2026-12-28",
       "2026-12-29",
       "2026-12-30",
@@ -3530,17 +3356,6 @@
       "2027-01-03"
      ],
      "showtimes": [
-      {
-       "time": "2026-12-27 14:00",
-       "version": "nlbe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
       {
        "time": "2026-12-28 11:00",
        "version": "nlbe",
@@ -3746,7 +3561,6 @@
      "isComingSoon": false,
      "specialEvent": false,
      "allDays": [
-      "2026-12-27",
       "2026-12-28",
       "2026-12-29",
       "2026-12-30",
@@ -3756,17 +3570,6 @@
       "2027-01-03"
      ],
      "showtimes": [
-      {
-       "time": "2026-12-27 16:00",
-       "version": "nlbe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
       {
        "time": "2026-12-28 10:30",
        "version": "nlbe",
@@ -4107,7 +3910,6 @@
      "isComingSoon": false,
      "specialEvent": false,
      "allDays": [
-      "2026-12-27",
       "2026-12-28",
       "2026-12-29",
       "2026-12-30",
@@ -4117,30 +3919,6 @@
       "2027-01-03"
      ],
      "showtimes": [
-      {
-       "time": "2026-12-27 16:00",
-       "version": "vobe",
-       "tags": [
-        "ATMOS",
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
-      {
-       "time": "2026-12-27 19:15",
-       "version": "vobe",
-       "tags": [
-        "ATMOS",
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
       {
        "time": "2026-12-28 16:00",
        "version": "vobe",
@@ -5737,6 +5515,10 @@
   "user": "Nyrax",
   "watchlist": [
    {
+    "slug": "the-space-between-us",
+    "name": "The Space Between Us (2017)"
+   },
+   {
     "slug": "raye-this-symphony-may-contain-hope",
     "name": "RAYE: THIS SYMPHONY MAY CONTAIN HOPE. (2026)"
    },
@@ -7047,10 +6829,6 @@
    {
     "slug": "narnia-the-magicians-nephew",
     "name": "Narnia: The Magician's Nephew (2027)"
-   },
-   {
-    "slug": "little-women-2019",
-    "name": "Little Women (2019)"
    },
    {
     "slug": "lady-bird",
@@ -17382,9 +17160,9 @@
    },
    {
     "name": "Little Women (2019)",
-    "slug": null,
-    "rating": 3.5,
-    "liked": false
+    "slug": "little-women-2019",
+    "rating": 4,
+    "liked": true
    },
    {
     "name": "K-12 (2019)",
