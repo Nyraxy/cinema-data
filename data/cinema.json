@@ -1,12 +1,12 @@
 {
- "generatedAt": "2026-12-27T19:37:32.058Z",
+ "generatedAt": "2026-12-27T21:03:23.263Z",
  "status": {
   "cinemas": {
    "pathe-sint-niklaas": "fresh: 34 films",
    "sphinx-gent": "fresh: 21 films",
    "studio-skoop-gent": "fresh: 16 films"
   },
-  "watchlist": "letterboxd: 1349",
+  "watchlist": "letterboxd: 1351",
   "watched": "2090 films (1871 rated, 1220 liked); history from export + new watches added automatically",
   "errors": [
    "letterboxd films page 1: https://letterboxd.com/Nyrax/films/: gave up after 4 tries"
@@ -1621,17 +1621,6 @@
      ],
      "showtimes": [
       {
-       "time": "2026-12-27 20:45",
-       "version": "vobe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
-      {
        "time": "2026-12-27 21:45",
        "version": "vobe",
        "tags": [
@@ -2451,17 +2440,6 @@
       "2027-01-03"
      ],
      "showtimes": [
-      {
-       "time": "2026-12-27 20:30",
-       "version": "vobe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
       {
        "time": "2026-12-27 22:00",
        "version": "vobe",
@@ -5514,6 +5492,14 @@
  "letterboxd": {
   "user": "Nyrax",
   "watchlist": [
+   {
+    "slug": "are-you-there-god-its-me-margaret",
+    "name": "Are You There God? It's Me, Margaret. (2023)"
+   },
+   {
+    "slug": "spirited",
+    "name": "Spirited (2022)"
+   },
    {
     "slug": "the-space-between-us",
     "name": "The Space Between Us (2017)"
@@ -15540,7 +15526,7 @@
    },
    {
     "name": "The Edge of Seventeen (2016)",
-    "slug": null,
+    "slug": "the-edge-of-seventeen",
     "rating": 4.5,
     "liked": true
    },
