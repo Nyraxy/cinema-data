@@ -1,12 +1,12 @@
 {
- "generatedAt": "2026-12-27T05:18:44.701Z",
+ "generatedAt": "2026-12-27T13:01:59.050Z",
  "status": {
   "cinemas": {
    "pathe-sint-niklaas": "fresh: 34 films",
    "sphinx-gent": "fresh: 21 films",
    "studio-skoop-gent": "fresh: 16 films"
   },
-  "watchlist": "letterboxd: 1348",
+  "watchlist": "letterboxd: 1349",
   "watched": "2090 films (1871 rated, 1219 liked); history from export + new watches added automatically",
   "errors": [
    "letterboxd films page 1: https://letterboxd.com/Nyrax/films/: gave up after 4 tries"
@@ -885,17 +885,6 @@
      ],
      "showtimes": [
       {
-       "time": "2026-12-27 10:30",
-       "version": "nlbe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
-      {
        "time": "2026-12-27 13:45",
        "version": "nlbe",
        "tags": [
@@ -1363,28 +1352,6 @@
      ],
      "showtimes": [
       {
-       "time": "2026-12-27 10:30",
-       "version": "nlbe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
-      {
-       "time": "2026-12-27 13:15",
-       "version": "nlbe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
-      {
        "time": "2026-12-27 15:30",
        "version": "nlbe",
        "tags": [
@@ -1722,29 +1689,6 @@
       "2027-01-03"
      ],
      "showtimes": [
-      {
-       "time": "2026-12-27 10:30",
-       "version": "vobe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
-      {
-       "time": "2026-12-27 13:30",
-       "version": "vobe",
-       "tags": [
-        "ATMOS",
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
       {
        "time": "2026-12-27 14:15",
        "version": "vobe",
@@ -2933,17 +2877,6 @@
      ],
      "showtimes": [
       {
-       "time": "2026-12-27 11:00",
-       "version": "nlbe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
-      {
        "time": "2026-12-27 14:00",
        "version": "nlbe",
        "tags": [
@@ -3307,7 +3240,6 @@
      "isComingSoon": false,
      "specialEvent": false,
      "allDays": [
-      "2026-12-27",
       "2026-12-28",
       "2026-12-29",
       "2026-12-30",
@@ -3316,18 +3248,6 @@
       "2027-01-03"
      ],
      "showtimes": [
-      {
-       "time": "2026-12-27 10:45",
-       "version": "nlbe",
-       "tags": [
-        "ATMOS",
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
       {
        "time": "2026-12-28 10:45",
        "version": "nlbe",
@@ -3425,7 +3345,6 @@
      "isComingSoon": false,
      "specialEvent": false,
      "allDays": [
-      "2026-12-27",
       "2026-12-28",
       "2026-12-29",
       "2026-12-30",
@@ -3435,28 +3354,6 @@
       "2027-01-03"
      ],
      "showtimes": [
-      {
-       "time": "2026-12-27 10:30",
-       "version": "nlbe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
-      {
-       "time": "2026-12-27 13:30",
-       "version": "nlbe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
       {
        "time": "2026-12-28 10:30",
        "version": "nlbe",
@@ -3633,17 +3530,6 @@
       "2027-01-03"
      ],
      "showtimes": [
-      {
-       "time": "2026-12-27 11:00",
-       "version": "nlbe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
       {
        "time": "2026-12-27 14:00",
        "version": "nlbe",
@@ -3870,28 +3756,6 @@
       "2027-01-03"
      ],
      "showtimes": [
-      {
-       "time": "2026-12-27 10:30",
-       "version": "nlbe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
-      {
-       "time": "2026-12-27 13:15",
-       "version": "nlbe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
       {
        "time": "2026-12-27 16:00",
        "version": "nlbe",
@@ -5872,6 +5736,10 @@
  "letterboxd": {
   "user": "Nyrax",
   "watchlist": [
+   {
+    "slug": "raye-this-symphony-may-contain-hope",
+    "name": "RAYE: THIS SYMPHONY MAY CONTAIN HOPE. (2026)"
+   },
    {
     "slug": "cracking-job-gromit-aardman-at-50",
     "name": "Cracking Job, Gromit: Aardman at 50 (2026)"
