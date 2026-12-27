@@ -1,10 +1,10 @@
 {
- "generatedAt": "2026-12-26T21:42:09.768Z",
+ "generatedAt": "2026-12-27T05:18:44.701Z",
  "status": {
   "cinemas": {
    "pathe-sint-niklaas": "fresh: 34 films",
-   "sphinx-gent": "fresh: 23 films",
-   "studio-skoop-gent": "fresh: 19 films"
+   "sphinx-gent": "fresh: 21 films",
+   "studio-skoop-gent": "fresh: 16 films"
   },
   "watchlist": "letterboxd: 1348",
   "watched": "2090 films (1871 rated, 1219 liked); history from export + new watches added automatically",
@@ -90,7 +90,19 @@
       "2027-02-28",
       "2027-03-02"
      ],
-     "showtimes": [],
+     "showtimes": [
+      {
+       "time": "2027-02-25 14:30",
+       "version": "vobe",
+       "tags": [
+        "DEFAULT",
+        "pmr",
+        "relaxseats"
+       ],
+       "status": "available",
+       "special": null
+      }
+     ],
      "posterThumb": "data/posters/ed1f335470106a75.jpg"
     },
     {
@@ -3809,21 +3821,9 @@
      "isComingSoon": false,
      "specialEvent": false,
      "allDays": [
-      "2026-12-26",
       "2026-12-28"
      ],
      "showtimes": [
-      {
-       "time": "2026-12-26 22:30",
-       "version": "vobe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
       {
        "time": "2026-12-28 22:30",
        "version": "vobe",
@@ -4568,12 +4568,6 @@
      "cinebelUrl": "https://cinebel.dhnet.be/film/1026681/Ast%C3%A9rix%20-%20Le%20Royaume%20de%20Nubie",
      "showtimes": [
       {
-       "time": "2026-12-26 11:00",
-       "version": "NV",
-       "subtitles": null,
-       "special": null
-      },
-      {
        "time": "2026-12-27 14:30",
        "version": "NV",
        "subtitles": null,
@@ -4602,12 +4596,6 @@
      "cinebelUrl": "https://cinebel.dhnet.be/film/1027637/Hexed",
      "showtimes": [
       {
-       "time": "2026-12-26 14:30",
-       "version": "NV",
-       "subtitles": null,
-       "special": null
-      },
-      {
        "time": "2026-12-28 14:30",
        "version": "NV",
        "subtitles": null,
@@ -4635,12 +4623,6 @@
      "url": "https://cinebel.dhnet.be/film/1027316/Changer%20l'eau%20des%20fleurs",
      "cinebelUrl": "https://cinebel.dhnet.be/film/1027316/Changer%20l'eau%20des%20fleurs",
      "showtimes": [
-      {
-       "time": "2026-12-26 14:15",
-       "version": "VO",
-       "subtitles": "S.t. nl",
-       "special": null
-      },
       {
        "time": "2026-12-27 11:00",
        "version": "VO",
@@ -4682,12 +4664,6 @@
      "cinebelUrl": "https://cinebel.dhnet.be/film/1028017/Club%20Kid",
      "showtimes": [
       {
-       "time": "2026-12-26 17:30",
-       "version": "VO",
-       "subtitles": "S.t. fr/nl",
-       "special": null
-      },
-      {
        "time": "2026-12-27 20:30",
        "version": "VO",
        "subtitles": "S.t. fr/nl",
@@ -4721,12 +4697,6 @@
      "url": "https://cinebel.dhnet.be/film/1027586/Coward",
      "cinebelUrl": "https://cinebel.dhnet.be/film/1027586/Coward",
      "showtimes": [
-      {
-       "time": "2026-12-26 20:30",
-       "version": "VO",
-       "subtitles": "S.t. fr/nl",
-       "special": null
-      },
       {
        "time": "2026-12-28 11:00",
        "version": "VO",
@@ -4790,12 +4760,6 @@
      "cinebelUrl": "https://cinebel.dhnet.be/film/1027503/Dune:%20Part%20Three",
      "showtimes": [
       {
-       "time": "2026-12-26 17:15",
-       "version": "VO",
-       "subtitles": "S.t. fr/nl",
-       "special": null
-      },
-      {
        "time": "2026-12-27 20:15",
        "version": "VO",
        "subtitles": "S.t. fr/nl",
@@ -4851,12 +4815,6 @@
      "url": "https://cinebel.dhnet.be/film/1027746/Fjord",
      "cinebelUrl": "https://cinebel.dhnet.be/film/1027746/Fjord",
      "showtimes": [
-      {
-       "time": "2026-12-26 17:15",
-       "version": "VO",
-       "subtitles": "S.t. fr/nl",
-       "special": null
-      },
       {
        "time": "2026-12-27 14:15",
        "version": "VO",
@@ -4932,18 +4890,6 @@
      "cinebelUrl": "https://cinebel.dhnet.be/film/1027755/La%20bola%20negra",
      "showtimes": [
       {
-       "time": "2026-12-26 14:00",
-       "version": "VO",
-       "subtitles": "S.t. fr/nl",
-       "special": null
-      },
-      {
-       "time": "2026-12-26 20:15",
-       "version": "VO",
-       "subtitles": "S.t. fr/nl",
-       "special": null
-      },
-      {
        "time": "2026-12-27 11:00",
        "version": "VO",
        "subtitles": "S.t. fr/nl",
@@ -4989,12 +4935,6 @@
      "url": "https://cinebel.dhnet.be/film/1027753/La%20Gradiva",
      "cinebelUrl": "https://cinebel.dhnet.be/film/1027753/La%20Gradiva",
      "showtimes": [
-      {
-       "time": "2026-12-26 20:15",
-       "version": "VO",
-       "subtitles": "S.t. nl",
-       "special": null
-      },
       {
        "time": "2026-12-27 17:15",
        "version": "VO",
@@ -5080,18 +5020,6 @@
      "cinebelUrl": "https://cinebel.dhnet.be/film/1027756/Le%20Faux%20Soir",
      "showtimes": [
       {
-       "time": "2026-12-26 14:15",
-       "version": "VO",
-       "subtitles": "S.t. nl",
-       "special": null
-      },
-      {
-       "time": "2026-12-26 20:30",
-       "version": "VO",
-       "subtitles": "S.t. nl",
-       "special": null
-      },
-      {
        "time": "2026-12-27 11:00",
        "version": "VO",
        "subtitles": "S.t. nl",
@@ -5144,12 +5072,6 @@
      "cinebelUrl": "https://cinebel.dhnet.be/film/1027858/Le%20No%C3%ABl%20d'Ernest%20et%20C%C3%A9lestine",
      "showtimes": [
       {
-       "time": "2026-12-26 14:30",
-       "version": "NV",
-       "subtitles": null,
-       "special": null
-      },
-      {
        "time": "2026-12-28 14:30",
        "version": "NV",
        "subtitles": null,
@@ -5171,12 +5093,6 @@
      "url": "https://cinebel.dhnet.be/film/1027892/Mouse",
      "cinebelUrl": "https://cinebel.dhnet.be/film/1027892/Mouse",
      "showtimes": [
-      {
-       "time": "2026-12-26 20:30",
-       "version": "VO",
-       "subtitles": "S.t. fr/nl",
-       "special": null
-      },
       {
        "time": "2026-12-27 14:30",
        "version": "VO",
@@ -5223,28 +5139,6 @@
       }
      ],
      "posterThumb": "data/posters/7ee525121423e128.jpg"
-    },
-    {
-     "title": "Panique à Noël",
-     "originalTitle": "Hvis ingen går i fella",
-     "year": 2025,
-     "duration": 80,
-     "directors": [
-      "Henrik Martin Dahlsbakken"
-     ],
-     "poster": "https://static.cinebel.be/img/movie/poster/small/1027852_fr_panique_a_noel_1791981304392.jpg",
-     "cinebelId": 1027852,
-     "url": "https://cinebel.dhnet.be/film/1027852/Hvis%20ingen%20g%C3%A5r%20i%20fella",
-     "cinebelUrl": "https://cinebel.dhnet.be/film/1027852/Hvis%20ingen%20g%C3%A5r%20i%20fella",
-     "showtimes": [
-      {
-       "time": "2026-12-26 11:00",
-       "version": "NV",
-       "subtitles": null,
-       "special": null
-      }
-     ],
-     "posterThumb": "data/posters/ba1d81c60a0a8985.jpg"
     },
     {
      "title": "Paper Tiger",
@@ -5300,12 +5194,6 @@
      "cinebelUrl": "https://cinebel.dhnet.be/film/1027595/All%20of%20a%20Sudden",
      "showtimes": [
       {
-       "time": "2026-12-26 16:30",
-       "version": "VO",
-       "subtitles": "S.t. fr/nl",
-       "special": null
-      },
-      {
        "time": "2026-12-27 20:15",
        "version": "VO",
        "subtitles": "S.t. fr/nl",
@@ -5313,28 +5201,6 @@
       }
      ],
      "posterThumb": "data/posters/b82ef191903e65ab.jpg"
-    },
-    {
-     "title": "Wild Horse Nine",
-     "originalTitle": null,
-     "year": 2026,
-     "duration": 118,
-     "directors": [
-      "Martin McDonagh"
-     ],
-     "poster": "https://static.cinebel.be/img/movie/poster/small/1027608_fr__1776249264700.jpg",
-     "cinebelId": 1027608,
-     "url": "https://cinebel.dhnet.be/film/1027608/Wild%20Horse%20Nine",
-     "cinebelUrl": "https://cinebel.dhnet.be/film/1027608/Wild%20Horse%20Nine",
-     "showtimes": [
-      {
-       "time": "2026-12-26 11:00",
-       "version": "VO",
-       "subtitles": "S.t. fr/nl",
-       "special": null
-      }
-     ],
-     "posterThumb": "data/posters/cadb982379536bef.jpg"
     },
     {
      "title": "Wildwood : La Prophétie de la forêt",
@@ -5349,12 +5215,6 @@
      "url": "https://cinebel.dhnet.be/film/1027831/Wildwood",
      "cinebelUrl": "https://cinebel.dhnet.be/film/1027831/Wildwood",
      "showtimes": [
-      {
-       "time": "2026-12-26 17:30",
-       "version": "VO",
-       "subtitles": "S.t. fr/nl",
-       "special": null
-      },
       {
        "time": "2026-12-27 14:30",
        "version": "VO",
@@ -5405,12 +5265,6 @@
      "cinebelUrl": "https://cinebel.dhnet.be/film/1027637/Hexed",
      "showtimes": [
       {
-       "time": "2026-12-26 14:30",
-       "version": "NV",
-       "subtitles": null,
-       "special": null
-      },
-      {
        "time": "2026-12-27 11:00",
        "version": "NV",
        "subtitles": null,
@@ -5438,12 +5292,6 @@
      "url": "https://cinebel.dhnet.be/film/1027316/Changer%20l'eau%20des%20fleurs",
      "cinebelUrl": "https://cinebel.dhnet.be/film/1027316/Changer%20l'eau%20des%20fleurs",
      "showtimes": [
-      {
-       "time": "2026-12-26 19:30",
-       "version": "VO",
-       "subtitles": "S.t. nl",
-       "special": null
-      },
       {
        "time": "2026-12-27 17:00",
        "version": "VO",
@@ -5478,28 +5326,6 @@
      "posterThumb": "data/posters/ea4bb437a6af03c0.jpg"
     },
     {
-     "title": "Club Kid",
-     "originalTitle": null,
-     "year": 2026,
-     "duration": 122,
-     "directors": [
-      "Jordan Firstman"
-     ],
-     "poster": "https://static.cinebel.be/img/movie/poster/small/1028017_fr__1790352481899.jpg",
-     "cinebelId": 1028017,
-     "url": "https://cinebel.dhnet.be/film/1028017/Club%20Kid",
-     "cinebelUrl": "https://cinebel.dhnet.be/film/1028017/Club%20Kid",
-     "showtimes": [
-      {
-       "time": "2026-12-26 22:30",
-       "version": "VO",
-       "subtitles": "S.t. fr/nl",
-       "special": null
-      }
-     ],
-     "posterThumb": "data/posters/3684bb436c829601.jpg"
-    },
-    {
      "title": "Coward",
      "originalTitle": null,
      "year": 2026,
@@ -5512,12 +5338,6 @@
      "url": "https://cinebel.dhnet.be/film/1027586/Coward",
      "cinebelUrl": "https://cinebel.dhnet.be/film/1027586/Coward",
      "showtimes": [
-      {
-       "time": "2026-12-26 17:00",
-       "version": "VO",
-       "subtitles": "S.t. nl",
-       "special": null
-      },
       {
        "time": "2026-12-27 20:15",
        "version": "VO",
@@ -5587,18 +5407,6 @@
      "cinebelUrl": "https://cinebel.dhnet.be/film/1027503/Dune:%20Part%20Three",
      "showtimes": [
       {
-       "time": "2026-12-26 17:15",
-       "version": "VO",
-       "subtitles": "S.t. fr/nl",
-       "special": null
-      },
-      {
-       "time": "2026-12-26 22:00",
-       "version": "VO",
-       "subtitles": "S.t. fr/nl",
-       "special": null
-      },
-      {
        "time": "2026-12-27 14:00",
        "version": "VO",
        "subtitles": "S.t. fr/nl",
@@ -5632,28 +5440,6 @@
      "posterThumb": "data/posters/f6a3e2d4ab78b7f7.jpg"
     },
     {
-     "title": "Fanny et Alexandre",
-     "originalTitle": "Fanny och Alexander",
-     "year": 1983,
-     "duration": 187,
-     "directors": [
-      "Ingmar Bergman"
-     ],
-     "poster": "https://static.cinebel.be/img/movie/poster/small/2482_fr_fanny_et_alexandre_1385650636755.jpg",
-     "cinebelId": 2482,
-     "url": "https://cinebel.dhnet.be/film/2482/Fanny%20och%20Alexander",
-     "cinebelUrl": "https://cinebel.dhnet.be/film/2482/Fanny%20och%20Alexander",
-     "showtimes": [
-      {
-       "time": "2026-12-26 11:00",
-       "version": "VO",
-       "subtitles": "S.t. nl",
-       "special": null
-      }
-     ],
-     "posterThumb": "data/posters/c5a94a4ec69fda16.jpg"
-    },
-    {
      "title": "Fjord",
      "originalTitle": null,
      "year": 2026,
@@ -5666,18 +5452,6 @@
      "url": "https://cinebel.dhnet.be/film/1027746/Fjord",
      "cinebelUrl": "https://cinebel.dhnet.be/film/1027746/Fjord",
      "showtimes": [
-      {
-       "time": "2026-12-26 14:00",
-       "version": "VO",
-       "subtitles": "S.t. fr/nl",
-       "special": null
-      },
-      {
-       "time": "2026-12-26 19:45",
-       "version": "VO",
-       "subtitles": "S.t. fr/nl",
-       "special": null
-      },
       {
        "time": "2026-12-27 11:00",
        "version": "VO",
@@ -5740,28 +5514,6 @@
      "posterThumb": "data/posters/db5fcf9e01dff419.jpg"
     },
     {
-     "title": "L'Invitation",
-     "originalTitle": "The Invite",
-     "year": 2026,
-     "duration": 107,
-     "directors": [
-      "Olivia Wilde"
-     ],
-     "poster": "https://static.cinebel.be/img/movie/poster/small/1027719_fr_l_invitation_1787823611554.jpg",
-     "cinebelId": 1027719,
-     "url": "https://cinebel.dhnet.be/film/1027719/The%20Invite",
-     "cinebelUrl": "https://cinebel.dhnet.be/film/1027719/The%20Invite",
-     "showtimes": [
-      {
-       "time": "2026-12-26 22:15",
-       "version": "VO",
-       "subtitles": "S.t. fr/nl",
-       "special": null
-      }
-     ],
-     "posterThumb": "data/posters/7f3c156df3da8c26.jpg"
-    },
-    {
      "title": "La bola negra",
      "originalTitle": null,
      "year": 2026,
@@ -5774,24 +5526,6 @@
      "url": "https://cinebel.dhnet.be/film/1027755/La%20bola%20negra",
      "cinebelUrl": "https://cinebel.dhnet.be/film/1027755/La%20bola%20negra",
      "showtimes": [
-      {
-       "time": "2026-12-26 11:00",
-       "version": "VO",
-       "subtitles": "S.t. fr/nl",
-       "special": null
-      },
-      {
-       "time": "2026-12-26 14:00",
-       "version": "VO",
-       "subtitles": "S.t. fr/nl",
-       "special": null
-      },
-      {
-       "time": "2026-12-26 20:15",
-       "version": "VO",
-       "subtitles": "S.t. fr/nl",
-       "special": null
-      },
       {
        "time": "2026-12-27 11:00",
        "version": "VO",
@@ -5879,18 +5613,6 @@
      "cinebelUrl": "https://cinebel.dhnet.be/film/1027756/Le%20Faux%20Soir",
      "showtimes": [
       {
-       "time": "2026-12-26 14:30",
-       "version": "VO",
-       "subtitles": "S.t. nl",
-       "special": null
-      },
-      {
-       "time": "2026-12-26 20:00",
-       "version": "VO",
-       "subtitles": "S.t. nl",
-       "special": null
-      },
-      {
        "time": "2026-12-27 14:15",
        "version": "VO",
        "subtitles": "S.t. nl",
@@ -5943,12 +5665,6 @@
      "cinebelUrl": "https://cinebel.dhnet.be/film/1027858/Le%20No%C3%ABl%20d'Ernest%20et%20C%C3%A9lestine",
      "showtimes": [
       {
-       "time": "2026-12-26 11:00",
-       "version": "NV",
-       "subtitles": null,
-       "special": null
-      },
-      {
        "time": "2026-12-28 11:00",
        "version": "NV",
        "subtitles": null,
@@ -5970,12 +5686,6 @@
      "url": "https://cinebel.dhnet.be/film/1027914/Minotaur",
      "cinebelUrl": "https://cinebel.dhnet.be/film/1027914/Minotaur",
      "showtimes": [
-      {
-       "time": "2026-12-26 17:00",
-       "version": "VO",
-       "subtitles": "S.t. fr/nl",
-       "special": null
-      },
       {
        "time": "2026-12-27 19:45",
        "version": "VO",
@@ -6037,12 +5747,6 @@
      "cinebelUrl": "https://cinebel.dhnet.be/film/1027595/All%20of%20a%20Sudden",
      "showtimes": [
       {
-       "time": "2026-12-26 11:00",
-       "version": "VO",
-       "subtitles": "S.t. fr/nl",
-       "special": null
-      },
-      {
        "time": "2026-12-27 13:45",
        "version": "VO",
        "subtitles": "S.t. fr/nl",
@@ -6070,18 +5774,6 @@
      "url": "https://cinebel.dhnet.be/film/1027608/Wild%20Horse%20Nine",
      "cinebelUrl": "https://cinebel.dhnet.be/film/1027608/Wild%20Horse%20Nine",
      "showtimes": [
-      {
-       "time": "2026-12-26 17:15",
-       "version": "VO",
-       "subtitles": "S.t. fr/nl",
-       "special": null
-      },
-      {
-       "time": "2026-12-26 19:45",
-       "version": "VO",
-       "subtitles": "S.t. fr/nl",
-       "special": null
-      },
       {
        "time": "2026-12-27 17:15",
        "version": "VO",
@@ -6116,30 +5808,6 @@
      "url": "https://cinebel.dhnet.be/film/1027831/Wildwood",
      "cinebelUrl": "https://cinebel.dhnet.be/film/1027831/Wildwood",
      "showtimes": [
-      {
-       "time": "2026-12-26 11:00",
-       "version": "VO",
-       "subtitles": "S.t. fr/nl",
-       "special": null
-      },
-      {
-       "time": "2026-12-26 14:30",
-       "version": "VO",
-       "subtitles": "S.t. fr/nl",
-       "special": null
-      },
-      {
-       "time": "2026-12-26 17:15",
-       "version": "VO",
-       "subtitles": "S.t. fr/nl",
-       "special": null
-      },
-      {
-       "time": "2026-12-26 22:30",
-       "version": "VO",
-       "subtitles": "S.t. fr/nl",
-       "special": null
-      },
       {
        "time": "2026-12-27 11:00",
        "version": "VO",
@@ -12752,7 +12420,7 @@
    },
    {
     "name": "Titanic (1997)",
-    "slug": null,
+    "slug": "titanic-1997",
     "rating": 5,
     "liked": true
    },
