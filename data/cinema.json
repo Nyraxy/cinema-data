@@ -1,12 +1,12 @@
 {
- "generatedAt": "2026-12-28T00:55:39.655Z",
+ "generatedAt": "2026-12-28T11:11:10.771Z",
  "status": {
   "cinemas": {
    "pathe-sint-niklaas": "fresh: 34 films",
    "sphinx-gent": "fresh: 20 films",
    "studio-skoop-gent": "fresh: 15 films"
   },
-  "watchlist": "letterboxd: 1350",
+  "watchlist": "letterboxd: 1351",
   "watched": "2090 films (1871 rated, 1220 liked); history from export + new watches added automatically",
   "errors": [
    "letterboxd films page 1: https://letterboxd.com/Nyrax/films/: gave up after 4 tries"
@@ -884,17 +884,6 @@
      ],
      "showtimes": [
       {
-       "time": "2026-12-28 10:30",
-       "version": "nlbe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
-      {
        "time": "2026-12-28 13:45",
        "version": "nlbe",
        "tags": [
@@ -1294,17 +1283,6 @@
      ],
      "showtimes": [
       {
-       "time": "2026-12-28 10:30",
-       "version": "nlbe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
-      {
        "time": "2026-12-28 13:15",
        "version": "nlbe",
        "tags": [
@@ -1607,17 +1585,6 @@
       "2027-01-03"
      ],
      "showtimes": [
-      {
-       "time": "2026-12-28 10:30",
-       "version": "vobe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
       {
        "time": "2026-12-28 13:30",
        "version": "vobe",
@@ -2628,182 +2595,6 @@
      "posterThumb": "data/posters/e44a476c762b0300.jpg"
     },
     {
-     "title": "Missie Muizenjacht",
-     "originalTitle": "Panique à Noël",
-     "year": 2026,
-     "duration": 80,
-     "directors": [
-      "Henrik Martin Dahlsbakken"
-     ],
-     "genres": [
-      "Animation",
-      "Comédie",
-      "Famille"
-     ],
-     "releaseAt": "2026-12-16",
-     "url": "https://www.pathe.be/nl/films/missie-muizenjacht-57017",
-     "poster": "https://media.pathe.be/movie/alex/HO00003847/poster/md/2/movie&uuid=283E22B8-AFC7-4DC5-81D8-3E3C0D78FC9F",
-     "slug": "missie-muizenjacht-57017",
-     "isNew": false,
-     "isComingSoon": false,
-     "specialEvent": false,
-     "allDays": [
-      "2026-12-28",
-      "2026-12-29",
-      "2026-12-30",
-      "2026-12-31",
-      "2027-01-01",
-      "2027-01-02",
-      "2027-01-03"
-     ],
-     "showtimes": [
-      {
-       "time": "2026-12-28 11:00",
-       "version": "nlbe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
-      {
-       "time": "2026-12-28 14:00",
-       "version": "nlbe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
-      {
-       "time": "2026-12-29 11:00",
-       "version": "nlbe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
-      {
-       "time": "2026-12-29 14:00",
-       "version": "nlbe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
-      {
-       "time": "2026-12-30 10:30",
-       "version": "nlbe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
-      {
-       "time": "2026-12-30 13:15",
-       "version": "nlbe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
-      {
-       "time": "2026-12-31 11:00",
-       "version": "nlbe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
-      {
-       "time": "2026-12-31 13:45",
-       "version": "nlbe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
-      {
-       "time": "2027-01-01 13:15",
-       "version": "nlbe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
-      {
-       "time": "2027-01-02 10:30",
-       "version": "nlbe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
-      {
-       "time": "2027-01-02 13:15",
-       "version": "nlbe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
-      {
-       "time": "2027-01-03 10:30",
-       "version": "nlbe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
-      {
-       "time": "2027-01-03 13:15",
-       "version": "nlbe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      }
-     ],
-     "posterThumb": "data/posters/d8d60b70884b5113.jpg"
-    },
-    {
      "title": "AUWCH de film",
      "originalTitle": "AUWCH de film",
      "year": 2026,
@@ -2978,6 +2769,171 @@
      "posterThumb": "data/posters/a0878c2725a24005.jpg"
     },
     {
+     "title": "Missie Muizenjacht",
+     "originalTitle": "Panique à Noël",
+     "year": 2026,
+     "duration": 80,
+     "directors": [
+      "Henrik Martin Dahlsbakken"
+     ],
+     "genres": [
+      "Animation",
+      "Comédie",
+      "Famille"
+     ],
+     "releaseAt": "2026-12-16",
+     "url": "https://www.pathe.be/nl/films/missie-muizenjacht-57017",
+     "poster": "https://media.pathe.be/movie/alex/HO00003847/poster/md/2/movie&uuid=283E22B8-AFC7-4DC5-81D8-3E3C0D78FC9F",
+     "slug": "missie-muizenjacht-57017",
+     "isNew": false,
+     "isComingSoon": false,
+     "specialEvent": false,
+     "allDays": [
+      "2026-12-28",
+      "2026-12-29",
+      "2026-12-30",
+      "2026-12-31",
+      "2027-01-01",
+      "2027-01-02",
+      "2027-01-03"
+     ],
+     "showtimes": [
+      {
+       "time": "2026-12-28 14:00",
+       "version": "nlbe",
+       "tags": [
+        "DEFAULT",
+        "pmr",
+        "relaxseats"
+       ],
+       "status": "available",
+       "special": null
+      },
+      {
+       "time": "2026-12-29 11:00",
+       "version": "nlbe",
+       "tags": [
+        "DEFAULT",
+        "pmr",
+        "relaxseats"
+       ],
+       "status": "available",
+       "special": null
+      },
+      {
+       "time": "2026-12-29 14:00",
+       "version": "nlbe",
+       "tags": [
+        "DEFAULT",
+        "pmr",
+        "relaxseats"
+       ],
+       "status": "available",
+       "special": null
+      },
+      {
+       "time": "2026-12-30 10:30",
+       "version": "nlbe",
+       "tags": [
+        "DEFAULT",
+        "pmr",
+        "relaxseats"
+       ],
+       "status": "available",
+       "special": null
+      },
+      {
+       "time": "2026-12-30 13:15",
+       "version": "nlbe",
+       "tags": [
+        "DEFAULT",
+        "pmr",
+        "relaxseats"
+       ],
+       "status": "available",
+       "special": null
+      },
+      {
+       "time": "2026-12-31 11:00",
+       "version": "nlbe",
+       "tags": [
+        "DEFAULT",
+        "pmr",
+        "relaxseats"
+       ],
+       "status": "available",
+       "special": null
+      },
+      {
+       "time": "2026-12-31 13:45",
+       "version": "nlbe",
+       "tags": [
+        "DEFAULT",
+        "pmr",
+        "relaxseats"
+       ],
+       "status": "available",
+       "special": null
+      },
+      {
+       "time": "2027-01-01 13:15",
+       "version": "nlbe",
+       "tags": [
+        "DEFAULT",
+        "pmr",
+        "relaxseats"
+       ],
+       "status": "available",
+       "special": null
+      },
+      {
+       "time": "2027-01-02 10:30",
+       "version": "nlbe",
+       "tags": [
+        "DEFAULT",
+        "pmr",
+        "relaxseats"
+       ],
+       "status": "available",
+       "special": null
+      },
+      {
+       "time": "2027-01-02 13:15",
+       "version": "nlbe",
+       "tags": [
+        "DEFAULT",
+        "pmr",
+        "relaxseats"
+       ],
+       "status": "available",
+       "special": null
+      },
+      {
+       "time": "2027-01-03 10:30",
+       "version": "nlbe",
+       "tags": [
+        "DEFAULT",
+        "pmr",
+        "relaxseats"
+       ],
+       "status": "available",
+       "special": null
+      },
+      {
+       "time": "2027-01-03 13:15",
+       "version": "nlbe",
+       "tags": [
+        "DEFAULT",
+        "pmr",
+        "relaxseats"
+       ],
+       "status": "available",
+       "special": null
+      }
+     ],
+     "posterThumb": "data/posters/d8d60b70884b5113.jpg"
+    },
+    {
      "title": "Mini Movie Club: Dikkie Dik krijgt bezoek",
      "originalTitle": "Mini Movie Club: Dikkie Dik krijgt bezoek",
      "year": 2026,
@@ -2998,7 +2954,6 @@
      "isComingSoon": false,
      "specialEvent": false,
      "allDays": [
-      "2026-12-28",
       "2026-12-29",
       "2026-12-30",
       "2026-12-31",
@@ -3006,18 +2961,6 @@
       "2027-01-03"
      ],
      "showtimes": [
-      {
-       "time": "2026-12-28 10:45",
-       "version": "nlbe",
-       "tags": [
-        "ATMOS",
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
       {
        "time": "2026-12-29 10:45",
        "version": "nlbe",
@@ -3112,17 +3055,6 @@
       "2027-01-03"
      ],
      "showtimes": [
-      {
-       "time": "2026-12-28 10:30",
-       "version": "nlbe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
       {
        "time": "2026-12-28 13:30",
        "version": "nlbe",
@@ -3287,17 +3219,6 @@
       "2027-01-03"
      ],
      "showtimes": [
-      {
-       "time": "2026-12-28 11:00",
-       "version": "nlbe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
       {
        "time": "2026-12-28 14:00",
        "version": "nlbe",
@@ -5150,6 +5071,10 @@
  "letterboxd": {
   "user": "Nyrax",
   "watchlist": [
+   {
+    "slug": "the-count-of-monte-cristo-2002",
+    "name": "The Count of Monte Cristo (2002)"
+   },
    {
     "slug": "are-you-there-god-its-me-margaret",
     "name": "Are You There God? It's Me, Margaret. (2023)"
