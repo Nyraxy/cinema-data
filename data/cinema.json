@@ -1,9 +1,9 @@
 {
- "generatedAt": "2026-12-29T22:28:39.205Z",
+ "generatedAt": "2026-12-29T23:25:45.950Z",
  "status": {
   "cinemas": {
    "pathe-sint-niklaas": "fresh: 35 films",
-   "sphinx-gent": "fresh: 24 films",
+   "sphinx-gent": "fresh: 22 films",
    "studio-skoop-gent": "fresh: 20 films"
   },
   "watchlist": "letterboxd: 1351",
@@ -682,68 +682,6 @@
      "posterThumb": "data/posters/180e9944314a2ceb.jpg"
     },
     {
-     "title": "Siniclub: La Bola Negra",
-     "originalTitle": "Siniclub: La Bola Negra",
-     "year": 2027,
-     "duration": 155,
-     "directors": [
-      "Javier Ambrossi",
-      "Javier Calvo"
-     ],
-     "genres": [
-      "Drame",
-      "Historique"
-     ],
-     "releaseAt": "2027-01-06",
-     "url": "https://www.pathe.be/nl/films/siniclub-la-bola-negra-57157",
-     "poster": "https://media.pathe.be/movie/alex/HO00003862/poster/md/2/movie&uuid=C8934DDC-86A9-4401-8271-3CD040C3DC66",
-     "slug": "siniclub-la-bola-negra-57157",
-     "isNew": false,
-     "isComingSoon": true,
-     "specialEvent": false,
-     "allDays": [
-      "2027-01-07",
-      "2027-01-10",
-      "2027-01-12"
-     ],
-     "showtimes": [
-      {
-       "time": "2027-01-07 14:30",
-       "version": "vobe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
-      {
-       "time": "2027-01-10 11:00",
-       "version": "vobe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
-      {
-       "time": "2027-01-12 20:00",
-       "version": "vobe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      }
-     ],
-     "posterThumb": "data/posters/09eb5048045579eb.jpg"
-    },
-    {
      "title": "Werwulf",
      "originalTitle": "Werwulf : La Bête Maudite",
      "year": 2027,
@@ -833,6 +771,68 @@
      "posterThumb": "data/posters/9ee012b82604f017.jpg"
     },
     {
+     "title": "Siniclub: La Bola Negra",
+     "originalTitle": "Siniclub: La Bola Negra",
+     "year": 2027,
+     "duration": 155,
+     "directors": [
+      "Javier Ambrossi",
+      "Javier Calvo"
+     ],
+     "genres": [
+      "Drame",
+      "Historique"
+     ],
+     "releaseAt": "2027-01-06",
+     "url": "https://www.pathe.be/nl/films/siniclub-la-bola-negra-57157",
+     "poster": "https://media.pathe.be/movie/alex/HO00003862/poster/md/2/movie&uuid=C8934DDC-86A9-4401-8271-3CD040C3DC66",
+     "slug": "siniclub-la-bola-negra-57157",
+     "isNew": false,
+     "isComingSoon": true,
+     "specialEvent": false,
+     "allDays": [
+      "2027-01-07",
+      "2027-01-10",
+      "2027-01-12"
+     ],
+     "showtimes": [
+      {
+       "time": "2027-01-07 14:30",
+       "version": "vobe",
+       "tags": [
+        "DEFAULT",
+        "pmr",
+        "relaxseats"
+       ],
+       "status": "available",
+       "special": null
+      },
+      {
+       "time": "2027-01-10 11:00",
+       "version": "vobe",
+       "tags": [
+        "DEFAULT",
+        "pmr",
+        "relaxseats"
+       ],
+       "status": "available",
+       "special": null
+      },
+      {
+       "time": "2027-01-12 20:00",
+       "version": "vobe",
+       "tags": [
+        "DEFAULT",
+        "pmr",
+        "relaxseats"
+       ],
+       "status": "available",
+       "special": null
+      }
+     ],
+     "posterThumb": "data/posters/09eb5048045579eb.jpg"
+    },
+    {
      "title": "Violetta Villas",
      "originalTitle": "Violetta Villas",
      "year": 2027,
@@ -848,8 +848,8 @@
      "url": "https://www.pathe.be/nl/films/violetta-villas-57208",
      "poster": "https://media.pathe.be/movie/alex/HO00003876/poster/md/3/movie&uuid=C0EA4CE3-D938-42DE-BAA8-DF222775BC14",
      "slug": "violetta-villas-57208",
-     "isNew": false,
-     "isComingSoon": true,
+     "isNew": true,
+     "isComingSoon": false,
      "specialEvent": false,
      "allDays": [
       "2027-01-03",
@@ -898,8 +898,8 @@
      "url": "https://www.pathe.be/nl/films/the-greatest-showman-57089",
      "poster": null,
      "slug": "the-greatest-showman-57089",
-     "isNew": false,
-     "isComingSoon": true,
+     "isNew": true,
+     "isComingSoon": false,
      "specialEvent": false,
      "allDays": [
       "2027-01-01"
@@ -934,8 +934,8 @@
      "url": "https://www.pathe.be/nl/films/you-can-see-everything-56838",
      "poster": "https://media.pathe.be/movie/alex/HO00003807/poster/md/1/movie&uuid=7993C1DB-2EA8-4B56-AB26-87B00ECF4FFE",
      "slug": "you-can-see-everything-56838",
-     "isNew": false,
-     "isComingSoon": true,
+     "isNew": true,
+     "isComingSoon": false,
      "specialEvent": false,
      "allDays": [
       "2026-12-30",
@@ -1014,101 +1014,6 @@
      "posterThumb": "data/posters/7679f314fdf2ee55.jpg"
     },
     {
-     "title": "I Play Rocky",
-     "originalTitle": "I Play Rocky",
-     "year": 2026,
-     "duration": 128,
-     "directors": [
-      "Peter Farrelly"
-     ],
-     "genres": [
-      "Biopic",
-      "Drame"
-     ],
-     "releaseAt": "2026-12-23",
-     "url": "https://www.pathe.be/nl/films/i-play-rocky-56969",
-     "poster": "https://media.pathe.be/movie/alex/HO00003821/poster/md/1/movie&uuid=95BD485D-B960-4982-B0F4-09CE22F692A9",
-     "slug": "i-play-rocky-56969",
-     "isNew": true,
-     "isComingSoon": false,
-     "specialEvent": false,
-     "allDays": [
-      "2026-12-31",
-      "2027-01-02",
-      "2027-01-04",
-      "2027-01-05"
-     ],
-     "showtimes": [
-      {
-       "time": "2026-12-31 19:20",
-       "version": "vobe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
-      {
-       "time": "2027-01-02 21:00",
-       "version": "vobe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
-      {
-       "time": "2027-01-04 14:30",
-       "version": "vobe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
-      {
-       "time": "2027-01-04 20:15",
-       "version": "vobe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
-      {
-       "time": "2027-01-05 14:30",
-       "version": "vobe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
-      {
-       "time": "2027-01-05 17:30",
-       "version": "vobe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      }
-     ],
-     "posterThumb": "data/posters/4158f0e5059eb333.jpg"
-    },
-    {
      "title": "Jumanji : Open World",
      "originalTitle": "Jumanji : Bienvenue dans notre monde",
      "year": 2026,
@@ -1125,7 +1030,7 @@
      "url": "https://www.pathe.be/nl/films/jumanji-open-world-56998",
      "poster": "https://media.pathe.be/movie/alex/HO00003832/poster/md/1/movie&uuid=76CD0FD4-7F90-4DE0-B857-7F46A1D35B62",
      "slug": "jumanji-open-world-56998",
-     "isNew": true,
+     "isNew": false,
      "isComingSoon": false,
      "specialEvent": false,
      "allDays": [
@@ -1544,7 +1449,7 @@
      "url": "https://www.pathe.be/nl/films/the-angry-birds-movie-3-57166",
      "poster": "https://media.pathe.be/movie/alex/HO00003869/poster/md/2/movie&uuid=F7AD55CB-2BBD-4EDC-9B98-3D783805542D",
      "slug": "the-angry-birds-movie-3-57166",
-     "isNew": true,
+     "isNew": false,
      "isComingSoon": false,
      "specialEvent": false,
      "allDays": [
@@ -1713,36 +1618,34 @@
      "posterThumb": "data/posters/f0a5261b7ee2e031.jpg"
     },
     {
-     "title": "AUWCH de film",
-     "originalTitle": "AUWCH de film",
+     "title": "I Play Rocky",
+     "originalTitle": "I Play Rocky",
      "year": 2026,
-     "duration": 97,
+     "duration": 128,
      "directors": [
-      "Geoffrey Enthoven"
+      "Peter Farrelly"
      ],
      "genres": [
-      "Comédie"
+      "Biopic",
+      "Drame"
      ],
-     "releaseAt": "2026-12-16",
-     "url": "https://www.pathe.be/nl/films/auwch-de-film-57190",
-     "poster": "https://media.pathe.be/movie/alex/HO00003873/poster/md/4/movie&uuid=144E29D0-EF03-4272-864E-79718854D172",
-     "slug": "auwch-de-film-57190",
+     "releaseAt": "2026-12-23",
+     "url": "https://www.pathe.be/nl/films/i-play-rocky-56969",
+     "poster": "https://media.pathe.be/movie/alex/HO00003821/poster/md/1/movie&uuid=95BD485D-B960-4982-B0F4-09CE22F692A9",
+     "slug": "i-play-rocky-56969",
      "isNew": false,
      "isComingSoon": false,
      "specialEvent": false,
      "allDays": [
-      "2026-12-30",
       "2026-12-31",
-      "2027-01-01",
       "2027-01-02",
-      "2027-01-03",
       "2027-01-04",
       "2027-01-05"
      ],
      "showtimes": [
       {
-       "time": "2026-12-30 18:15",
-       "version": "nlbe",
+       "time": "2026-12-31 19:20",
+       "version": "vobe",
        "tags": [
         "DEFAULT",
         "pmr",
@@ -1752,74 +1655,8 @@
        "special": null
       },
       {
-       "time": "2026-12-31 17:10",
-       "version": "nlbe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
-      {
-       "time": "2026-12-31 19:00",
-       "version": "nlbe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
-      {
-       "time": "2027-01-01 18:00",
-       "version": "nlbe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
-      {
-       "time": "2027-01-01 19:30",
-       "version": "nlbe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
-      {
-       "time": "2027-01-02 18:15",
-       "version": "nlbe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
-      {
-       "time": "2027-01-03 18:15",
-       "version": "nlbe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
-      {
-       "time": "2027-01-03 19:30",
-       "version": "nlbe",
+       "time": "2027-01-02 21:00",
+       "version": "vobe",
        "tags": [
         "DEFAULT",
         "pmr",
@@ -1830,7 +1667,7 @@
       },
       {
        "time": "2027-01-04 14:30",
-       "version": "nlbe",
+       "version": "vobe",
        "tags": [
         "DEFAULT",
         "pmr",
@@ -1840,19 +1677,8 @@
        "special": null
       },
       {
-       "time": "2027-01-04 16:45",
-       "version": "nlbe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
-      {
-       "time": "2027-01-04 19:00",
-       "version": "nlbe",
+       "time": "2027-01-04 20:15",
+       "version": "vobe",
        "tags": [
         "DEFAULT",
         "pmr",
@@ -1863,7 +1689,7 @@
       },
       {
        "time": "2027-01-05 14:30",
-       "version": "nlbe",
+       "version": "vobe",
        "tags": [
         "DEFAULT",
         "pmr",
@@ -1873,19 +1699,8 @@
        "special": null
       },
       {
-       "time": "2027-01-05 16:45",
-       "version": "nlbe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
-      {
-       "time": "2027-01-05 19:00",
-       "version": "nlbe",
+       "time": "2027-01-05 17:30",
+       "version": "vobe",
        "tags": [
         "DEFAULT",
         "pmr",
@@ -1895,7 +1710,7 @@
        "special": null
       }
      ],
-     "posterThumb": "data/posters/a0878c2725a24005.jpg"
+     "posterThumb": "data/posters/4158f0e5059eb333.jpg"
     },
     {
      "title": "Avengers : Doomsday",
@@ -2779,37 +2594,37 @@
      "posterThumb": "data/posters/e44a476c762b0300.jpg"
     },
     {
-     "title": "Mini Movie Club: Dikkie Dik krijgt bezoek",
-     "originalTitle": "Mini Movie Club: Dikkie Dik krijgt bezoek",
+     "title": "AUWCH de film",
+     "originalTitle": "AUWCH de film",
      "year": 2026,
-     "duration": 60,
+     "duration": 97,
      "directors": [
-      "Joost van den Bosch",
-      "Erik Verkerk"
+      "Geoffrey Enthoven"
      ],
      "genres": [
-      "Animation",
-      "Famille"
+      "Comédie"
      ],
      "releaseAt": "2026-12-16",
-     "url": "https://www.pathe.be/nl/films/mini-movie-club-dikkie-dik-krijgt-bezoek-57003",
-     "poster": "https://media.pathe.be/movie/alex/HO00003837/poster/md/1/movie&uuid=29E69CD9-461E-4032-AC93-B336FA915207",
-     "slug": "mini-movie-club-dikkie-dik-krijgt-bezoek-57003",
+     "url": "https://www.pathe.be/nl/films/auwch-de-film-57190",
+     "poster": "https://media.pathe.be/movie/alex/HO00003873/poster/md/4/movie&uuid=144E29D0-EF03-4272-864E-79718854D172",
+     "slug": "auwch-de-film-57190",
      "isNew": false,
      "isComingSoon": false,
      "specialEvent": false,
      "allDays": [
       "2026-12-30",
       "2026-12-31",
+      "2027-01-01",
       "2027-01-02",
-      "2027-01-03"
+      "2027-01-03",
+      "2027-01-04",
+      "2027-01-05"
      ],
      "showtimes": [
       {
-       "time": "2026-12-30 10:45",
+       "time": "2026-12-30 18:15",
        "version": "nlbe",
        "tags": [
-        "ATMOS",
         "DEFAULT",
         "pmr",
         "relaxseats"
@@ -2818,10 +2633,9 @@
        "special": null
       },
       {
-       "time": "2026-12-31 10:45",
+       "time": "2026-12-31 17:10",
        "version": "nlbe",
        "tags": [
-        "ATMOS",
         "DEFAULT",
         "pmr",
         "relaxseats"
@@ -2830,10 +2644,9 @@
        "special": null
       },
       {
-       "time": "2027-01-02 10:45",
+       "time": "2026-12-31 19:00",
        "version": "nlbe",
        "tags": [
-        "ATMOS",
         "DEFAULT",
         "pmr",
         "relaxseats"
@@ -2842,10 +2655,119 @@
        "special": null
       },
       {
-       "time": "2027-01-03 10:45",
+       "time": "2027-01-01 18:00",
        "version": "nlbe",
        "tags": [
-        "ATMOS",
+        "DEFAULT",
+        "pmr",
+        "relaxseats"
+       ],
+       "status": "available",
+       "special": null
+      },
+      {
+       "time": "2027-01-01 19:30",
+       "version": "nlbe",
+       "tags": [
+        "DEFAULT",
+        "pmr",
+        "relaxseats"
+       ],
+       "status": "available",
+       "special": null
+      },
+      {
+       "time": "2027-01-02 18:15",
+       "version": "nlbe",
+       "tags": [
+        "DEFAULT",
+        "pmr",
+        "relaxseats"
+       ],
+       "status": "available",
+       "special": null
+      },
+      {
+       "time": "2027-01-03 18:15",
+       "version": "nlbe",
+       "tags": [
+        "DEFAULT",
+        "pmr",
+        "relaxseats"
+       ],
+       "status": "available",
+       "special": null
+      },
+      {
+       "time": "2027-01-03 19:30",
+       "version": "nlbe",
+       "tags": [
+        "DEFAULT",
+        "pmr",
+        "relaxseats"
+       ],
+       "status": "available",
+       "special": null
+      },
+      {
+       "time": "2027-01-04 14:30",
+       "version": "nlbe",
+       "tags": [
+        "DEFAULT",
+        "pmr",
+        "relaxseats"
+       ],
+       "status": "available",
+       "special": null
+      },
+      {
+       "time": "2027-01-04 16:45",
+       "version": "nlbe",
+       "tags": [
+        "DEFAULT",
+        "pmr",
+        "relaxseats"
+       ],
+       "status": "available",
+       "special": null
+      },
+      {
+       "time": "2027-01-04 19:00",
+       "version": "nlbe",
+       "tags": [
+        "DEFAULT",
+        "pmr",
+        "relaxseats"
+       ],
+       "status": "available",
+       "special": null
+      },
+      {
+       "time": "2027-01-05 14:30",
+       "version": "nlbe",
+       "tags": [
+        "DEFAULT",
+        "pmr",
+        "relaxseats"
+       ],
+       "status": "available",
+       "special": null
+      },
+      {
+       "time": "2027-01-05 16:45",
+       "version": "nlbe",
+       "tags": [
+        "DEFAULT",
+        "pmr",
+        "relaxseats"
+       ],
+       "status": "available",
+       "special": null
+      },
+      {
+       "time": "2027-01-05 19:00",
+       "version": "nlbe",
+       "tags": [
         "DEFAULT",
         "pmr",
         "relaxseats"
@@ -2854,7 +2776,7 @@
        "special": null
       }
      ],
-     "posterThumb": "data/posters/ce4ee7392d5670db.jpg"
+     "posterThumb": "data/posters/a0878c2725a24005.jpg"
     },
     {
      "title": "Missie Muizenjacht",
@@ -2985,6 +2907,84 @@
       }
      ],
      "posterThumb": "data/posters/d8d60b70884b5113.jpg"
+    },
+    {
+     "title": "Mini Movie Club: Dikkie Dik krijgt bezoek",
+     "originalTitle": "Mini Movie Club: Dikkie Dik krijgt bezoek",
+     "year": 2026,
+     "duration": 60,
+     "directors": [
+      "Joost van den Bosch",
+      "Erik Verkerk"
+     ],
+     "genres": [
+      "Animation",
+      "Famille"
+     ],
+     "releaseAt": "2026-12-16",
+     "url": "https://www.pathe.be/nl/films/mini-movie-club-dikkie-dik-krijgt-bezoek-57003",
+     "poster": "https://media.pathe.be/movie/alex/HO00003837/poster/md/1/movie&uuid=29E69CD9-461E-4032-AC93-B336FA915207",
+     "slug": "mini-movie-club-dikkie-dik-krijgt-bezoek-57003",
+     "isNew": false,
+     "isComingSoon": false,
+     "specialEvent": false,
+     "allDays": [
+      "2026-12-30",
+      "2026-12-31",
+      "2027-01-02",
+      "2027-01-03"
+     ],
+     "showtimes": [
+      {
+       "time": "2026-12-30 10:45",
+       "version": "nlbe",
+       "tags": [
+        "ATMOS",
+        "DEFAULT",
+        "pmr",
+        "relaxseats"
+       ],
+       "status": "available",
+       "special": null
+      },
+      {
+       "time": "2026-12-31 10:45",
+       "version": "nlbe",
+       "tags": [
+        "ATMOS",
+        "DEFAULT",
+        "pmr",
+        "relaxseats"
+       ],
+       "status": "available",
+       "special": null
+      },
+      {
+       "time": "2027-01-02 10:45",
+       "version": "nlbe",
+       "tags": [
+        "ATMOS",
+        "DEFAULT",
+        "pmr",
+        "relaxseats"
+       ],
+       "status": "available",
+       "special": null
+      },
+      {
+       "time": "2027-01-03 10:45",
+       "version": "nlbe",
+       "tags": [
+        "ATMOS",
+        "DEFAULT",
+        "pmr",
+        "relaxseats"
+       ],
+       "status": "available",
+       "special": null
+      }
+     ],
+     "posterThumb": "data/posters/ce4ee7392d5670db.jpg"
     },
     {
      "title": "De Kat met de Hoed",
@@ -3902,12 +3902,6 @@
      "cinebelUrl": "https://cinebel.dhnet.be/film/1027637/Hexed",
      "showtimes": [
       {
-       "time": "2026-12-29 17:30",
-       "version": "VO",
-       "subtitles": "S.t. fr/nl",
-       "special": null
-      },
-      {
        "time": "2026-12-30 17:30",
        "version": "VO",
        "subtitles": "S.t. fr/nl",
@@ -3953,12 +3947,6 @@
      "url": "https://cinebel.dhnet.be/film/1027316/Changer%20l'eau%20des%20fleurs",
      "cinebelUrl": "https://cinebel.dhnet.be/film/1027316/Changer%20l'eau%20des%20fleurs",
      "showtimes": [
-      {
-       "time": "2026-12-29 20:30",
-       "version": "VO",
-       "subtitles": "S.t. nl",
-       "special": null
-      },
       {
        "time": "2026-12-30 17:15",
        "version": "VO",
@@ -4018,12 +4006,6 @@
      "cinebelUrl": "https://cinebel.dhnet.be/film/1028017/Club%20Kid",
      "showtimes": [
       {
-       "time": "2026-12-29 14:30",
-       "version": "VO",
-       "subtitles": "S.t. fr/nl",
-       "special": null
-      },
-      {
        "time": "2027-01-03 20:30",
        "version": "VO",
        "subtitles": "S.t. fr/nl",
@@ -4057,12 +4039,6 @@
      "url": "https://cinebel.dhnet.be/film/1027586/Coward",
      "cinebelUrl": "https://cinebel.dhnet.be/film/1027586/Coward",
      "showtimes": [
-      {
-       "time": "2026-12-29 14:30",
-       "version": "VO",
-       "subtitles": "S.t. fr/nl",
-       "special": null
-      },
       {
        "time": "2026-12-30 14:30",
        "version": "VO",
@@ -4110,12 +4086,6 @@
      "cinebelUrl": "https://cinebel.dhnet.be/film/1028247/Dikkie%20Dik%20krijgt%20bezoek",
      "showtimes": [
       {
-       "time": "2026-12-29 14:30",
-       "version": "VO",
-       "subtitles": null,
-       "special": null
-      },
-      {
        "time": "2026-12-31 11:00",
        "version": "VO",
        "subtitles": null,
@@ -4155,12 +4125,6 @@
      "url": "https://cinebel.dhnet.be/film/1027503/Dune:%20Part%20Three",
      "cinebelUrl": "https://cinebel.dhnet.be/film/1027503/Dune:%20Part%20Three",
      "showtimes": [
-      {
-       "time": "2026-12-29 20:15",
-       "version": "VO",
-       "subtitles": "S.t. fr/nl",
-       "special": null
-      },
       {
        "time": "2026-12-30 17:15",
        "version": "VO",
@@ -4208,12 +4172,6 @@
      "cinebelUrl": "https://cinebel.dhnet.be/film/1028028/Everybody%20Digs%20Bill%20Evans",
      "showtimes": [
       {
-       "time": "2026-12-29 17:30",
-       "version": "VO",
-       "subtitles": "S.t. fr/nl",
-       "special": null
-      },
-      {
        "time": "2027-01-03 20:30",
        "version": "VO",
        "subtitles": "S.t. fr/nl",
@@ -4247,12 +4205,6 @@
      "url": "https://cinebel.dhnet.be/film/1027746/Fjord",
      "cinebelUrl": "https://cinebel.dhnet.be/film/1027746/Fjord",
      "showtimes": [
-      {
-       "time": "2026-12-29 17:15",
-       "version": "VO",
-       "subtitles": "S.t. fr/nl",
-       "special": null
-      },
       {
        "time": "2026-12-30 11:00",
        "version": "VO",
@@ -4312,12 +4264,6 @@
      "cinebelUrl": "https://cinebel.dhnet.be/film/1027719/The%20Invite",
      "showtimes": [
       {
-       "time": "2026-12-29 17:30",
-       "version": "VO",
-       "subtitles": "S.t. fr/nl",
-       "special": null
-      },
-      {
        "time": "2026-12-30 14:30",
        "version": "VO",
        "subtitles": "S.t. fr/nl",
@@ -4351,12 +4297,6 @@
      "url": "https://cinebel.dhnet.be/film/1027755/La%20bola%20negra",
      "cinebelUrl": "https://cinebel.dhnet.be/film/1027755/La%20bola%20negra",
      "showtimes": [
-      {
-       "time": "2026-12-29 17:00",
-       "version": "VO",
-       "subtitles": "S.t. fr/nl",
-       "special": null
-      },
       {
        "time": "2026-12-30 17:00",
        "version": "VO",
@@ -4446,12 +4386,6 @@
      "cinebelUrl": "https://cinebel.dhnet.be/film/1027753/La%20Gradiva",
      "showtimes": [
       {
-       "time": "2026-12-29 11:00",
-       "version": "VO",
-       "subtitles": "S.t. nl",
-       "special": null
-      },
-      {
        "time": "2027-01-01 17:15",
        "version": "VO",
        "subtitles": "S.t. nl",
@@ -4479,28 +4413,6 @@
      "posterThumb": "data/posters/d2ba505675dcd990.jpg"
     },
     {
-     "title": "Le Chat chapeauté",
-     "originalTitle": "The Cat in the Hat",
-     "year": 2026,
-     "duration": 114,
-     "directors": [
-      "Alessandro Carloni"
-     ],
-     "poster": "https://static.cinebel.be/img/movie/poster/small/1026656_fr_le_chat_chapeaute_1781017407804.jpg",
-     "cinebelId": 1026656,
-     "url": "https://cinebel.dhnet.be/film/1026656/The%20Cat%20in%20the%20Hat",
-     "cinebelUrl": "https://cinebel.dhnet.be/film/1026656/The%20Cat%20in%20the%20Hat",
-     "showtimes": [
-      {
-       "time": "2026-12-29 14:30",
-       "version": "NV",
-       "subtitles": null,
-       "special": null
-      }
-     ],
-     "posterThumb": "data/posters/66648ff2c2ad7f9e.jpg"
-    },
-    {
      "title": "Le Fabuleux Destin d'Amélie Poulain",
      "originalTitle": null,
      "year": 2001,
@@ -4513,12 +4425,6 @@
      "url": "https://cinebel.dhnet.be/film/4851/Le%20Fabuleux%20Destin%20d'Am%C3%A9lie%20Poulain",
      "cinebelUrl": "https://cinebel.dhnet.be/film/4851/Le%20Fabuleux%20Destin%20d'Am%C3%A9lie%20Poulain",
      "showtimes": [
-      {
-       "time": "2026-12-29 11:00",
-       "version": "VO",
-       "subtitles": "S.t. nl",
-       "special": null
-      },
       {
        "time": "2027-01-01 17:30",
        "version": "VO",
@@ -4553,18 +4459,6 @@
      "url": "https://cinebel.dhnet.be/film/1027756/Le%20Faux%20Soir",
      "cinebelUrl": "https://cinebel.dhnet.be/film/1027756/Le%20Faux%20Soir",
      "showtimes": [
-      {
-       "time": "2026-12-29 11:00",
-       "version": "VO",
-       "subtitles": "S.t. nl",
-       "special": null
-      },
-      {
-       "time": "2026-12-29 20:30",
-       "version": "VO",
-       "subtitles": "S.t. nl",
-       "special": null
-      },
       {
        "time": "2026-12-30 17:15",
        "version": "VO",
@@ -4664,12 +4558,6 @@
      "cinebelUrl": "https://cinebel.dhnet.be/film/1027892/Mouse",
      "showtimes": [
       {
-       "time": "2026-12-29 20:30",
-       "version": "VO",
-       "subtitles": "S.t. fr/nl",
-       "special": null
-      },
-      {
        "time": "2026-12-31 11:00",
        "version": "VO",
        "subtitles": "S.t. fr/nl",
@@ -4707,12 +4595,6 @@
      "url": "https://cinebel.dhnet.be/film/1028225/Nijntje%20en%20vriendjes:%20winterpret",
      "cinebelUrl": "https://cinebel.dhnet.be/film/1028225/Nijntje%20en%20vriendjes:%20winterpret",
      "showtimes": [
-      {
-       "time": "2026-12-29 11:00",
-       "version": "VO",
-       "subtitles": null,
-       "special": null
-      },
       {
        "time": "2026-12-30 14:30",
        "version": "VO",
@@ -4767,28 +4649,6 @@
       }
      ],
      "posterThumb": "data/posters/ba1d81c60a0a8985.jpg"
-    },
-    {
-     "title": "Paper Tiger",
-     "originalTitle": null,
-     "year": 2026,
-     "duration": 115,
-     "directors": [
-      "James Gray"
-     ],
-     "poster": "https://static.cinebel.be/img/movie/poster/small/1027851_fr__1791987748826.jpg",
-     "cinebelId": 1027851,
-     "url": "https://cinebel.dhnet.be/film/1027851/Paper%20Tiger",
-     "cinebelUrl": "https://cinebel.dhnet.be/film/1027851/Paper%20Tiger",
-     "showtimes": [
-      {
-       "time": "2026-12-29 14:30",
-       "version": "VO",
-       "subtitles": "S.t. fr/nl",
-       "special": null
-      }
-     ],
-     "posterThumb": "data/posters/e1a5afe62798b725.jpg"
     },
     {
      "title": "Soudain",
@@ -4895,12 +4755,6 @@
      "url": "https://cinebel.dhnet.be/film/1027831/Wildwood",
      "cinebelUrl": "https://cinebel.dhnet.be/film/1027831/Wildwood",
      "showtimes": [
-      {
-       "time": "2026-12-29 20:30",
-       "version": "VO",
-       "subtitles": "S.t. fr/nl",
-       "special": null
-      },
       {
        "time": "2026-12-30 14:30",
        "version": "VO",
@@ -5115,18 +4969,6 @@
      "cinebelUrl": "https://cinebel.dhnet.be/film/1027316/Changer%20l'eau%20des%20fleurs",
      "showtimes": [
       {
-       "time": "2026-12-29 11:00",
-       "version": "VO",
-       "subtitles": "S.t. nl",
-       "special": null
-      },
-      {
-       "time": "2026-12-29 17:00",
-       "version": "VO",
-       "subtitles": "S.t. nl",
-       "special": null
-      },
-      {
        "time": "2026-12-30 11:00",
        "version": "VO",
        "subtitles": "S.t. nl",
@@ -5225,12 +5067,6 @@
      "cinebelUrl": "https://cinebel.dhnet.be/film/1027586/Coward",
      "showtimes": [
       {
-       "time": "2026-12-29 20:15",
-       "version": "VO",
-       "subtitles": "S.t. nl",
-       "special": null
-      },
-      {
        "time": "2026-12-30 17:00",
        "version": "VO",
        "subtitles": "S.t. nl",
@@ -5289,12 +5125,6 @@
      "cinebelUrl": "https://cinebel.dhnet.be/film/1028247/Dikkie%20Dik%20krijgt%20bezoek",
      "showtimes": [
       {
-       "time": "2026-12-29 11:00",
-       "version": "VO",
-       "subtitles": null,
-       "special": null
-      },
-      {
        "time": "2026-12-30 11:00",
        "version": "VO",
        "subtitles": null,
@@ -5322,18 +5152,6 @@
      "url": "https://cinebel.dhnet.be/film/1027503/Dune:%20Part%20Three",
      "cinebelUrl": "https://cinebel.dhnet.be/film/1027503/Dune:%20Part%20Three",
      "showtimes": [
-      {
-       "time": "2026-12-29 14:00",
-       "version": "VO",
-       "subtitles": "S.t. fr/nl",
-       "special": null
-      },
-      {
-       "time": "2026-12-29 19:45",
-       "version": "VO",
-       "subtitles": "S.t. fr/nl",
-       "special": null
-      },
       {
        "time": "2026-12-30 13:45",
        "version": "VO",
@@ -5404,18 +5222,6 @@
      "url": "https://cinebel.dhnet.be/film/1027746/Fjord",
      "cinebelUrl": "https://cinebel.dhnet.be/film/1027746/Fjord",
      "showtimes": [
-      {
-       "time": "2026-12-29 11:00",
-       "version": "VO",
-       "subtitles": "S.t. fr/nl",
-       "special": null
-      },
-      {
-       "time": "2026-12-29 16:45",
-       "version": "VO",
-       "subtitles": "S.t. fr/nl",
-       "special": null
-      },
       {
        "time": "2026-12-30 19:30",
        "version": "VO",
@@ -5549,18 +5355,6 @@
      "cinebelUrl": "https://cinebel.dhnet.be/film/1027755/La%20bola%20negra",
      "showtimes": [
       {
-       "time": "2026-12-29 14:00",
-       "version": "VO",
-       "subtitles": "S.t. fr/nl",
-       "special": null
-      },
-      {
-       "time": "2026-12-29 20:00",
-       "version": "VO",
-       "subtitles": "S.t. fr/nl",
-       "special": null
-      },
-      {
        "time": "2026-12-30 13:45",
        "version": "VO",
        "subtitles": "S.t. fr/nl",
@@ -5673,12 +5467,6 @@
      "cinebelUrl": "https://cinebel.dhnet.be/film/1027753/La%20Gradiva",
      "showtimes": [
       {
-       "time": "2026-12-29 17:00",
-       "version": "VO",
-       "subtitles": "S.t. nl",
-       "special": null
-      },
-      {
        "time": "2027-01-04 17:00",
        "version": "VO",
        "subtitles": "S.t. nl",
@@ -5700,18 +5488,6 @@
      "url": "https://cinebel.dhnet.be/film/1027756/Le%20Faux%20Soir",
      "cinebelUrl": "https://cinebel.dhnet.be/film/1027756/Le%20Faux%20Soir",
      "showtimes": [
-      {
-       "time": "2026-12-29 11:00",
-       "version": "VO",
-       "subtitles": "S.t. nl",
-       "special": null
-      },
-      {
-       "time": "2026-12-29 17:15",
-       "version": "VO",
-       "subtitles": "S.t. nl",
-       "special": null
-      },
       {
        "time": "2026-12-30 14:00",
        "version": "VO",
@@ -5829,12 +5605,6 @@
      "cinebelUrl": "https://cinebel.dhnet.be/film/1027914/Minotaur",
      "showtimes": [
       {
-       "time": "2026-12-29 20:00",
-       "version": "VO",
-       "subtitles": "S.t. fr/nl",
-       "special": null
-      },
-      {
        "time": "2026-12-30 16:45",
        "version": "VO",
        "subtitles": "S.t. fr/nl",
@@ -5885,12 +5655,6 @@
      "cinebelUrl": "https://cinebel.dhnet.be/film/1028225/Nijntje%20en%20vriendjes:%20winterpret",
      "showtimes": [
       {
-       "time": "2026-12-29 14:30",
-       "version": "VO",
-       "subtitles": null,
-       "special": null
-      },
-      {
        "time": "2026-12-30 11:00",
        "version": "VO",
        "subtitles": null,
@@ -5924,12 +5688,6 @@
      "url": "https://cinebel.dhnet.be/film/1027595/All%20of%20a%20Sudden",
      "cinebelUrl": "https://cinebel.dhnet.be/film/1027595/All%20of%20a%20Sudden",
      "showtimes": [
-      {
-       "time": "2026-12-29 13:45",
-       "version": "VO",
-       "subtitles": "S.t. fr/nl",
-       "special": null
-      },
       {
        "time": "2027-01-01 16:30",
        "version": "VO",
@@ -5986,12 +5744,6 @@
      "url": "https://cinebel.dhnet.be/film/1027608/Wild%20Horse%20Nine",
      "cinebelUrl": "https://cinebel.dhnet.be/film/1027608/Wild%20Horse%20Nine",
      "showtimes": [
-      {
-       "time": "2026-12-29 17:30",
-       "version": "VO",
-       "subtitles": "S.t. fr/nl",
-       "special": null
-      },
       {
        "time": "2026-12-30 17:15",
        "version": "VO",
@@ -6050,24 +5802,6 @@
      "url": "https://cinebel.dhnet.be/film/1027831/Wildwood",
      "cinebelUrl": "https://cinebel.dhnet.be/film/1027831/Wildwood",
      "showtimes": [
-      {
-       "time": "2026-12-29 11:00",
-       "version": "VO",
-       "subtitles": "S.t. fr/nl",
-       "special": null
-      },
-      {
-       "time": "2026-12-29 14:15",
-       "version": "VO",
-       "subtitles": "S.t. fr/nl",
-       "special": null
-      },
-      {
-       "time": "2026-12-29 20:00",
-       "version": "VO",
-       "subtitles": "S.t. fr/nl",
-       "special": null
-      },
       {
        "time": "2026-12-30 11:00",
        "version": "VO",
