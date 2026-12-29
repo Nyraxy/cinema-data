@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-29T06:49:35.245Z",
+ "generatedAt": "2026-12-29T17:08:23.239Z",
  "status": {
   "cinemas": {
-   "pathe-sint-niklaas": "fresh: 34 films",
+   "pathe-sint-niklaas": "fresh: 35 films",
    "sphinx-gent": "fresh: 24 films",
    "studio-skoop-gent": "fresh: 20 films"
   },
@@ -409,6 +409,44 @@
       }
      ],
      "posterThumb": "data/posters/2d26c534ed111c4e.jpg"
+    },
+    {
+     "title": "Marathon : The Conjuring",
+     "originalTitle": "Marathon : Conjuring",
+     "year": 2027,
+     "duration": 643,
+     "directors": [
+      "James Wan",
+      "Michael Chaves"
+     ],
+     "genres": [
+      "Epouvante-Horreur",
+      "Thriller"
+     ],
+     "releaseAt": "2027-01-16",
+     "url": "https://www.pathe.be/nl/films/marathon-the-conjuring-15889",
+     "poster": "https://media.pathe.be/movie/alex/HO00000943/poster/md/15/movie&uuid=EC923B2C-9B01-45BE-A2FB-E8982774DB28",
+     "slug": "marathon-the-conjuring-15889",
+     "isNew": false,
+     "isComingSoon": true,
+     "specialEvent": false,
+     "allDays": [
+      "2027-01-16"
+     ],
+     "showtimes": [
+      {
+       "time": "2027-01-16 14:00",
+       "version": "vobe",
+       "tags": [
+        "DEFAULT",
+        "pmr",
+        "relaxseats"
+       ],
+       "status": "available",
+       "special": null
+      }
+     ],
+     "posterThumb": "data/posters/a9bdc8b35cb62d07.jpg"
     },
     {
      "title": "Avant-première: Jonah Was Here",
@@ -1007,40 +1045,6 @@
      ],
      "showtimes": [
       {
-       "time": "2026-12-29 10:30",
-       "version": "nlbe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
-      {
-       "time": "2026-12-29 13:45",
-       "version": "nlbe",
-       "tags": [
-        "3d",
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
-      {
-       "time": "2026-12-29 16:30",
-       "version": "nlbe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
-      {
        "time": "2026-12-29 17:50",
        "version": "vobe",
        "tags": [
@@ -1317,6 +1321,17 @@
        "special": null
       },
       {
+       "time": "2027-01-02 22:00",
+       "version": "vobe",
+       "tags": [
+        "DEFAULT",
+        "pmr",
+        "relaxseats"
+       ],
+       "status": "available",
+       "special": null
+      },
+      {
        "time": "2027-01-03 10:30",
        "version": "nlbe",
        "tags": [
@@ -1452,6 +1467,113 @@
      "posterThumb": "data/posters/be879986afe95027.jpg"
     },
     {
+     "title": "I Play Rocky",
+     "originalTitle": "I Play Rocky",
+     "year": 2026,
+     "duration": 128,
+     "directors": [
+      "Peter Farrelly"
+     ],
+     "genres": [
+      "Biopic",
+      "Drame"
+     ],
+     "releaseAt": "2026-12-23",
+     "url": "https://www.pathe.be/nl/films/i-play-rocky-56969",
+     "poster": "https://media.pathe.be/movie/alex/HO00003821/poster/md/1/movie&uuid=95BD485D-B960-4982-B0F4-09CE22F692A9",
+     "slug": "i-play-rocky-56969",
+     "isNew": true,
+     "isComingSoon": false,
+     "specialEvent": false,
+     "allDays": [
+      "2026-12-29",
+      "2026-12-31",
+      "2027-01-02",
+      "2027-01-04",
+      "2027-01-05"
+     ],
+     "showtimes": [
+      {
+       "time": "2026-12-29 19:15",
+       "version": "vobe",
+       "tags": [
+        "DEFAULT",
+        "pmr",
+        "relaxseats"
+       ],
+       "status": "available",
+       "special": null
+      },
+      {
+       "time": "2026-12-31 19:20",
+       "version": "vobe",
+       "tags": [
+        "DEFAULT",
+        "pmr",
+        "relaxseats"
+       ],
+       "status": "available",
+       "special": null
+      },
+      {
+       "time": "2027-01-02 21:00",
+       "version": "vobe",
+       "tags": [
+        "DEFAULT",
+        "pmr",
+        "relaxseats"
+       ],
+       "status": "available",
+       "special": null
+      },
+      {
+       "time": "2027-01-04 14:30",
+       "version": "vobe",
+       "tags": [
+        "DEFAULT",
+        "pmr",
+        "relaxseats"
+       ],
+       "status": "available",
+       "special": null
+      },
+      {
+       "time": "2027-01-04 20:15",
+       "version": "vobe",
+       "tags": [
+        "DEFAULT",
+        "pmr",
+        "relaxseats"
+       ],
+       "status": "available",
+       "special": null
+      },
+      {
+       "time": "2027-01-05 14:30",
+       "version": "vobe",
+       "tags": [
+        "DEFAULT",
+        "pmr",
+        "relaxseats"
+       ],
+       "status": "available",
+       "special": null
+      },
+      {
+       "time": "2027-01-05 17:30",
+       "version": "vobe",
+       "tags": [
+        "DEFAULT",
+        "pmr",
+        "relaxseats"
+       ],
+       "status": "available",
+       "special": null
+      }
+     ],
+     "posterThumb": "data/posters/4158f0e5059eb333.jpg"
+    },
+    {
      "title": "The Angry Birds Movie 3",
      "originalTitle": "Angry Birds : La grande envolée",
      "year": 2026,
@@ -1472,7 +1594,6 @@
      "isComingSoon": false,
      "specialEvent": false,
      "allDays": [
-      "2026-12-29",
       "2026-12-30",
       "2026-12-31",
       "2027-01-01",
@@ -1480,39 +1601,6 @@
       "2027-01-03"
      ],
      "showtimes": [
-      {
-       "time": "2026-12-29 10:30",
-       "version": "nlbe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
-      {
-       "time": "2026-12-29 13:15",
-       "version": "nlbe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
-      {
-       "time": "2026-12-29 15:30",
-       "version": "nlbe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
       {
        "time": "2026-12-30 10:30",
        "version": "nlbe",
@@ -1671,113 +1759,6 @@
      "posterThumb": "data/posters/f0a5261b7ee2e031.jpg"
     },
     {
-     "title": "I Play Rocky",
-     "originalTitle": "I Play Rocky",
-     "year": 2026,
-     "duration": 128,
-     "directors": [
-      "Peter Farrelly"
-     ],
-     "genres": [
-      "Biopic",
-      "Drame"
-     ],
-     "releaseAt": "2026-12-23",
-     "url": "https://www.pathe.be/nl/films/i-play-rocky-56969",
-     "poster": "https://media.pathe.be/movie/alex/HO00003821/poster/md/1/movie&uuid=95BD485D-B960-4982-B0F4-09CE22F692A9",
-     "slug": "i-play-rocky-56969",
-     "isNew": true,
-     "isComingSoon": false,
-     "specialEvent": false,
-     "allDays": [
-      "2026-12-29",
-      "2026-12-31",
-      "2027-01-02",
-      "2027-01-04",
-      "2027-01-05"
-     ],
-     "showtimes": [
-      {
-       "time": "2026-12-29 19:15",
-       "version": "vobe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
-      {
-       "time": "2026-12-31 19:20",
-       "version": "vobe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
-      {
-       "time": "2027-01-02 21:00",
-       "version": "vobe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
-      {
-       "time": "2027-01-04 14:30",
-       "version": "vobe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
-      {
-       "time": "2027-01-04 20:15",
-       "version": "vobe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
-      {
-       "time": "2027-01-05 14:30",
-       "version": "vobe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
-      {
-       "time": "2027-01-05 17:30",
-       "version": "vobe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      }
-     ],
-     "posterThumb": "data/posters/4158f0e5059eb333.jpg"
-    },
-    {
      "title": "Avengers : Doomsday",
      "originalTitle": "Avengers : Doomsday",
      "year": 2026,
@@ -1808,75 +1789,6 @@
       "2027-01-05"
      ],
      "showtimes": [
-      {
-       "time": "2026-12-29 10:30",
-       "version": "vobe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
-      {
-       "time": "2026-12-29 13:30",
-       "version": "vobe",
-       "tags": [
-        "ATMOS",
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
-      {
-       "time": "2026-12-29 14:15",
-       "version": "vobe",
-       "tags": [
-        "3d",
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
-      {
-       "time": "2026-12-29 16:15",
-       "version": "vobe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
-      {
-       "time": "2026-12-29 16:45",
-       "version": "vobe",
-       "tags": [
-        "ATMOS",
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
-      {
-       "time": "2026-12-29 17:30",
-       "version": "vobe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
       {
        "time": "2026-12-29 18:45",
        "version": "vobe",
@@ -1913,17 +1825,6 @@
       },
       {
        "time": "2026-12-29 21:45",
-       "version": "vobe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
-      {
-       "time": "2026-12-29 22:00",
        "version": "vobe",
        "tags": [
         "DEFAULT",
@@ -2574,17 +2475,6 @@
      ],
      "showtimes": [
       {
-       "time": "2026-12-29 16:00",
-       "version": "vobe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
-      {
        "time": "2026-12-29 20:30",
        "version": "vobe",
        "tags": [
@@ -2717,17 +2607,6 @@
        "special": null
       },
       {
-       "time": "2027-01-02 22:00",
-       "version": "vobe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
-      {
        "time": "2027-01-03 16:15",
        "version": "vobe",
        "tags": [
@@ -2828,159 +2707,6 @@
       }
      ],
      "posterThumb": "data/posters/e44a476c762b0300.jpg"
-    },
-    {
-     "title": "Missie Muizenjacht",
-     "originalTitle": "Panique à Noël",
-     "year": 2026,
-     "duration": 80,
-     "directors": [
-      "Henrik Martin Dahlsbakken"
-     ],
-     "genres": [
-      "Animation",
-      "Comédie",
-      "Famille"
-     ],
-     "releaseAt": "2026-12-16",
-     "url": "https://www.pathe.be/nl/films/missie-muizenjacht-57017",
-     "poster": "https://media.pathe.be/movie/alex/HO00003847/poster/md/2/movie&uuid=283E22B8-AFC7-4DC5-81D8-3E3C0D78FC9F",
-     "slug": "missie-muizenjacht-57017",
-     "isNew": false,
-     "isComingSoon": false,
-     "specialEvent": false,
-     "allDays": [
-      "2026-12-29",
-      "2026-12-30",
-      "2026-12-31",
-      "2027-01-01",
-      "2027-01-02",
-      "2027-01-03"
-     ],
-     "showtimes": [
-      {
-       "time": "2026-12-29 11:00",
-       "version": "nlbe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
-      {
-       "time": "2026-12-29 14:00",
-       "version": "nlbe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
-      {
-       "time": "2026-12-30 10:30",
-       "version": "nlbe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
-      {
-       "time": "2026-12-30 13:15",
-       "version": "nlbe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
-      {
-       "time": "2026-12-31 11:00",
-       "version": "nlbe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
-      {
-       "time": "2026-12-31 13:45",
-       "version": "nlbe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
-      {
-       "time": "2027-01-01 13:15",
-       "version": "nlbe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
-      {
-       "time": "2027-01-02 10:30",
-       "version": "nlbe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
-      {
-       "time": "2027-01-02 13:15",
-       "version": "nlbe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
-      {
-       "time": "2027-01-03 10:30",
-       "version": "nlbe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
-      {
-       "time": "2027-01-03 13:15",
-       "version": "nlbe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      }
-     ],
-     "posterThumb": "data/posters/d8d60b70884b5113.jpg"
     },
     {
      "title": "AUWCH de film",
@@ -3200,25 +2926,12 @@
      "isComingSoon": false,
      "specialEvent": false,
      "allDays": [
-      "2026-12-29",
       "2026-12-30",
       "2026-12-31",
       "2027-01-02",
       "2027-01-03"
      ],
      "showtimes": [
-      {
-       "time": "2026-12-29 10:45",
-       "version": "nlbe",
-       "tags": [
-        "ATMOS",
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
       {
        "time": "2026-12-30 10:45",
        "version": "nlbe",
@@ -3271,6 +2984,136 @@
      "posterThumb": "data/posters/ce4ee7392d5670db.jpg"
     },
     {
+     "title": "Missie Muizenjacht",
+     "originalTitle": "Panique à Noël",
+     "year": 2026,
+     "duration": 80,
+     "directors": [
+      "Henrik Martin Dahlsbakken"
+     ],
+     "genres": [
+      "Animation",
+      "Comédie",
+      "Famille"
+     ],
+     "releaseAt": "2026-12-16",
+     "url": "https://www.pathe.be/nl/films/missie-muizenjacht-57017",
+     "poster": "https://media.pathe.be/movie/alex/HO00003847/poster/md/2/movie&uuid=283E22B8-AFC7-4DC5-81D8-3E3C0D78FC9F",
+     "slug": "missie-muizenjacht-57017",
+     "isNew": false,
+     "isComingSoon": false,
+     "specialEvent": false,
+     "allDays": [
+      "2026-12-30",
+      "2026-12-31",
+      "2027-01-01",
+      "2027-01-02",
+      "2027-01-03"
+     ],
+     "showtimes": [
+      {
+       "time": "2026-12-30 10:30",
+       "version": "nlbe",
+       "tags": [
+        "DEFAULT",
+        "pmr",
+        "relaxseats"
+       ],
+       "status": "available",
+       "special": null
+      },
+      {
+       "time": "2026-12-30 13:15",
+       "version": "nlbe",
+       "tags": [
+        "DEFAULT",
+        "pmr",
+        "relaxseats"
+       ],
+       "status": "available",
+       "special": null
+      },
+      {
+       "time": "2026-12-31 11:00",
+       "version": "nlbe",
+       "tags": [
+        "DEFAULT",
+        "pmr",
+        "relaxseats"
+       ],
+       "status": "available",
+       "special": null
+      },
+      {
+       "time": "2026-12-31 13:45",
+       "version": "nlbe",
+       "tags": [
+        "DEFAULT",
+        "pmr",
+        "relaxseats"
+       ],
+       "status": "available",
+       "special": null
+      },
+      {
+       "time": "2027-01-01 13:15",
+       "version": "nlbe",
+       "tags": [
+        "DEFAULT",
+        "pmr",
+        "relaxseats"
+       ],
+       "status": "available",
+       "special": null
+      },
+      {
+       "time": "2027-01-02 10:30",
+       "version": "nlbe",
+       "tags": [
+        "DEFAULT",
+        "pmr",
+        "relaxseats"
+       ],
+       "status": "available",
+       "special": null
+      },
+      {
+       "time": "2027-01-02 13:15",
+       "version": "nlbe",
+       "tags": [
+        "DEFAULT",
+        "pmr",
+        "relaxseats"
+       ],
+       "status": "available",
+       "special": null
+      },
+      {
+       "time": "2027-01-03 10:30",
+       "version": "nlbe",
+       "tags": [
+        "DEFAULT",
+        "pmr",
+        "relaxseats"
+       ],
+       "status": "available",
+       "special": null
+      },
+      {
+       "time": "2027-01-03 13:15",
+       "version": "nlbe",
+       "tags": [
+        "DEFAULT",
+        "pmr",
+        "relaxseats"
+       ],
+       "status": "available",
+       "special": null
+      }
+     ],
+     "posterThumb": "data/posters/d8d60b70884b5113.jpg"
+    },
+    {
      "title": "De Kat met de Hoed",
      "originalTitle": "Le Chat chapeauté",
      "year": 2026,
@@ -3292,7 +3135,6 @@
      "isComingSoon": false,
      "specialEvent": false,
      "allDays": [
-      "2026-12-29",
       "2026-12-30",
       "2026-12-31",
       "2027-01-01",
@@ -3300,28 +3142,6 @@
       "2027-01-03"
      ],
      "showtimes": [
-      {
-       "time": "2026-12-29 10:30",
-       "version": "nlbe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
-      {
-       "time": "2026-12-29 13:30",
-       "version": "nlbe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
       {
        "time": "2026-12-30 10:30",
        "version": "nlbe",
@@ -3444,7 +3264,6 @@
      "isComingSoon": false,
      "specialEvent": false,
      "allDays": [
-      "2026-12-29",
       "2026-12-30",
       "2026-12-31",
       "2027-01-01",
@@ -3452,28 +3271,6 @@
       "2027-01-03"
      ],
      "showtimes": [
-      {
-       "time": "2026-12-29 11:00",
-       "version": "nlbe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
-      {
-       "time": "2026-12-29 14:00",
-       "version": "nlbe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
       {
        "time": "2026-12-30 10:30",
        "version": "nlbe",
@@ -3577,6 +3374,102 @@
      "posterThumb": "data/posters/689796e09772ff22.jpg"
     },
     {
+     "title": "Focker-in-Law",
+     "originalTitle": "Mon beau-père, ma belle-fille et moi",
+     "year": 2026,
+     "duration": 105,
+     "directors": [
+      "John Hamburg"
+     ],
+     "genres": [
+      "Comédie"
+     ],
+     "releaseAt": "2026-11-25",
+     "url": "https://www.pathe.be/nl/films/focker-in-law-56078",
+     "poster": "https://media.pathe.be/movie/alex/HO00003739/poster/md/4/movie&uuid=F61219FC-66F5-4D2B-B78C-2754BCF908ED",
+     "slug": "focker-in-law-56078",
+     "isNew": false,
+     "isComingSoon": false,
+     "specialEvent": false,
+     "allDays": [
+      "2026-12-29",
+      "2026-12-30",
+      "2026-12-31",
+      "2027-01-02",
+      "2027-01-04",
+      "2027-01-05"
+     ],
+     "showtimes": [
+      {
+       "time": "2026-12-29 22:30",
+       "version": "vobe",
+       "tags": [
+        "DEFAULT",
+        "pmr",
+        "relaxseats"
+       ],
+       "status": "available",
+       "special": null
+      },
+      {
+       "time": "2026-12-30 18:00",
+       "version": "vobe",
+       "tags": [
+        "DEFAULT",
+        "pmr",
+        "relaxseats"
+       ],
+       "status": "available",
+       "special": null
+      },
+      {
+       "time": "2026-12-31 16:30",
+       "version": "vobe",
+       "tags": [
+        "DEFAULT",
+        "pmr",
+        "relaxseats"
+       ],
+       "status": "available",
+       "special": null
+      },
+      {
+       "time": "2027-01-02 18:40",
+       "version": "vobe",
+       "tags": [
+        "DEFAULT",
+        "pmr",
+        "relaxseats"
+       ],
+       "status": "available",
+       "special": null
+      },
+      {
+       "time": "2027-01-04 17:45",
+       "version": "vobe",
+       "tags": [
+        "DEFAULT",
+        "pmr",
+        "relaxseats"
+       ],
+       "status": "available",
+       "special": null
+      },
+      {
+       "time": "2027-01-05 17:30",
+       "version": "vobe",
+       "tags": [
+        "DEFAULT",
+        "pmr",
+        "relaxseats"
+       ],
+       "status": "available",
+       "special": null
+      }
+     ],
+     "posterThumb": "data/posters/7ceb10eceee1e7ba.jpg"
+    },
+    {
      "title": "Disney's Hexed",
      "originalTitle": "Billie, à la croisée des mondes",
      "year": 2026,
@@ -3598,7 +3491,6 @@
      "isComingSoon": false,
      "specialEvent": false,
      "allDays": [
-      "2026-12-29",
       "2026-12-30",
       "2026-12-31",
       "2027-01-01",
@@ -3606,39 +3498,6 @@
       "2027-01-03"
      ],
      "showtimes": [
-      {
-       "time": "2026-12-29 10:30",
-       "version": "nlbe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
-      {
-       "time": "2026-12-29 13:15",
-       "version": "nlbe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
-      {
-       "time": "2026-12-29 16:00",
-       "version": "nlbe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
       {
        "time": "2026-12-30 10:30",
        "version": "nlbe",
@@ -3797,102 +3656,6 @@
      "posterThumb": "data/posters/3b4288ee2b00c9d5.jpg"
     },
     {
-     "title": "Focker-in-Law",
-     "originalTitle": "Mon beau-père, ma belle-fille et moi",
-     "year": 2026,
-     "duration": 105,
-     "directors": [
-      "John Hamburg"
-     ],
-     "genres": [
-      "Comédie"
-     ],
-     "releaseAt": "2026-11-25",
-     "url": "https://www.pathe.be/nl/films/focker-in-law-56078",
-     "poster": "https://media.pathe.be/movie/alex/HO00003739/poster/md/4/movie&uuid=F61219FC-66F5-4D2B-B78C-2754BCF908ED",
-     "slug": "focker-in-law-56078",
-     "isNew": false,
-     "isComingSoon": false,
-     "specialEvent": false,
-     "allDays": [
-      "2026-12-29",
-      "2026-12-30",
-      "2026-12-31",
-      "2027-01-02",
-      "2027-01-04",
-      "2027-01-05"
-     ],
-     "showtimes": [
-      {
-       "time": "2026-12-29 22:30",
-       "version": "vobe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
-      {
-       "time": "2026-12-30 18:00",
-       "version": "vobe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
-      {
-       "time": "2026-12-31 16:30",
-       "version": "vobe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
-      {
-       "time": "2027-01-02 18:40",
-       "version": "vobe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
-      {
-       "time": "2027-01-04 17:45",
-       "version": "vobe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
-      {
-       "time": "2027-01-05 17:30",
-       "version": "vobe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      }
-     ],
-     "posterThumb": "data/posters/7ceb10eceee1e7ba.jpg"
-    },
-    {
      "title": "The Hunger Games : Sunrise on the Reaping",
      "originalTitle": "Hunger Games : Lever de soleil sur la moisson",
      "year": 2026,
@@ -3924,22 +3687,9 @@
      ],
      "showtimes": [
       {
-       "time": "2026-12-29 16:00",
-       "version": "vobe",
-       "tags": [
-        "ATMOS",
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
-      {
        "time": "2026-12-29 19:15",
        "version": "vobe",
        "tags": [
-        "ATMOS",
         "DEFAULT",
         "pmr",
         "relaxseats"
@@ -3951,7 +3701,6 @@
        "time": "2026-12-30 15:45",
        "version": "vobe",
        "tags": [
-        "ATMOS",
         "DEFAULT",
         "pmr",
         "relaxseats"
@@ -3963,7 +3712,6 @@
        "time": "2026-12-30 20:30",
        "version": "vobe",
        "tags": [
-        "ATMOS",
         "DEFAULT",
         "pmr",
         "relaxseats"
@@ -3975,7 +3723,6 @@
        "time": "2026-12-31 16:15",
        "version": "vobe",
        "tags": [
-        "ATMOS",
         "DEFAULT",
         "pmr",
         "relaxseats"
@@ -3987,7 +3734,6 @@
        "time": "2026-12-31 19:00",
        "version": "vobe",
        "tags": [
-        "ATMOS",
         "DEFAULT",
         "pmr",
         "relaxseats"
@@ -3999,7 +3745,6 @@
        "time": "2027-01-01 15:45",
        "version": "vobe",
        "tags": [
-        "ATMOS",
         "DEFAULT",
         "pmr",
         "relaxseats"
@@ -4011,7 +3756,6 @@
        "time": "2027-01-01 20:15",
        "version": "vobe",
        "tags": [
-        "ATMOS",
         "DEFAULT",
         "pmr",
         "relaxseats"
@@ -4023,7 +3767,6 @@
        "time": "2027-01-02 15:45",
        "version": "vobe",
        "tags": [
-        "ATMOS",
         "DEFAULT",
         "pmr",
         "relaxseats"
@@ -4035,7 +3778,6 @@
        "time": "2027-01-02 20:30",
        "version": "vobe",
        "tags": [
-        "ATMOS",
         "DEFAULT",
         "pmr",
         "relaxseats"
@@ -4047,7 +3789,6 @@
        "time": "2027-01-03 15:45",
        "version": "vobe",
        "tags": [
-        "ATMOS",
         "DEFAULT",
         "pmr",
         "relaxseats"
@@ -4059,7 +3800,6 @@
        "time": "2027-01-03 20:30",
        "version": "vobe",
        "tags": [
-        "ATMOS",
         "DEFAULT",
         "pmr",
         "relaxseats"
@@ -4071,7 +3811,6 @@
        "time": "2027-01-04 13:30",
        "version": "vobe",
        "tags": [
-        "ATMOS",
         "DEFAULT",
         "pmr",
         "relaxseats"
@@ -4083,7 +3822,6 @@
        "time": "2027-01-04 17:00",
        "version": "vobe",
        "tags": [
-        "ATMOS",
         "DEFAULT",
         "pmr",
         "relaxseats"
@@ -4095,7 +3833,6 @@
        "time": "2027-01-04 20:15",
        "version": "vobe",
        "tags": [
-        "ATMOS",
         "DEFAULT",
         "pmr",
         "relaxseats"
@@ -4107,7 +3844,6 @@
        "time": "2027-01-05 13:30",
        "version": "vobe",
        "tags": [
-        "ATMOS",
         "DEFAULT",
         "pmr",
         "relaxseats"
@@ -4119,7 +3855,6 @@
        "time": "2027-01-05 17:00",
        "version": "vobe",
        "tags": [
-        "ATMOS",
         "DEFAULT",
         "pmr",
         "relaxseats"
@@ -4131,7 +3866,6 @@
        "time": "2027-01-05 20:15",
        "version": "vobe",
        "tags": [
-        "ATMOS",
         "DEFAULT",
         "pmr",
         "relaxseats"
