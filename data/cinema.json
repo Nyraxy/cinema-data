@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-31T14:17:25.060Z",
+ "generatedAt": "2026-12-31T21:21:33.795Z",
  "status": {
   "cinemas": {
    "pathe-sint-niklaas": "fresh: 35 films",
@@ -7,7 +7,7 @@
    "studio-skoop-gent": "fresh: 20 films"
   },
   "watchlist": "letterboxd: 1351",
-  "watched": "2090 films (1871 rated, 1220 liked); history from export + new watches added automatically",
+  "watched": "2091 films (1872 rated, 1221 liked); history from export + new watches added automatically",
   "errors": [
    "letterboxd films page 1: https://letterboxd.com/Nyrax/films/: gave up after 4 tries"
   ]
@@ -1033,7 +1033,6 @@
      "isComingSoon": false,
      "specialEvent": false,
      "allDays": [
-      "2026-12-31",
       "2027-01-01",
       "2027-01-02",
       "2027-01-03",
@@ -1041,29 +1040,6 @@
       "2027-01-05"
      ],
      "showtimes": [
-      {
-       "time": "2026-12-31 16:20",
-       "version": "vobe",
-       "tags": [
-        "ATMOS",
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
-      {
-       "time": "2026-12-31 19:30",
-       "version": "vobe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
       {
        "time": "2027-01-01 13:30",
        "version": "nlbe",
@@ -1352,23 +1328,11 @@
      "isComingSoon": false,
      "specialEvent": false,
      "allDays": [
-      "2026-12-31",
       "2027-01-01",
       "2027-01-02",
       "2027-01-03"
      ],
      "showtimes": [
-      {
-       "time": "2026-12-31 15:45",
-       "version": "nlbe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
       {
        "time": "2027-01-01 13:15",
        "version": "nlbe",
@@ -1480,23 +1444,11 @@
      "isComingSoon": false,
      "specialEvent": false,
      "allDays": [
-      "2026-12-31",
       "2027-01-02",
       "2027-01-04",
       "2027-01-05"
      ],
      "showtimes": [
-      {
-       "time": "2026-12-31 19:20",
-       "version": "vobe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
       {
        "time": "2027-01-02 21:00",
        "version": "vobe",
@@ -1576,7 +1528,6 @@
      "isComingSoon": false,
      "specialEvent": false,
      "allDays": [
-      "2026-12-31",
       "2027-01-01",
       "2027-01-02",
       "2027-01-03",
@@ -1584,40 +1535,6 @@
       "2027-01-05"
      ],
      "showtimes": [
-      {
-       "time": "2026-12-31 15:45",
-       "version": "vobe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
-      {
-       "time": "2026-12-31 18:15",
-       "version": "vobe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
-      {
-       "time": "2026-12-31 19:00",
-       "version": "vobe",
-       "tags": [
-        "ATMOS",
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
       {
        "time": "2027-01-01 13:30",
        "version": "vobe",
@@ -2065,7 +1982,6 @@
      "isComingSoon": false,
      "specialEvent": false,
      "allDays": [
-      "2026-12-31",
       "2027-01-01",
       "2027-01-02",
       "2027-01-03",
@@ -2073,28 +1989,6 @@
       "2027-01-05"
      ],
      "showtimes": [
-      {
-       "time": "2026-12-31 16:15",
-       "version": "vobe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
-      {
-       "time": "2026-12-31 19:00",
-       "version": "vobe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
       {
        "time": "2027-01-01 16:15",
        "version": "vobe",
@@ -2271,7 +2165,6 @@
      "isComingSoon": false,
      "specialEvent": false,
      "allDays": [
-      "2026-12-31",
       "2027-01-01",
       "2027-01-02",
       "2027-01-03",
@@ -2279,28 +2172,6 @@
       "2027-01-05"
      ],
      "showtimes": [
-      {
-       "time": "2026-12-31 17:10",
-       "version": "nlbe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
-      {
-       "time": "2026-12-31 19:00",
-       "version": "nlbe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
       {
        "time": "2027-01-01 18:00",
        "version": "nlbe",
@@ -2751,23 +2622,11 @@
      "isComingSoon": false,
      "specialEvent": false,
      "allDays": [
-      "2026-12-31",
       "2027-01-01",
       "2027-01-02",
       "2027-01-03"
      ],
      "showtimes": [
-      {
-       "time": "2026-12-31 15:45",
-       "version": "nlbe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
       {
        "time": "2027-01-01 13:15",
        "version": "nlbe",
@@ -2878,23 +2737,11 @@
      "isComingSoon": false,
      "specialEvent": false,
      "allDays": [
-      "2026-12-31",
       "2027-01-02",
       "2027-01-04",
       "2027-01-05"
      ],
      "showtimes": [
-      {
-       "time": "2026-12-31 16:30",
-       "version": "vobe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
       {
        "time": "2027-01-02 18:40",
        "version": "vobe",
@@ -2952,7 +2799,6 @@
      "isComingSoon": false,
      "specialEvent": false,
      "allDays": [
-      "2026-12-31",
       "2027-01-01",
       "2027-01-02",
       "2027-01-03",
@@ -2960,28 +2806,6 @@
       "2027-01-05"
      ],
      "showtimes": [
-      {
-       "time": "2026-12-31 16:15",
-       "version": "vobe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
-      {
-       "time": "2026-12-31 19:00",
-       "version": "vobe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
       {
        "time": "2027-01-01 15:45",
        "version": "vobe",
@@ -3173,23 +2997,11 @@
      "isComingSoon": false,
      "specialEvent": false,
      "allDays": [
-      "2026-12-31",
       "2027-01-03",
       "2027-01-04",
       "2027-01-05"
      ],
      "showtimes": [
-      {
-       "time": "2026-12-31 19:30",
-       "version": "vobe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
       {
        "time": "2027-01-03 19:00",
        "version": "vobe",
@@ -5142,6 +4954,10 @@
  "letterboxd": {
   "user": "Nyrax",
   "watchlist": [
+   {
+    "slug": "chronovisor",
+    "name": "Chronovisor (2026)"
+   },
    {
     "slug": "james-acaster-repertoire",
     "name": "James Acaster: Repertoire (2018)"
@@ -9573,10 +9389,6 @@
    {
     "slug": "a-complete-unknown",
     "name": "A Complete Unknown (2024)"
-   },
-   {
-    "slug": "robin-hood-prince-of-thieves",
-    "name": "Robin Hood: Prince of Thieves (1991)"
    },
    {
     "slug": "pom-poko",
@@ -23086,6 +22898,12 @@
     "name": "The House Bunny (2008)",
     "slug": "the-house-bunny",
     "rating": 3,
+    "liked": true
+   },
+   {
+    "name": "Robin Hood: Prince of Thieves (1991)",
+    "slug": "robin-hood-prince-of-thieves",
+    "rating": 4,
     "liked": true
    }
   ]
