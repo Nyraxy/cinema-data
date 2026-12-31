@@ -1,12 +1,12 @@
 {
- "generatedAt": "2026-12-31T21:21:33.795Z",
+ "generatedAt": "2026-12-31T22:13:55.423Z",
  "status": {
   "cinemas": {
    "pathe-sint-niklaas": "fresh: 35 films",
    "sphinx-gent": "fresh: 22 films",
    "studio-skoop-gent": "fresh: 20 films"
   },
-  "watchlist": "letterboxd: 1351",
+  "watchlist": "letterboxd: 1352",
   "watched": "2091 films (1872 rated, 1221 liked); history from export + new watches added automatically",
   "errors": [
    "letterboxd films page 1: https://letterboxd.com/Nyrax/films/: gave up after 4 tries"
@@ -4954,6 +4954,10 @@
  "letterboxd": {
   "user": "Nyrax",
   "watchlist": [
+   {
+    "slug": "the-drama",
+    "name": "The Drama (2026)"
+   },
    {
     "slug": "chronovisor",
     "name": "Chronovisor (2026)"
