@@ -1,13 +1,13 @@
 {
- "generatedAt": "2027-01-01T17:21:19.271Z",
+ "generatedAt": "2027-01-01T22:31:35.364Z",
  "status": {
   "cinemas": {
-   "pathe-sint-niklaas": "fresh: 35 films",
+   "pathe-sint-niklaas": "fresh: 34 films",
    "sphinx-gent": "fresh: 21 films",
    "studio-skoop-gent": "fresh: 19 films"
   },
   "watchlist": "letterboxd: 1351",
-  "watched": "2091 films (1872 rated, 1221 liked); history from export + new watches added automatically",
+  "watched": "2093 films (1874 rated, 1223 liked); history from export + new watches added automatically",
   "errors": [
    "letterboxd films page 1: https://letterboxd.com/Nyrax/films/: gave up after 4 tries"
   ]
@@ -722,25 +722,12 @@
      "isComingSoon": true,
      "specialEvent": false,
      "allDays": [
-      "2027-01-01",
       "2027-01-02",
       "2027-01-03",
       "2027-01-04",
       "2027-01-05"
      ],
      "showtimes": [
-      {
-       "time": "2027-01-01 22:00",
-       "version": "vobe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats",
-        "AVP"
-       ],
-       "status": "available",
-       "special": "Voorpremière"
-      },
       {
        "time": "2027-01-02 22:00",
        "version": "vobe",
@@ -904,43 +891,6 @@
      "posterThumb": "data/posters/3111012814c1b659.jpg"
     },
     {
-     "title": "The Greatest Showman",
-     "originalTitle": "The Greatest Showman",
-     "year": 2027,
-     "duration": 105,
-     "directors": [
-      "Michael Gracey"
-     ],
-     "genres": [
-      "Biopic",
-      "Drame",
-      "Musical"
-     ],
-     "releaseAt": "2027-01-01",
-     "url": "https://www.pathe.be/nl/films/the-greatest-showman-57089",
-     "poster": null,
-     "slug": "the-greatest-showman-57089",
-     "isNew": true,
-     "isComingSoon": false,
-     "specialEvent": false,
-     "allDays": [
-      "2027-01-01"
-     ],
-     "showtimes": [
-      {
-       "time": "2027-01-01 20:00",
-       "version": "vobe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      }
-     ]
-    },
-    {
      "title": "You Can See Everything",
      "originalTitle": "You Can See Everything",
      "year": 2026,
@@ -1044,35 +994,12 @@
      "isComingSoon": false,
      "specialEvent": false,
      "allDays": [
-      "2027-01-01",
       "2027-01-02",
       "2027-01-03",
       "2027-01-04",
       "2027-01-05"
      ],
      "showtimes": [
-      {
-       "time": "2027-01-01 19:15",
-       "version": "vobe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
-      {
-       "time": "2027-01-01 22:30",
-       "version": "vobe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
       {
        "time": "2027-01-02 10:30",
        "version": "nlbe",
@@ -1483,58 +1410,12 @@
      "isComingSoon": false,
      "specialEvent": false,
      "allDays": [
-      "2027-01-01",
       "2027-01-02",
       "2027-01-03",
       "2027-01-04",
       "2027-01-05"
      ],
      "showtimes": [
-      {
-       "time": "2027-01-01 18:45",
-       "version": "vobe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
-      {
-       "time": "2027-01-01 20:00",
-       "version": "vobe",
-       "tags": [
-        "ATMOS",
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
-      {
-       "time": "2027-01-01 20:45",
-       "version": "vobe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
-      {
-       "time": "2027-01-01 22:00",
-       "version": "vobe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
       {
        "time": "2027-01-02 10:30",
        "version": "vobe",
@@ -1879,35 +1760,12 @@
      "isComingSoon": false,
      "specialEvent": false,
      "allDays": [
-      "2027-01-01",
       "2027-01-02",
       "2027-01-03",
       "2027-01-04",
       "2027-01-05"
      ],
      "showtimes": [
-      {
-       "time": "2027-01-01 20:30",
-       "version": "vobe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
-      {
-       "time": "2027-01-01 21:45",
-       "version": "vobe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
       {
        "time": "2027-01-02 16:15",
        "version": "vobe",
@@ -2051,35 +1909,12 @@
      "isComingSoon": false,
      "specialEvent": false,
      "allDays": [
-      "2027-01-01",
       "2027-01-02",
       "2027-01-03",
       "2027-01-04",
       "2027-01-05"
      ],
      "showtimes": [
-      {
-       "time": "2027-01-01 18:00",
-       "version": "nlbe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
-      {
-       "time": "2027-01-01 19:30",
-       "version": "nlbe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
       {
        "time": "2027-01-02 18:15",
        "version": "nlbe",
@@ -2626,24 +2461,12 @@
      "isComingSoon": false,
      "specialEvent": false,
      "allDays": [
-      "2027-01-01",
       "2027-01-02",
       "2027-01-03",
       "2027-01-04",
       "2027-01-05"
      ],
      "showtimes": [
-      {
-       "time": "2027-01-01 20:15",
-       "version": "vobe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
       {
        "time": "2027-01-02 15:45",
        "version": "vobe",
@@ -13902,8 +13725,8 @@
    },
    {
     "name": "Robin Hood: Men in Tights (1993)",
-    "slug": null,
-    "rating": 4,
+    "slug": "robin-hood-men-in-tights",
+    "rating": 3,
     "liked": true
    },
    {
@@ -16213,7 +16036,7 @@
    {
     "name": "Little Women (2019)",
     "slug": "little-women-2019",
-    "rating": 4,
+    "rating": 3.5,
     "liked": true
    },
    {
@@ -22508,6 +22331,18 @@
     "name": "Robin Hood: Prince of Thieves (1991)",
     "slug": "robin-hood-prince-of-thieves",
     "rating": 3.5,
+    "liked": true
+   },
+   {
+    "name": "James Acaster: Make a New Tomorrow (2021)",
+    "slug": "james-acaster-make-a-new-tomorrow",
+    "rating": 3,
+    "liked": true
+   },
+   {
+    "name": "Cold Lasagne Hate Myself 1999 (2020)",
+    "slug": "cold-lasagne-hate-myself-1999",
+    "rating": 4,
     "liked": true
    }
   ]
