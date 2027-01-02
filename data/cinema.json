@@ -1,5 +1,5 @@
 {
- "generatedAt": "2027-01-02T05:45:05.358Z",
+ "generatedAt": "2027-01-02T13:28:04.856Z",
  "status": {
   "cinemas": {
    "pathe-sint-niklaas": "fresh: 34 films",
@@ -7,7 +7,7 @@
    "studio-skoop-gent": "fresh: 19 films"
   },
   "watchlist": "letterboxd: 1351",
-  "watched": "2093 films (1874 rated, 1223 liked); history from export + new watches added automatically",
+  "watched": "2094 films (1875 rated, 1224 liked); history from export + new watches added automatically",
   "errors": [
    "letterboxd films page 1: https://letterboxd.com/Nyrax/films/: gave up after 4 tries"
   ]
@@ -1001,28 +1001,6 @@
      ],
      "showtimes": [
       {
-       "time": "2027-01-02 10:30",
-       "version": "nlbe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
-      {
-       "time": "2027-01-02 13:30",
-       "version": "nlbe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
-      {
        "time": "2027-01-02 14:45",
        "version": "nlbe",
        "tags": [
@@ -1213,100 +1191,6 @@
      "posterThumb": "data/posters/be879986afe95027.jpg"
     },
     {
-     "title": "The Angry Birds Movie 3",
-     "originalTitle": "Angry Birds : La grande envolée",
-     "year": 2026,
-     "duration": 98,
-     "directors": [
-      "John Rice"
-     ],
-     "genres": [
-      "Action",
-      "Animation",
-      "Comédie"
-     ],
-     "releaseAt": "2026-12-23",
-     "url": "https://www.pathe.be/nl/films/the-angry-birds-movie-3-57166",
-     "poster": "https://media.pathe.be/movie/alex/HO00003869/poster/md/2/movie&uuid=F7AD55CB-2BBD-4EDC-9B98-3D783805542D",
-     "slug": "the-angry-birds-movie-3-57166",
-     "isNew": false,
-     "isComingSoon": false,
-     "specialEvent": false,
-     "allDays": [
-      "2027-01-02",
-      "2027-01-03"
-     ],
-     "showtimes": [
-      {
-       "time": "2027-01-02 10:30",
-       "version": "nlbe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
-      {
-       "time": "2027-01-02 13:15",
-       "version": "nlbe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
-      {
-       "time": "2027-01-02 15:30",
-       "version": "nlbe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
-      {
-       "time": "2027-01-03 10:30",
-       "version": "nlbe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
-      {
-       "time": "2027-01-03 13:15",
-       "version": "nlbe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
-      {
-       "time": "2027-01-03 15:30",
-       "version": "nlbe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      }
-     ],
-     "posterThumb": "data/posters/f0a5261b7ee2e031.jpg"
-    },
-    {
      "title": "I Play Rocky",
      "originalTitle": "I Play Rocky",
      "year": 2026,
@@ -1390,6 +1274,78 @@
      "posterThumb": "data/posters/4158f0e5059eb333.jpg"
     },
     {
+     "title": "The Angry Birds Movie 3",
+     "originalTitle": "Angry Birds : La grande envolée",
+     "year": 2026,
+     "duration": 98,
+     "directors": [
+      "John Rice"
+     ],
+     "genres": [
+      "Action",
+      "Animation",
+      "Comédie"
+     ],
+     "releaseAt": "2026-12-23",
+     "url": "https://www.pathe.be/nl/films/the-angry-birds-movie-3-57166",
+     "poster": "https://media.pathe.be/movie/alex/HO00003869/poster/md/2/movie&uuid=F7AD55CB-2BBD-4EDC-9B98-3D783805542D",
+     "slug": "the-angry-birds-movie-3-57166",
+     "isNew": false,
+     "isComingSoon": false,
+     "specialEvent": false,
+     "allDays": [
+      "2027-01-02",
+      "2027-01-03"
+     ],
+     "showtimes": [
+      {
+       "time": "2027-01-02 15:30",
+       "version": "nlbe",
+       "tags": [
+        "DEFAULT",
+        "pmr",
+        "relaxseats"
+       ],
+       "status": "available",
+       "special": null
+      },
+      {
+       "time": "2027-01-03 10:30",
+       "version": "nlbe",
+       "tags": [
+        "DEFAULT",
+        "pmr",
+        "relaxseats"
+       ],
+       "status": "available",
+       "special": null
+      },
+      {
+       "time": "2027-01-03 13:15",
+       "version": "nlbe",
+       "tags": [
+        "DEFAULT",
+        "pmr",
+        "relaxseats"
+       ],
+       "status": "available",
+       "special": null
+      },
+      {
+       "time": "2027-01-03 15:30",
+       "version": "nlbe",
+       "tags": [
+        "DEFAULT",
+        "pmr",
+        "relaxseats"
+       ],
+       "status": "available",
+       "special": null
+      }
+     ],
+     "posterThumb": "data/posters/f0a5261b7ee2e031.jpg"
+    },
+    {
      "title": "Avengers : Doomsday",
      "originalTitle": "Avengers : Doomsday",
      "year": 2026,
@@ -1416,29 +1372,6 @@
       "2027-01-05"
      ],
      "showtimes": [
-      {
-       "time": "2027-01-02 10:30",
-       "version": "vobe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
-      {
-       "time": "2027-01-02 13:30",
-       "version": "vobe",
-       "tags": [
-        "ATMOS",
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
       {
        "time": "2027-01-02 15:10",
        "version": "vobe",
@@ -2038,32 +1971,9 @@
      "isComingSoon": false,
      "specialEvent": false,
      "allDays": [
-      "2027-01-02",
       "2027-01-03"
      ],
      "showtimes": [
-      {
-       "time": "2027-01-02 10:30",
-       "version": "nlbe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
-      {
-       "time": "2027-01-02 13:15",
-       "version": "nlbe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
       {
        "time": "2027-01-03 10:30",
        "version": "nlbe",
@@ -2110,22 +2020,9 @@
      "isComingSoon": false,
      "specialEvent": false,
      "allDays": [
-      "2027-01-02",
       "2027-01-03"
      ],
      "showtimes": [
-      {
-       "time": "2027-01-02 10:45",
-       "version": "nlbe",
-       "tags": [
-        "ATMOS",
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
       {
        "time": "2027-01-03 10:45",
        "version": "nlbe",
@@ -2163,32 +2060,9 @@
      "isComingSoon": false,
      "specialEvent": false,
      "allDays": [
-      "2027-01-02",
       "2027-01-03"
      ],
      "showtimes": [
-      {
-       "time": "2027-01-02 10:30",
-       "version": "nlbe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
-      {
-       "time": "2027-01-02 13:15",
-       "version": "nlbe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
       {
        "time": "2027-01-03 10:30",
        "version": "nlbe",
@@ -2234,32 +2108,9 @@
      "isComingSoon": false,
      "specialEvent": false,
      "allDays": [
-      "2027-01-02",
       "2027-01-03"
      ],
      "showtimes": [
-      {
-       "time": "2027-01-02 10:30",
-       "version": "nlbe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
-      {
-       "time": "2027-01-02 13:15",
-       "version": "nlbe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
       {
        "time": "2027-01-03 10:30",
        "version": "nlbe",
@@ -2311,28 +2162,6 @@
       "2027-01-03"
      ],
      "showtimes": [
-      {
-       "time": "2027-01-02 10:30",
-       "version": "nlbe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
-      {
-       "time": "2027-01-02 13:15",
-       "version": "nlbe",
-       "tags": [
-        "DEFAULT",
-        "pmr",
-        "relaxseats"
-       ],
-       "status": "available",
-       "special": null
-      },
       {
        "time": "2027-01-02 16:00",
        "version": "nlbe",
@@ -4202,6 +4031,10 @@
   "user": "Nyrax",
   "watchlist": [
    {
+    "slug": "vacation-2015",
+    "name": "Vacation (2015)"
+   },
+   {
     "slug": "the-drama",
     "name": "The Drama (2026)"
    },
@@ -5240,10 +5073,6 @@
    {
     "slug": "eternity-2026",
     "name": "Eternity (2026)"
-   },
-   {
-    "slug": "mouse-2026",
-    "name": "Mouse (2026)"
    },
    {
     "slug": "all-the-boys-love-mandy-lane",
@@ -15628,7 +15457,7 @@
    {
     "name": "Booksmart (2019)",
     "slug": "booksmart",
-    "rating": 4.5,
+    "rating": 4,
     "liked": true
    },
    {
@@ -22163,6 +21992,12 @@
     "name": "Cold Lasagne Hate Myself 1999 (2020)",
     "slug": "cold-lasagne-hate-myself-1999",
     "rating": 4,
+    "liked": true
+   },
+   {
+    "name": "Mouse (2026)",
+    "slug": "mouse-2026",
+    "rating": 4.5,
     "liked": true
    }
   ]
